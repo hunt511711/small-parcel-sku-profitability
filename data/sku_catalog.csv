@@ -1,0 +1,1641 @@
+sku,category,description,length_in,width_in,height_in,weight_lb,unit_price,unit_cost,pack_minutes
+SKU00001,Fasteners,Fasteners item 1,5.7,3.3,1.6,0.46,2.66,1.65,0.92
+SKU00002,Fasteners,Fasteners item 2,3.2,3.8,1.3,0.12,9.14,4.93,1.31
+SKU00003,Fasteners,Fasteners item 3,4.4,3.7,1.3,0.34,10.47,6.21,0.77
+SKU00004,Fasteners,Fasteners item 4,3.9,3.5,1.3,0.26,2.42,1.37,0.93
+SKU00005,Fasteners,Fasteners item 5,4.5,2.3,1.2,0.23,2.35,1.49,0.7
+SKU00006,Fasteners,Fasteners item 6,3.6,3.5,1.4,0.2,2.07,1.15,1.25
+SKU00007,Fasteners,Fasteners item 7,3.8,1.8,1.0,0.1,4.41,2.91,1.43
+SKU00008,Fasteners,Fasteners item 8,3.4,4.0,1.2,0.22,13.97,7.46,1.3
+SKU00009,Fasteners,Fasteners item 9,5.4,1.8,1.5,0.14,6.22,3.13,0.89
+SKU00010,Fasteners,Fasteners item 10,2.0,3.9,0.8,0.1,2.26,1.43,1.03
+SKU00011,Fasteners,Fasteners item 11,3.4,2.7,0.8,0.1,2.26,1.17,1.3
+SKU00012,Fasteners,Fasteners item 12,3.5,3.1,0.8,0.1,3.37,2.11,0.91
+SKU00013,Fasteners,Fasteners item 13,4.1,1.9,0.5,0.1,4.25,2.71,0.91
+SKU00014,Fasteners,Fasteners item 14,2.8,3.7,0.6,0.1,2.84,1.49,0.87
+SKU00015,Fasteners,Fasteners item 15,2.5,1.7,0.9,0.1,6.8,4.0,1.07
+SKU00016,Fasteners,Fasteners item 16,3.5,3.5,0.6,0.11,4.63,2.96,0.98
+SKU00017,Fasteners,Fasteners item 17,3.5,3.9,0.9,0.14,16.11,8.32,0.95
+SKU00018,Fasteners,Fasteners item 18,5.4,2.4,1.0,0.11,11.42,6.06,0.82
+SKU00019,Fasteners,Fasteners item 19,5.8,3.5,1.1,0.28,2.53,1.37,1.44
+SKU00020,Fasteners,Fasteners item 20,5.4,2.9,1.1,0.29,3.75,2.08,1.13
+SKU00021,Fasteners,Fasteners item 21,4.2,3.1,1.5,0.21,3.53,2.3,0.69
+SKU00022,Fasteners,Fasteners item 22,2.1,1.6,1.1,0.1,2.4,1.54,1.38
+SKU00023,Fasteners,Fasteners item 23,3.5,3.3,0.5,0.1,10.74,6.74,1.39
+SKU00024,Fasteners,Fasteners item 24,3.7,3.5,1.4,0.19,3.15,2.04,1.21
+SKU00025,Fasteners,Fasteners item 25,5.1,2.1,0.7,0.1,8.81,4.93,1.35
+SKU00026,Fasteners,Fasteners item 26,5.8,2.3,0.7,0.16,9.15,5.81,1.03
+SKU00027,Fasteners,Fasteners item 27,5.7,1.9,1.9,0.28,2.95,1.82,1.04
+SKU00028,Fasteners,Fasteners item 28,5.0,3.2,0.9,0.15,12.09,6.17,1.29
+SKU00029,Fasteners,Fasteners item 29,5.0,2.1,1.6,0.26,14.53,7.78,0.71
+SKU00030,Fasteners,Fasteners item 30,4.8,3.8,1.2,0.23,7.51,4.48,1.46
+SKU00031,Fasteners,Fasteners item 31,4.2,3.6,1.6,0.29,8.74,5.34,1.45
+SKU00032,Fasteners,Fasteners item 32,3.8,2.8,1.5,0.16,5.16,2.96,1.19
+SKU00033,Fasteners,Fasteners item 33,3.6,2.2,1.0,0.1,13.19,8.12,1.23
+SKU00034,Fasteners,Fasteners item 34,4.4,3.7,1.4,0.4,2.36,1.43,1.08
+SKU00035,Fasteners,Fasteners item 35,4.8,3.8,1.8,0.41,3.28,2.13,0.83
+SKU00036,Fasteners,Fasteners item 36,5.7,3.7,0.7,0.12,3.31,1.87,1.27
+SKU00037,Fasteners,Fasteners item 37,5.8,2.9,0.7,0.21,2.04,1.09,1.11
+SKU00038,Fasteners,Fasteners item 38,5.5,3.6,1.2,0.5,3.33,2.08,1.05
+SKU00039,Fasteners,Fasteners item 39,5.7,3.1,1.7,0.27,13.7,7.23,1.29
+SKU00040,Fasteners,Fasteners item 40,2.4,1.8,1.7,0.1,11.23,6.14,0.83
+SKU00041,Fasteners,Fasteners item 41,3.2,1.8,0.8,0.1,2.57,1.31,0.94
+SKU00042,Fasteners,Fasteners item 42,2.1,1.9,1.6,0.1,16.98,9.81,0.82
+SKU00043,Fasteners,Fasteners item 43,2.6,3.0,1.8,0.15,16.11,10.6,0.8
+SKU00044,Fasteners,Fasteners item 44,5.2,3.1,1.8,0.32,11.58,7.15,1.01
+SKU00045,Fasteners,Fasteners item 45,5.3,2.2,0.8,0.11,10.3,5.91,1.11
+SKU00046,Fasteners,Fasteners item 46,3.6,2.3,0.5,0.1,14.85,7.87,1.38
+SKU00047,Fasteners,Fasteners item 47,4.8,2.8,1.8,0.25,2.28,1.2,1.42
+SKU00048,Fasteners,Fasteners item 48,2.8,1.9,1.3,0.1,2.9,1.45,0.7
+SKU00049,Fasteners,Fasteners item 49,4.5,2.5,1.6,0.2,6.42,3.75,1.45
+SKU00050,Fasteners,Fasteners item 50,5.6,1.7,1.4,0.18,17.33,11.05,1.41
+SKU00051,Fasteners,Fasteners item 51,3.1,1.6,1.2,0.11,9.52,5.33,0.83
+SKU00052,Fasteners,Fasteners item 52,5.6,2.3,1.0,0.22,16.07,10.4,1.18
+SKU00053,Fasteners,Fasteners item 53,4.4,2.3,1.3,0.12,3.75,1.98,0.91
+SKU00054,Fasteners,Fasteners item 54,5.4,4.0,1.9,0.61,9.61,5.69,1.31
+SKU00055,Fasteners,Fasteners item 55,3.5,2.6,1.4,0.1,3.02,1.84,1.21
+SKU00056,Fasteners,Fasteners item 56,4.5,3.7,1.8,0.4,2.83,1.49,0.85
+SKU00057,Fasteners,Fasteners item 57,5.7,2.0,0.9,0.15,12.78,7.09,1.01
+SKU00058,Fasteners,Fasteners item 58,2.9,3.0,0.8,0.1,5.5,2.91,1.04
+SKU00059,Fasteners,Fasteners item 59,4.9,3.3,1.5,0.28,3.37,2.03,1.47
+SKU00060,Fasteners,Fasteners item 60,4.7,3.6,1.6,0.35,7.12,4.06,0.95
+SKU00061,Fasteners,Fasteners item 61,2.5,3.4,1.8,0.22,6.51,4.26,0.71
+SKU00062,Fasteners,Fasteners item 62,3.5,3.8,1.6,0.3,3.94,2.6,1.06
+SKU00063,Fasteners,Fasteners item 63,5.0,3.1,1.3,0.39,17.44,9.65,0.74
+SKU00064,Fasteners,Fasteners item 64,3.2,3.5,0.5,0.1,9.38,4.9,0.82
+SKU00065,Fasteners,Fasteners item 65,5.8,2.4,1.8,0.26,4.45,2.58,0.76
+SKU00066,Fasteners,Fasteners item 66,3.5,3.3,1.7,0.32,2.39,1.57,0.91
+SKU00067,Fasteners,Fasteners item 67,5.1,3.7,1.3,0.23,17.66,10.28,0.93
+SKU00068,Fasteners,Fasteners item 68,4.0,3.3,0.9,0.13,6.07,3.08,0.78
+SKU00069,Fasteners,Fasteners item 69,2.8,2.1,1.9,0.15,10.76,6.65,0.88
+SKU00070,Fasteners,Fasteners item 70,4.9,3.7,1.3,0.24,3.23,1.79,0.99
+SKU00071,Fasteners,Fasteners item 71,5.9,3.5,0.6,0.16,16.33,9.9,1.5
+SKU00072,Fasteners,Fasteners item 72,2.6,2.0,1.4,0.1,3.7,1.87,0.98
+SKU00073,Fasteners,Fasteners item 73,4.5,2.3,1.8,0.18,6.9,3.45,1.03
+SKU00074,Fasteners,Fasteners item 74,2.3,1.9,1.9,0.1,3.23,1.63,1.27
+SKU00075,Fasteners,Fasteners item 75,4.6,2.1,0.9,0.1,2.55,1.33,0.9
+SKU00076,Fasteners,Fasteners item 76,5.6,1.8,1.4,0.18,11.03,7.09,0.98
+SKU00077,Fasteners,Fasteners item 77,3.8,3.6,1.9,0.28,3.95,2.52,0.78
+SKU00078,Fasteners,Fasteners item 78,3.8,3.7,1.3,0.26,3.64,2.2,1.47
+SKU00079,Fasteners,Fasteners item 79,5.6,2.3,1.6,0.3,4.25,2.65,0.83
+SKU00080,Fasteners,Fasteners item 80,5.5,2.5,1.0,0.26,5.21,2.74,1.12
+SKU00081,Fasteners,Fasteners item 81,4.3,3.7,1.5,0.33,3.56,1.82,1.3
+SKU00082,Fasteners,Fasteners item 82,5.9,3.5,1.4,0.33,6.5,3.33,0.9
+SKU00083,Fasteners,Fasteners item 83,3.2,2.0,1.0,0.1,8.89,4.57,1.01
+SKU00084,Fasteners,Fasteners item 84,5.6,3.8,1.9,0.68,16.71,10.07,0.8
+SKU00085,Fasteners,Fasteners item 85,3.5,2.1,1.5,0.13,16.09,8.87,1.23
+SKU00086,Fasteners,Fasteners item 86,3.8,3.7,0.9,0.13,7.59,4.86,1.25
+SKU00087,Fasteners,Fasteners item 87,4.2,3.5,1.5,0.26,4.71,2.36,1.18
+SKU00088,Fasteners,Fasteners item 88,5.8,3.8,0.8,0.21,2.71,1.79,1.35
+SKU00089,Fasteners,Fasteners item 89,3.3,3.8,1.3,0.27,2.43,1.5,0.89
+SKU00090,Fasteners,Fasteners item 90,4.7,3.0,0.8,0.1,6.09,4.0,1.08
+SKU00091,Fasteners,Fasteners item 91,3.5,3.9,0.9,0.13,3.79,2.35,0.7
+SKU00092,Fasteners,Fasteners item 92,5.6,2.5,0.5,0.1,4.53,2.88,1.34
+SKU00093,Fasteners,Fasteners item 93,5.0,1.8,1.3,0.12,9.41,4.73,1.15
+SKU00094,Fasteners,Fasteners item 94,4.5,3.5,0.6,0.14,3.47,1.91,0.99
+SKU00095,Fasteners,Fasteners item 95,5.9,1.6,1.8,0.17,8.43,4.47,1.44
+SKU00096,Fasteners,Fasteners item 96,5.8,1.6,1.5,0.15,2.16,1.31,1.33
+SKU00097,Fasteners,Fasteners item 97,2.6,3.2,1.7,0.15,4.68,2.38,0.93
+SKU00098,Fasteners,Fasteners item 98,4.5,2.2,1.8,0.23,16.87,8.39,0.85
+SKU00099,Fasteners,Fasteners item 99,3.0,1.8,0.9,0.1,3.17,1.92,1.33
+SKU00100,Fasteners,Fasteners item 100,3.0,3.2,0.5,0.1,16.47,8.29,0.87
+SKU00101,Fasteners,Fasteners item 101,5.3,3.8,1.1,0.21,2.06,1.32,1.32
+SKU00102,Fasteners,Fasteners item 102,3.7,2.0,1.9,0.14,3.65,2.41,1.46
+SKU00103,Fasteners,Fasteners item 103,4.5,3.5,0.5,0.1,10.16,6.41,1.03
+SKU00104,Fasteners,Fasteners item 104,4.7,2.8,1.4,0.19,3.13,1.94,1.08
+SKU00105,Fasteners,Fasteners item 105,4.9,3.7,0.7,0.15,3.77,2.1,0.75
+SKU00106,Fasteners,Fasteners item 106,4.5,2.0,0.6,0.1,14.43,8.08,1.0
+SKU00107,Fasteners,Fasteners item 107,5.1,1.6,1.7,0.17,3.88,2.34,1.35
+SKU00108,Fasteners,Fasteners item 108,4.8,2.6,1.2,0.21,2.72,1.8,1.22
+SKU00109,Fasteners,Fasteners item 109,5.5,1.9,1.6,0.11,6.4,3.93,1.1
+SKU00110,Fasteners,Fasteners item 110,2.2,2.2,0.6,0.1,4.89,2.78,1.02
+SKU00111,Fasteners,Fasteners item 111,5.9,2.3,1.4,0.21,8.31,4.98,1.23
+SKU00112,Fasteners,Fasteners item 112,3.8,3.4,0.5,0.1,2.27,1.19,0.83
+SKU00113,Fasteners,Fasteners item 113,5.1,3.9,0.8,0.19,4.26,2.27,0.76
+SKU00114,Fasteners,Fasteners item 114,4.5,2.2,1.1,0.23,3.51,2.17,0.8
+SKU00115,Fasteners,Fasteners item 115,3.5,1.6,1.0,0.1,3.09,1.84,1.3
+SKU00116,Fasteners,Fasteners item 116,5.9,2.5,0.7,0.21,4.42,2.5,1.51
+SKU00117,Fasteners,Fasteners item 117,5.2,2.1,0.6,0.11,4.83,2.55,1.37
+SKU00118,Fasteners,Fasteners item 118,2.0,1.5,0.5,0.1,13.36,8.14,0.75
+SKU00119,Fasteners,Fasteners item 119,3.2,2.7,0.6,0.1,17.17,9.06,1.35
+SKU00120,Fasteners,Fasteners item 120,3.9,3.0,1.0,0.1,3.26,1.62,0.71
+SKU00121,Fasteners,Fasteners item 121,5.1,3.1,0.5,0.12,11.7,7.26,0.91
+SKU00122,Fasteners,Fasteners item 122,2.2,1.9,0.7,0.1,5.12,3.23,1.14
+SKU00123,Fasteners,Fasteners item 123,3.8,2.3,1.7,0.14,6.84,3.84,0.74
+SKU00124,Fasteners,Fasteners item 124,5.7,2.4,0.8,0.16,2.84,1.8,0.85
+SKU00125,Fasteners,Fasteners item 125,4.6,2.0,0.7,0.1,4.24,2.23,1.08
+SKU00126,Fasteners,Fasteners item 126,5.0,2.6,0.7,0.11,4.74,2.51,0.94
+SKU00127,Fasteners,Fasteners item 127,5.7,2.9,0.6,0.15,14.4,8.88,0.88
+SKU00128,Fasteners,Fasteners item 128,5.9,3.8,1.3,0.36,6.67,3.42,1.45
+SKU00129,Fasteners,Fasteners item 129,4.6,2.0,1.7,0.2,2.33,1.54,1.35
+SKU00130,Fasteners,Fasteners item 130,3.9,2.8,1.7,0.24,8.55,4.34,1.43
+SKU00131,Fasteners,Fasteners item 131,4.9,2.5,1.2,0.34,7.08,4.29,1.49
+SKU00132,Fasteners,Fasteners item 132,3.2,3.8,0.9,0.16,2.97,1.7,0.88
+SKU00133,Fasteners,Fasteners item 133,3.5,3.3,1.0,0.11,10.67,6.01,0.67
+SKU00134,Fasteners,Fasteners item 134,4.2,3.2,1.1,0.17,3.79,2.48,0.92
+SKU00135,Fasteners,Fasteners item 135,3.7,1.9,0.7,0.1,7.93,4.92,1.2
+SKU00136,Fasteners,Fasteners item 136,4.5,3.1,0.7,0.1,15.63,8.89,0.9
+SKU00137,Fasteners,Fasteners item 137,3.3,2.6,1.6,0.2,11.29,5.73,1.07
+SKU00138,Fasteners,Fasteners item 138,5.5,2.0,1.2,0.15,2.05,1.22,1.09
+SKU00139,Fasteners,Fasteners item 139,4.0,3.3,1.2,0.13,12.02,7.02,0.72
+SKU00140,Fasteners,Fasteners item 140,5.3,3.6,0.9,0.17,6.13,3.64,1.09
+SKU00141,Fasteners,Fasteners item 141,4.8,2.6,1.5,0.39,12.92,7.04,0.8
+SKU00142,Fasteners,Fasteners item 142,4.4,3.1,1.6,0.18,6.63,4.21,1.06
+SKU00143,Fasteners,Fasteners item 143,5.9,3.6,1.4,0.22,7.68,4.59,1.25
+SKU00144,Fasteners,Fasteners item 144,2.9,2.9,1.7,0.15,2.69,1.47,1.18
+SKU00145,Fasteners,Fasteners item 145,4.4,1.6,1.5,0.1,2.32,1.46,1.15
+SKU00146,Fasteners,Fasteners item 146,4.7,2.7,1.8,0.35,2.15,1.1,1.02
+SKU00147,Fasteners,Fasteners item 147,4.8,2.9,0.6,0.1,8.36,5.05,1.39
+SKU00148,Fasteners,Fasteners item 148,2.2,2.4,1.4,0.1,4.38,2.36,0.96
+SKU00149,Fasteners,Fasteners item 149,5.2,2.8,1.9,0.32,9.38,5.71,1.24
+SKU00150,Fasteners,Fasteners item 150,2.7,3.2,1.6,0.13,6.65,3.81,1.0
+SKU00151,Fasteners,Fasteners item 151,3.2,2.6,1.1,0.14,8.52,5.46,0.98
+SKU00152,Fasteners,Fasteners item 152,4.0,2.0,0.8,0.1,2.48,1.29,1.09
+SKU00153,Fasteners,Fasteners item 153,3.2,2.6,1.9,0.21,5.57,2.84,0.99
+SKU00154,Fasteners,Fasteners item 154,3.4,3.9,0.9,0.15,8.1,5.36,1.05
+SKU00155,Fasteners,Fasteners item 155,5.2,3.4,1.9,0.26,5.76,3.5,1.07
+SKU00156,Fasteners,Fasteners item 156,2.7,3.2,0.8,0.1,8.03,5.27,1.08
+SKU00157,Fasteners,Fasteners item 157,2.4,2.6,1.4,0.1,4.51,2.85,0.73
+SKU00158,Fasteners,Fasteners item 158,3.5,3.9,1.2,0.15,6.97,4.53,1.42
+SKU00159,Fasteners,Fasteners item 159,2.3,3.1,1.8,0.17,2.69,1.71,1.44
+SKU00160,Fasteners,Fasteners item 160,3.0,2.0,1.0,0.1,2.04,1.09,0.67
+SKU00161,Fasteners,Fasteners item 161,5.8,2.7,0.6,0.14,8.39,4.74,0.76
+SKU00162,Fasteners,Fasteners item 162,4.1,1.9,1.0,0.1,3.4,1.95,1.0
+SKU00163,Fasteners,Fasteners item 163,5.9,2.8,0.5,0.1,12.32,7.8,1.15
+SKU00164,Fasteners,Fasteners item 164,5.0,3.8,0.9,0.26,2.16,1.09,1.44
+SKU00165,Fasteners,Fasteners item 165,3.1,3.6,1.9,0.29,2.33,1.23,1.18
+SKU00166,Fasteners,Fasteners item 166,3.6,3.0,1.3,0.14,5.39,3.29,1.09
+SKU00167,Fasteners,Fasteners item 167,3.5,3.1,1.7,0.25,3.13,2.04,0.8
+SKU00168,Fasteners,Fasteners item 168,5.4,2.4,0.7,0.12,6.8,3.91,0.76
+SKU00169,Fasteners,Fasteners item 169,4.5,2.7,1.9,0.28,3.16,1.7,0.83
+SKU00170,Fasteners,Fasteners item 170,5.8,2.7,1.9,0.32,7.75,3.97,0.78
+SKU00171,Fasteners,Fasteners item 171,5.4,2.8,1.0,0.18,7.49,3.95,0.99
+SKU00172,Fasteners,Fasteners item 172,2.5,2.8,1.7,0.15,12.88,7.39,1.24
+SKU00173,Fasteners,Fasteners item 173,3.6,1.6,0.6,0.1,7.25,3.84,0.74
+SKU00174,Fasteners,Fasteners item 174,3.0,3.5,1.6,0.21,2.36,1.47,0.67
+SKU00175,Fasteners,Fasteners item 175,3.5,3.1,0.7,0.1,8.15,4.83,0.9
+SKU00176,Fasteners,Fasteners item 176,3.4,2.7,1.9,0.24,11.09,7.33,1.33
+SKU00177,Fasteners,Fasteners item 177,2.9,1.9,0.6,0.1,5.85,3.44,0.75
+SKU00178,Fasteners,Fasteners item 178,3.6,3.3,1.8,0.27,4.67,3.02,1.28
+SKU00179,Fasteners,Fasteners item 179,4.1,3.6,0.6,0.14,3.02,1.69,1.46
+SKU00180,Fasteners,Fasteners item 180,2.8,2.7,1.3,0.1,3.48,1.86,0.68
+SKU00181,Fasteners,Fasteners item 181,4.9,3.0,1.1,0.23,14.03,8.23,0.92
+SKU00182,Fasteners,Fasteners item 182,4.0,3.3,1.1,0.2,7.24,4.23,0.91
+SKU00183,Fasteners,Fasteners item 183,4.8,2.3,1.6,0.18,10.98,6.24,0.74
+SKU00184,Fasteners,Fasteners item 184,3.9,3.3,0.5,0.1,14.08,7.89,0.83
+SKU00185,Fasteners,Fasteners item 185,3.7,3.8,1.6,0.3,4.59,2.55,1.38
+SKU00186,Fasteners,Fasteners item 186,4.3,3.8,0.7,0.19,16.5,8.85,1.39
+SKU00187,Fasteners,Fasteners item 187,2.6,2.7,0.5,0.1,6.1,3.68,1.08
+SKU00188,Fasteners,Fasteners item 188,2.6,2.8,0.9,0.1,2.23,1.36,0.96
+SKU00189,Fasteners,Fasteners item 189,3.0,3.9,1.4,0.21,4.35,2.2,1.34
+SKU00190,Fasteners,Fasteners item 190,2.0,1.6,1.2,0.1,4.6,2.74,1.01
+SKU00191,Fasteners,Fasteners item 191,5.0,2.7,0.9,0.12,16.51,10.47,1.23
+SKU00192,Fasteners,Fasteners item 192,2.3,1.5,0.6,0.1,7.32,3.95,1.0
+SKU00193,Fasteners,Fasteners item 193,5.1,2.1,0.6,0.1,11.78,6.17,1.26
+SKU00194,Fasteners,Fasteners item 194,3.5,1.7,0.8,0.1,4.88,2.74,1.06
+SKU00195,Fasteners,Fasteners item 195,2.8,3.0,0.7,0.1,3.04,1.9,1.34
+SKU00196,Fasteners,Fasteners item 196,2.9,2.3,0.8,0.1,6.61,3.38,0.94
+SKU00197,Fasteners,Fasteners item 197,5.6,3.9,1.8,0.46,4.02,2.01,1.02
+SKU00198,Fasteners,Fasteners item 198,4.7,4.0,1.5,0.54,11.6,6.26,1.41
+SKU00199,Fasteners,Fasteners item 199,2.5,2.7,1.6,0.21,6.98,3.68,1.23
+SKU00200,Fasteners,Fasteners item 200,3.7,3.8,0.7,0.1,6.12,3.42,0.75
+SKU00201,Fasteners,Fasteners item 201,5.7,3.3,1.8,0.46,2.8,1.86,1.24
+SKU00202,Fasteners,Fasteners item 202,2.3,3.0,1.5,0.14,2.26,1.27,1.09
+SKU00203,Fasteners,Fasteners item 203,4.6,1.5,0.8,0.1,7.55,3.89,1.09
+SKU00204,Fasteners,Fasteners item 204,3.0,1.6,1.0,0.1,4.94,2.8,1.21
+SKU00205,Fasteners,Fasteners item 205,2.7,1.5,1.7,0.1,5.82,3.56,1.03
+SKU00206,Fasteners,Fasteners item 206,4.4,1.6,0.8,0.1,2.61,1.42,1.18
+SKU00207,Fasteners,Fasteners item 207,5.4,2.9,1.5,0.26,7.3,3.97,0.72
+SKU00208,Fasteners,Fasteners item 208,2.3,2.8,0.6,0.1,9.89,6.21,1.33
+SKU00209,Fasteners,Fasteners item 209,5.1,3.7,1.1,0.36,10.4,5.34,1.29
+SKU00210,Fasteners,Fasteners item 210,3.9,1.7,0.6,0.1,3.84,2.13,0.87
+SKU00211,Fasteners,Fasteners item 211,2.7,3.7,2.0,0.18,9.16,5.0,1.26
+SKU00212,Fasteners,Fasteners item 212,4.3,2.4,0.9,0.14,12.13,7.51,1.0
+SKU00213,Fasteners,Fasteners item 213,4.9,3.5,1.8,0.5,14.43,9.29,1.02
+SKU00214,Fasteners,Fasteners item 214,2.5,3.4,1.2,0.1,5.92,3.01,0.81
+SKU00215,Fasteners,Fasteners item 215,5.3,3.4,0.8,0.16,9.36,6.2,1.48
+SKU00216,Fasteners,Fasteners item 216,4.9,1.6,1.6,0.23,2.98,1.77,1.13
+SKU00217,Fasteners,Fasteners item 217,2.3,1.8,0.7,0.1,7.27,3.66,1.2
+SKU00218,Fasteners,Fasteners item 218,3.2,2.8,1.9,0.16,4.04,2.24,1.41
+SKU00219,Fasteners,Fasteners item 219,5.3,3.2,1.9,0.37,12.5,6.73,1.48
+SKU00220,Fasteners,Fasteners item 220,2.1,2.1,0.9,0.1,4.13,2.68,1.39
+SKU00221,Hardware,Hardware item 221,8.1,5.5,2.9,0.76,11.83,7.15,1.12
+SKU00222,Hardware,Hardware item 222,8.8,4.4,1.1,0.19,20.41,12.98,1.42
+SKU00223,Hardware,Hardware item 223,8.5,3.6,2.4,0.49,9.72,6.27,1.42
+SKU00224,Hardware,Hardware item 224,6.0,5.9,2.1,0.44,8.09,5.17,1.47
+SKU00225,Hardware,Hardware item 225,8.8,5.9,1.9,0.77,13.2,8.62,1.46
+SKU00226,Hardware,Hardware item 226,6.5,5.5,2.5,0.7,6.47,4.1,1.03
+SKU00227,Hardware,Hardware item 227,8.6,4.4,1.4,0.36,6.53,4.36,1.18
+SKU00228,Hardware,Hardware item 228,3.2,3.8,2.8,0.19,18.38,12.66,1.15
+SKU00229,Hardware,Hardware item 229,5.9,4.5,1.3,0.29,30.92,20.32,1.23
+SKU00230,Hardware,Hardware item 230,8.5,5.9,1.6,0.48,18.87,13.1,1.53
+SKU00231,Hardware,Hardware item 231,6.5,4.4,2.4,0.41,29.91,20.56,1.2
+SKU00232,Hardware,Hardware item 232,7.2,3.9,1.5,0.19,4.02,2.53,0.82
+SKU00233,Hardware,Hardware item 233,5.5,3.0,2.7,0.2,13.18,8.6,1.14
+SKU00234,Hardware,Hardware item 234,4.9,5.4,2.6,0.32,34.7,22.62,0.97
+SKU00235,Hardware,Hardware item 235,4.9,4.2,1.2,0.17,8.08,5.02,1.15
+SKU00236,Hardware,Hardware item 236,6.6,2.6,2.5,0.33,4.72,2.82,0.88
+SKU00237,Hardware,Hardware item 237,9.9,2.2,1.4,0.13,17.94,11.46,1.36
+SKU00238,Hardware,Hardware item 238,4.8,4.8,1.8,0.26,13.12,8.04,0.91
+SKU00239,Hardware,Hardware item 239,3.9,5.6,1.2,0.22,20.95,14.27,0.97
+SKU00240,Hardware,Hardware item 240,5.9,2.0,1.9,0.1,5.08,3.15,0.86
+SKU00241,Hardware,Hardware item 241,3.7,3.5,1.4,0.11,28.12,16.0,1.25
+SKU00242,Hardware,Hardware item 242,8.9,2.7,1.4,0.16,18.79,11.58,1.15
+SKU00243,Hardware,Hardware item 243,5.5,3.4,2.6,0.27,23.7,15.5,0.71
+SKU00244,Hardware,Hardware item 244,3.5,5.2,2.5,0.25,9.85,5.91,1.02
+SKU00245,Hardware,Hardware item 245,4.3,4.2,1.8,0.16,18.17,11.78,0.8
+SKU00246,Hardware,Hardware item 246,4.4,2.3,1.3,0.1,11.28,7.81,1.31
+SKU00247,Hardware,Hardware item 247,9.7,5.2,2.4,0.68,16.91,9.92,1.01
+SKU00248,Hardware,Hardware item 248,4.6,3.3,1.6,0.11,29.26,18.71,1.18
+SKU00249,Hardware,Hardware item 249,9.6,3.8,2.9,0.7,29.11,20.03,1.55
+SKU00250,Hardware,Hardware item 250,3.3,5.7,2.4,0.28,12.75,8.16,1.16
+SKU00251,Hardware,Hardware item 251,6.9,3.0,2.7,0.33,6.96,4.33,0.87
+SKU00252,Hardware,Hardware item 252,10.0,2.3,2.2,0.43,11.31,7.21,0.89
+SKU00253,Hardware,Hardware item 253,7.8,3.3,1.3,0.32,29.16,17.3,1.36
+SKU00254,Hardware,Hardware item 254,6.9,2.7,1.9,0.15,7.6,4.63,1.3
+SKU00255,Hardware,Hardware item 255,5.7,5.6,1.1,0.23,9.65,5.8,0.78
+SKU00256,Hardware,Hardware item 256,9.5,3.8,1.8,0.39,8.38,4.98,1.08
+SKU00257,Hardware,Hardware item 257,8.4,5.0,1.7,0.23,5.43,3.31,1.08
+SKU00258,Hardware,Hardware item 258,5.3,3.5,1.0,0.1,34.03,19.74,1.23
+SKU00259,Hardware,Hardware item 259,9.1,4.6,2.2,0.35,9.49,5.21,1.47
+SKU00260,Hardware,Hardware item 260,9.7,4.0,2.9,0.52,9.61,6.57,1.04
+SKU00261,Hardware,Hardware item 261,6.3,2.3,2.9,0.17,13.92,9.37,1.16
+SKU00262,Hardware,Hardware item 262,8.8,6.0,1.6,0.46,26.4,16.66,0.93
+SKU00263,Hardware,Hardware item 263,8.7,2.5,1.8,0.26,6.91,4.27,0.94
+SKU00264,Hardware,Hardware item 264,4.5,5.6,2.8,0.57,20.11,12.74,1.46
+SKU00265,Hardware,Hardware item 265,5.6,4.8,1.9,0.43,27.2,15.79,1.39
+SKU00266,Hardware,Hardware item 266,9.5,5.8,2.3,0.48,24.98,16.61,0.94
+SKU00267,Hardware,Hardware item 267,8.1,2.9,1.0,0.13,34.57,21.18,1.14
+SKU00268,Hardware,Hardware item 268,5.9,4.3,2.2,0.41,4.11,2.34,0.93
+SKU00269,Hardware,Hardware item 269,8.4,2.8,2.1,0.19,4.13,2.55,1.01
+SKU00270,Hardware,Hardware item 270,6.2,5.0,2.4,0.84,5.01,3.11,0.81
+SKU00271,Hardware,Hardware item 271,8.7,3.9,1.8,0.43,25.66,16.59,0.79
+SKU00272,Hardware,Hardware item 272,6.4,4.7,1.5,0.21,11.54,7.82,0.99
+SKU00273,Hardware,Hardware item 273,3.8,4.7,2.1,0.21,14.37,9.0,1.42
+SKU00274,Hardware,Hardware item 274,7.7,4.6,1.3,0.35,7.17,4.08,0.91
+SKU00275,Hardware,Hardware item 275,9.2,2.5,2.8,0.38,5.75,3.46,0.9
+SKU00276,Hardware,Hardware item 276,5.4,5.5,1.2,0.27,13.18,8.69,1.22
+SKU00277,Hardware,Hardware item 277,7.6,4.2,1.4,0.18,13.89,8.51,1.09
+SKU00278,Hardware,Hardware item 278,7.2,4.3,3.0,0.89,13.61,9.17,1.36
+SKU00279,Hardware,Hardware item 279,6.4,2.9,1.5,0.18,15.53,9.55,1.39
+SKU00280,Hardware,Hardware item 280,8.6,5.8,3.0,1.05,23.25,14.07,1.5
+SKU00281,Hardware,Hardware item 281,3.3,2.2,1.2,0.1,16.88,11.6,1.16
+SKU00282,Hardware,Hardware item 282,6.8,3.0,1.8,0.22,31.79,18.82,1.44
+SKU00283,Hardware,Hardware item 283,5.0,5.2,2.8,0.35,8.26,4.81,0.84
+SKU00284,Hardware,Hardware item 284,5.3,5.1,2.7,0.36,16.42,10.58,1.4
+SKU00285,Hardware,Hardware item 285,6.0,3.9,1.4,0.25,24.1,13.63,0.81
+SKU00286,Hardware,Hardware item 286,6.2,3.9,2.2,0.33,23.34,13.92,0.74
+SKU00287,Hardware,Hardware item 287,5.7,4.5,2.9,0.34,25.5,14.5,1.35
+SKU00288,Hardware,Hardware item 288,8.5,2.8,1.6,0.19,8.56,5.27,0.79
+SKU00289,Hardware,Hardware item 289,4.9,3.4,1.6,0.12,5.15,3.11,1.35
+SKU00290,Hardware,Hardware item 290,3.6,5.7,1.9,0.24,18.69,12.93,1.09
+SKU00291,Hardware,Hardware item 291,8.3,2.7,2.9,0.31,6.32,4.33,1.46
+SKU00292,Hardware,Hardware item 292,9.0,5.5,1.7,0.58,4.23,2.37,1.39
+SKU00293,Hardware,Hardware item 293,7.9,3.9,1.5,0.19,16.18,10.61,1.19
+SKU00294,Hardware,Hardware item 294,4.1,5.5,1.6,0.24,24.22,15.22,0.73
+SKU00295,Hardware,Hardware item 295,9.8,5.7,1.6,0.52,17.08,11.81,1.36
+SKU00296,Hardware,Hardware item 296,3.7,2.8,2.8,0.17,5.04,3.06,0.83
+SKU00297,Hardware,Hardware item 297,4.0,4.7,1.4,0.21,5.17,3.31,1.38
+SKU00298,Hardware,Hardware item 298,8.6,5.0,1.3,0.25,15.23,8.66,0.91
+SKU00299,Hardware,Hardware item 299,3.1,2.7,2.7,0.13,22.37,15.17,0.84
+SKU00300,Hardware,Hardware item 300,3.1,3.1,1.4,0.1,7.62,4.51,0.94
+SKU00301,Hardware,Hardware item 301,6.4,3.1,1.6,0.21,31.46,21.02,1.46
+SKU00302,Hardware,Hardware item 302,9.9,4.8,3.0,0.74,4.05,2.77,1.04
+SKU00303,Hardware,Hardware item 303,9.6,4.0,1.9,0.51,6.23,3.46,1.41
+SKU00304,Hardware,Hardware item 304,8.4,3.5,2.9,0.45,20.77,11.57,0.98
+SKU00305,Hardware,Hardware item 305,4.4,5.3,1.7,0.13,11.6,7.08,1.46
+SKU00306,Hardware,Hardware item 306,6.6,5.8,2.7,0.54,22.79,13.27,0.84
+SKU00307,Hardware,Hardware item 307,6.1,3.1,1.9,0.17,17.46,10.36,1.52
+SKU00308,Hardware,Hardware item 308,3.8,2.8,2.9,0.17,4.21,2.66,1.34
+SKU00309,Hardware,Hardware item 309,7.1,3.3,1.3,0.24,8.57,4.87,1.18
+SKU00310,Hardware,Hardware item 310,3.1,3.4,3.0,0.16,10.45,6.0,1.04
+SKU00311,Hardware,Hardware item 311,8.4,4.6,2.6,0.98,23.26,12.7,1.08
+SKU00312,Hardware,Hardware item 312,3.9,2.4,2.7,0.16,10.56,6.89,0.95
+SKU00313,Hardware,Hardware item 313,7.4,2.2,2.0,0.18,7.23,4.13,1.44
+SKU00314,Hardware,Hardware item 314,3.4,3.5,1.1,0.1,13.13,7.48,1.19
+SKU00315,Hardware,Hardware item 315,5.1,4.2,2.4,0.25,8.98,5.07,0.94
+SKU00316,Hardware,Hardware item 316,5.5,4.4,2.6,0.77,11.0,7.2,0.98
+SKU00317,Hardware,Hardware item 317,7.8,4.8,1.9,0.35,11.22,6.77,1.15
+SKU00318,Hardware,Hardware item 318,6.4,5.7,2.2,0.81,15.94,9.85,1.23
+SKU00319,Hardware,Hardware item 319,4.2,3.9,2.5,0.21,28.67,19.03,0.84
+SKU00320,Hardware,Hardware item 320,4.7,4.6,1.9,0.29,18.26,10.47,1.44
+SKU00321,Hardware,Hardware item 321,7.1,4.2,2.4,0.42,16.3,10.49,0.97
+SKU00322,Hardware,Hardware item 322,4.5,4.6,1.9,0.34,16.54,10.08,1.46
+SKU00323,Hardware,Hardware item 323,4.8,3.2,1.2,0.13,20.19,11.27,1.08
+SKU00324,Hardware,Hardware item 324,4.9,5.5,2.5,0.41,8.36,4.86,1.09
+SKU00325,Hardware,Hardware item 325,3.5,3.4,2.4,0.19,23.89,14.61,1.24
+SKU00326,Hardware,Hardware item 326,9.0,2.0,2.6,0.18,6.24,3.81,0.85
+SKU00327,Hardware,Hardware item 327,5.7,5.7,1.4,0.35,27.38,17.81,0.98
+SKU00328,Hardware,Hardware item 328,9.5,4.2,1.2,0.22,29.31,16.5,1.18
+SKU00329,Hardware,Hardware item 329,6.6,3.1,2.3,0.33,13.46,7.63,1.47
+SKU00330,Hardware,Hardware item 330,9.2,4.8,1.6,0.4,7.8,5.39,1.52
+SKU00331,Hardware,Hardware item 331,4.9,5.4,2.7,0.4,4.71,3.16,1.41
+SKU00332,Hardware,Hardware item 332,4.5,2.0,2.5,0.1,7.74,4.45,1.29
+SKU00333,Hardware,Hardware item 333,9.9,3.0,1.2,0.2,4.3,2.75,1.22
+SKU00334,Hardware,Hardware item 334,9.8,3.6,2.2,0.36,13.04,8.57,1.38
+SKU00335,Hardware,Hardware item 335,8.0,4.3,2.9,0.69,6.94,4.46,0.98
+SKU00336,Hardware,Hardware item 336,5.7,3.6,2.1,0.3,7.14,4.11,0.77
+SKU00337,Hardware,Hardware item 337,8.8,5.3,2.8,0.83,32.42,17.7,0.81
+SKU00338,Hardware,Hardware item 338,3.5,2.0,1.4,0.1,16.18,10.25,1.46
+SKU00339,Hardware,Hardware item 339,5.6,6.0,2.5,0.35,8.29,5.56,1.1
+SKU00340,Hardware,Hardware item 340,7.8,3.0,2.8,0.29,28.15,16.83,0.83
+SKU00341,Hardware,Hardware item 341,4.9,2.5,2.1,0.11,7.64,5.24,0.83
+SKU00342,Hardware,Hardware item 342,5.0,3.1,2.3,0.19,24.5,13.76,1.27
+SKU00343,Hardware,Hardware item 343,3.4,5.0,2.4,0.25,8.27,4.79,1.12
+SKU00344,Hardware,Hardware item 344,5.2,2.9,2.4,0.31,17.28,11.11,1.08
+SKU00345,Hardware,Hardware item 345,8.3,2.8,1.8,0.15,8.07,5.15,1.0
+SKU00346,Hardware,Hardware item 346,8.0,4.3,2.4,0.49,27.73,19.11,1.2
+SKU00347,Hardware,Hardware item 347,6.1,3.2,2.4,0.31,8.99,5.33,1.38
+SKU00348,Hardware,Hardware item 348,7.9,3.0,1.8,0.22,10.67,6.91,1.0
+SKU00349,Hardware,Hardware item 349,8.8,5.0,2.2,0.57,23.34,14.22,1.37
+SKU00350,Hardware,Hardware item 350,5.6,3.8,1.4,0.1,11.82,7.64,1.42
+SKU00351,Hardware,Hardware item 351,4.9,3.3,2.8,0.25,19.08,12.0,1.17
+SKU00352,Hardware,Hardware item 352,8.9,3.6,2.0,0.43,33.26,20.01,1.03
+SKU00353,Hardware,Hardware item 353,4.0,4.6,1.0,0.14,9.65,6.31,1.13
+SKU00354,Hardware,Hardware item 354,7.1,5.7,1.4,0.39,20.84,13.37,1.0
+SKU00355,Hardware,Hardware item 355,6.0,2.1,1.2,0.1,13.86,7.61,1.39
+SKU00356,Hardware,Hardware item 356,8.7,2.5,1.6,0.18,4.11,2.44,0.88
+SKU00357,Hardware,Hardware item 357,4.0,4.2,2.9,0.33,7.77,5.27,1.44
+SKU00358,Hardware,Hardware item 358,8.8,2.4,1.7,0.39,5.69,3.27,0.91
+SKU00359,Hardware,Hardware item 359,7.5,3.5,1.3,0.47,32.81,22.15,1.53
+SKU00360,Hardware,Hardware item 360,7.7,3.1,2.5,0.39,7.07,4.72,1.34
+SKU00361,Hardware,Hardware item 361,8.8,2.3,2.0,0.21,10.11,6.12,1.13
+SKU00362,Hardware,Hardware item 362,3.8,3.5,1.1,0.11,12.69,7.19,1.02
+SKU00363,Hardware,Hardware item 363,3.4,3.4,1.1,0.1,5.64,3.19,1.39
+SKU00364,Hardware,Hardware item 364,6.4,3.0,1.2,0.22,25.89,16.28,0.85
+SKU00365,Hardware,Hardware item 365,9.3,2.5,2.9,0.4,31.09,17.69,0.81
+SKU00366,Hardware,Hardware item 366,3.4,2.2,1.6,0.1,21.82,14.32,0.73
+SKU00367,Hardware,Hardware item 367,3.2,2.7,2.3,0.14,31.37,17.66,1.29
+SKU00368,Hardware,Hardware item 368,4.3,2.5,1.9,0.11,26.16,17.47,0.87
+SKU00369,Hardware,Hardware item 369,9.1,4.2,2.5,0.72,6.4,4.05,1.35
+SKU00370,Hardware,Hardware item 370,6.2,2.2,2.7,0.18,16.99,11.66,0.78
+SKU00371,Hardware,Hardware item 371,5.7,3.4,1.6,0.19,10.57,6.13,0.96
+SKU00372,Hardware,Hardware item 372,7.8,4.3,1.2,0.18,4.44,2.54,0.84
+SKU00373,Hardware,Hardware item 373,3.6,3.0,1.4,0.1,14.67,9.58,0.99
+SKU00374,Hardware,Hardware item 374,8.1,5.6,2.4,0.78,16.68,9.22,0.79
+SKU00375,Hardware,Hardware item 375,6.1,2.0,1.5,0.1,4.63,3.02,1.2
+SKU00376,Hardware,Hardware item 376,4.8,4.3,1.3,0.16,19.34,12.58,0.83
+SKU00377,Hardware,Hardware item 377,7.0,2.2,1.9,0.25,26.3,17.59,0.87
+SKU00378,Hardware,Hardware item 378,6.6,3.6,2.0,0.4,8.97,6.12,1.08
+SKU00379,Hardware,Hardware item 379,8.3,2.9,1.3,0.24,28.37,19.26,1.3
+SKU00380,Hardware,Hardware item 380,8.0,2.9,2.1,0.31,32.84,21.4,1.45
+SKU00381,Hardware,Hardware item 381,6.9,2.2,1.1,0.1,15.1,9.98,1.52
+SKU00382,Hardware,Hardware item 382,4.2,4.8,2.8,0.39,4.72,2.7,0.88
+SKU00383,Hardware,Hardware item 383,7.2,5.9,1.4,0.26,9.59,6.35,1.54
+SKU00384,Hardware,Hardware item 384,3.8,5.3,1.4,0.18,5.0,2.84,0.68
+SKU00385,Hardware,Hardware item 385,7.6,3.1,2.8,0.22,29.45,16.51,1.41
+SKU00386,Hardware,Hardware item 386,9.4,3.7,2.6,0.5,18.35,10.27,1.0
+SKU00387,Hardware,Hardware item 387,9.8,5.8,2.7,0.7,8.06,4.85,0.96
+SKU00388,Hardware,Hardware item 388,9.7,4.3,1.3,0.37,10.61,7.16,1.33
+SKU00389,Hardware,Hardware item 389,3.6,3.1,1.4,0.12,12.63,6.93,1.34
+SKU00390,Hardware,Hardware item 390,3.5,2.9,1.0,0.1,29.62,16.13,1.33
+SKU00391,Hardware,Hardware item 391,5.8,2.1,2.4,0.26,23.47,15.06,0.93
+SKU00392,Hardware,Hardware item 392,6.4,2.1,1.8,0.16,5.17,2.98,1.07
+SKU00393,Hardware,Hardware item 393,5.3,5.1,2.6,0.32,13.47,7.74,1.5
+SKU00394,Hardware,Hardware item 394,5.7,3.3,2.4,0.22,18.65,11.68,0.95
+SKU00395,Hardware,Hardware item 395,7.1,2.1,2.5,0.17,10.84,6.95,0.75
+SKU00396,Hardware,Hardware item 396,9.2,2.1,2.8,0.46,16.08,10.17,1.51
+SKU00397,Hardware,Hardware item 397,6.1,4.2,2.8,0.49,29.57,17.15,1.1
+SKU00398,Hardware,Hardware item 398,5.0,3.5,1.2,0.1,21.48,13.06,1.23
+SKU00399,Hardware,Hardware item 399,5.0,2.2,2.1,0.1,18.19,9.99,1.07
+SKU00400,Hardware,Hardware item 400,5.2,2.9,1.1,0.1,33.32,18.45,1.28
+SKU00401,Hardware,Hardware item 401,8.7,4.6,2.3,0.64,16.48,10.62,0.99
+SKU00402,Hardware,Hardware item 402,6.8,3.1,1.6,0.18,18.72,11.69,0.84
+SKU00403,Hardware,Hardware item 403,4.3,5.9,2.1,0.23,9.69,6.69,1.11
+SKU00404,Hardware,Hardware item 404,9.1,2.9,2.4,0.45,6.84,4.3,1.55
+SKU00405,Hardware,Hardware item 405,9.5,3.4,1.9,0.37,6.66,4.62,1.31
+SKU00406,Hardware,Hardware item 406,9.9,3.8,1.2,0.3,4.38,2.86,1.47
+SKU00407,Hardware,Hardware item 407,8.7,2.3,2.5,0.27,14.73,9.21,1.32
+SKU00408,Hardware,Hardware item 408,7.8,4.5,2.4,0.68,24.09,16.54,1.21
+SKU00409,Hardware,Hardware item 409,9.9,5.2,1.9,0.61,17.78,11.96,1.29
+SKU00410,Hardware,Hardware item 410,6.7,3.1,1.5,0.11,9.99,6.65,1.21
+SKU00411,Hardware,Hardware item 411,9.6,2.8,1.1,0.17,7.4,4.49,0.81
+SKU00412,Hardware,Hardware item 412,6.9,3.0,1.2,0.2,5.06,3.25,1.52
+SKU00413,Hardware,Hardware item 413,7.0,3.3,2.7,0.54,22.11,15.22,0.81
+SKU00414,Hardware,Hardware item 414,7.4,5.2,2.3,0.49,30.38,20.53,1.29
+SKU00415,Hardware,Hardware item 415,3.8,3.2,1.4,0.11,7.39,4.36,1.37
+SKU00416,Hardware,Hardware item 416,5.6,5.3,1.1,0.23,18.02,10.02,0.91
+SKU00417,Hardware,Hardware item 417,3.7,2.8,1.1,0.1,32.11,21.65,1.44
+SKU00418,Hardware,Hardware item 418,9.9,5.7,2.9,1.33,12.2,8.29,0.81
+SKU00419,Hardware,Hardware item 419,4.4,4.9,1.9,0.25,15.14,8.89,1.46
+SKU00420,Hardware,Hardware item 420,5.5,2.6,1.9,0.19,16.91,11.42,0.98
+SKU00421,Hardware,Hardware item 421,3.8,4.1,2.3,0.25,4.82,3.18,0.9
+SKU00422,Hardware,Hardware item 422,3.1,4.4,1.1,0.11,4.67,3.22,0.84
+SKU00423,Hardware,Hardware item 423,8.9,3.2,2.6,0.43,10.91,6.15,0.83
+SKU00424,Hardware,Hardware item 424,4.3,4.6,2.0,0.16,8.55,5.83,1.4
+SKU00425,Hardware,Hardware item 425,9.4,2.4,3.0,0.49,18.73,12.69,1.35
+SKU00426,Hardware,Hardware item 426,5.8,5.8,1.1,0.17,15.45,10.38,1.51
+SKU00427,Hardware,Hardware item 427,8.3,5.6,1.5,0.44,17.71,11.17,1.08
+SKU00428,Hardware,Hardware item 428,9.1,5.6,1.7,0.57,22.25,12.67,1.47
+SKU00429,Hardware,Hardware item 429,7.0,4.7,1.2,0.32,33.89,21.69,0.88
+SKU00430,Hardware,Hardware item 430,7.0,2.5,1.2,0.1,11.37,7.27,0.99
+SKU00431,Hardware,Hardware item 431,5.7,5.7,1.3,0.21,28.56,16.55,0.9
+SKU00432,Hardware,Hardware item 432,9.3,5.1,1.9,0.38,31.79,20.11,1.22
+SKU00433,Hardware,Hardware item 433,4.9,2.8,1.8,0.15,32.41,19.88,1.04
+SKU00434,Hardware,Hardware item 434,9.9,5.0,3.0,0.75,9.58,6.27,1.26
+SKU00435,Hardware,Hardware item 435,7.2,3.1,2.9,0.31,7.97,4.44,1.47
+SKU00436,Hardware,Hardware item 436,6.8,5.8,2.3,0.58,24.15,15.47,1.19
+SKU00437,Hardware,Hardware item 437,6.8,5.0,1.9,0.65,4.44,2.59,1.48
+SKU00438,Hardware,Hardware item 438,4.1,5.0,1.5,0.23,23.31,14.42,1.02
+SKU00439,Hardware,Hardware item 439,9.8,2.0,1.8,0.21,8.29,4.81,1.57
+SKU00440,Hardware,Hardware item 440,6.4,2.1,2.0,0.2,4.14,2.72,1.07
+SKU00441,Hardware,Hardware item 441,5.9,4.2,2.2,0.34,9.52,5.99,1.11
+SKU00442,Hardware,Hardware item 442,6.9,5.2,1.7,0.52,8.38,5.23,1.25
+SKU00443,Hardware,Hardware item 443,6.4,6.0,1.5,0.34,21.77,14.94,1.28
+SKU00444,Hardware,Hardware item 444,7.7,3.3,1.7,0.24,22.57,15.22,1.12
+SKU00445,Hardware,Hardware item 445,4.0,2.3,2.7,0.12,25.99,18.03,0.71
+SKU00446,Hardware,Hardware item 446,5.1,4.6,1.4,0.17,27.29,15.81,0.88
+SKU00447,Hardware,Hardware item 447,5.2,3.5,1.2,0.1,22.22,13.92,0.76
+SKU00448,Hardware,Hardware item 448,3.3,3.1,1.2,0.1,24.47,15.75,0.99
+SKU00449,Hardware,Hardware item 449,6.0,3.3,2.9,0.45,10.57,6.52,1.0
+SKU00450,Hardware,Hardware item 450,9.0,5.1,1.4,0.49,16.17,10.18,0.99
+SKU00451,Hardware,Hardware item 451,7.5,2.3,1.8,0.17,7.47,4.69,1.0
+SKU00452,Hardware,Hardware item 452,6.7,3.1,2.4,0.28,13.45,8.37,1.41
+SKU00453,Hardware,Hardware item 453,6.5,4.1,1.7,0.19,7.67,5.18,1.52
+SKU00454,Hardware,Hardware item 454,8.2,4.8,2.8,0.76,22.71,13.14,1.15
+SKU00455,Hardware,Hardware item 455,4.9,3.2,1.9,0.22,17.34,11.81,0.78
+SKU00456,Hardware,Hardware item 456,7.3,2.5,1.2,0.14,9.4,5.5,1.33
+SKU00457,Hardware,Hardware item 457,6.9,2.8,1.7,0.15,33.89,18.95,1.0
+SKU00458,Hardware,Hardware item 458,6.3,4.0,1.5,0.28,5.88,3.27,1.21
+SKU00459,Hardware,Hardware item 459,4.8,3.4,2.1,0.15,9.1,5.9,0.87
+SKU00460,Hardware,Hardware item 460,5.0,2.6,2.9,0.25,32.44,18.8,1.35
+SKU00461,Hardware,Hardware item 461,5.5,3.3,2.8,0.32,30.88,20.44,1.39
+SKU00462,Hardware,Hardware item 462,9.5,4.5,2.2,0.61,34.95,24.0,1.19
+SKU00463,Hardware,Hardware item 463,4.8,2.1,1.8,0.1,18.28,10.38,1.48
+SKU00464,Hardware,Hardware item 464,7.0,4.8,1.5,0.4,34.36,23.68,0.84
+SKU00465,Hardware,Hardware item 465,8.9,3.1,1.6,0.3,12.39,7.4,1.01
+SKU00466,Hardware,Hardware item 466,3.2,2.3,1.8,0.1,5.64,3.57,0.98
+SKU00467,Hardware,Hardware item 467,7.8,5.3,1.8,0.33,12.13,6.9,1.14
+SKU00468,Hardware,Hardware item 468,5.9,2.8,1.6,0.17,9.2,5.89,1.31
+SKU00469,Hardware,Hardware item 469,6.1,4.3,2.9,0.56,14.48,8.27,1.4
+SKU00470,Hardware,Hardware item 470,6.4,3.0,1.7,0.17,8.65,4.77,1.01
+SKU00471,Hardware,Hardware item 471,10.0,5.3,1.2,0.42,11.58,6.51,1.55
+SKU00472,Hardware,Hardware item 472,8.8,5.8,1.9,0.55,16.39,9.74,0.84
+SKU00473,Hardware,Hardware item 473,9.0,2.7,2.6,0.24,4.66,3.04,0.82
+SKU00474,Hardware,Hardware item 474,7.6,5.4,2.8,0.64,18.0,10.03,1.01
+SKU00475,Hardware,Hardware item 475,5.2,2.6,2.6,0.16,4.6,2.98,1.26
+SKU00476,Hardware,Hardware item 476,8.8,4.8,1.7,0.43,4.54,2.71,0.89
+SKU00477,Hardware,Hardware item 477,9.5,3.0,2.4,0.37,32.94,20.83,0.81
+SKU00478,Hardware,Hardware item 478,8.4,5.3,3.0,0.95,14.28,8.83,1.28
+SKU00479,Hardware,Hardware item 479,7.3,4.2,1.7,0.25,4.85,2.9,0.85
+SKU00480,Hardware,Hardware item 480,9.2,3.5,3.0,0.59,23.1,15.38,1.01
+SKU00481,Electrical,Electrical item 481,11.2,2.1,4.0,0.44,8.73,5.42,1.53
+SKU00482,Electrical,Electrical item 482,11.5,2.6,3.5,0.47,51.89,35.03,0.93
+SKU00483,Electrical,Electrical item 483,4.9,2.7,3.0,0.13,12.37,8.72,1.44
+SKU00484,Electrical,Electrical item 484,7.1,2.4,2.8,0.23,7.99,4.59,1.36
+SKU00485,Electrical,Electrical item 485,9.7,3.0,1.8,0.22,7.2,4.17,1.06
+SKU00486,Electrical,Electrical item 486,6.0,7.1,2.8,0.62,56.45,35.31,1.48
+SKU00487,Electrical,Electrical item 487,8.2,3.2,1.3,0.1,23.02,13.2,1.13
+SKU00488,Electrical,Electrical item 488,7.9,5.9,1.7,0.34,46.89,32.29,1.15
+SKU00489,Electrical,Electrical item 489,5.8,2.4,2.1,0.1,17.53,11.84,0.79
+SKU00490,Electrical,Electrical item 490,8.4,3.9,2.9,0.3,53.58,32.4,1.29
+SKU00491,Electrical,Electrical item 491,3.1,4.0,2.9,0.13,6.05,3.76,1.04
+SKU00492,Electrical,Electrical item 492,9.8,7.0,3.7,0.99,9.68,5.81,0.94
+SKU00493,Electrical,Electrical item 493,10.6,3.1,1.2,0.22,24.21,15.08,1.09
+SKU00494,Electrical,Electrical item 494,4.5,2.2,3.9,0.12,9.35,5.63,1.22
+SKU00495,Electrical,Electrical item 495,5.3,7.3,2.1,0.34,40.6,23.32,1.19
+SKU00496,Electrical,Electrical item 496,8.4,2.0,3.8,0.22,36.19,22.27,1.5
+SKU00497,Electrical,Electrical item 497,7.6,5.0,3.9,0.53,6.13,4.25,0.99
+SKU00498,Electrical,Electrical item 498,10.9,6.4,2.4,0.93,8.94,5.12,0.97
+SKU00499,Electrical,Electrical item 499,7.4,3.8,2.7,0.31,8.88,5.87,1.47
+SKU00500,Electrical,Electrical item 500,7.4,5.5,2.8,0.53,19.59,12.83,1.44
+SKU00501,Electrical,Electrical item 501,7.9,7.5,1.6,0.39,5.96,4.12,1.11
+SKU00502,Electrical,Electrical item 502,8.9,7.7,2.4,0.73,5.04,3.01,1.23
+SKU00503,Electrical,Electrical item 503,3.6,5.9,3.4,0.26,15.29,10.13,0.74
+SKU00504,Electrical,Electrical item 504,5.7,6.3,1.1,0.15,17.34,11.88,1.08
+SKU00505,Electrical,Electrical item 505,11.6,4.6,1.9,0.43,8.41,4.81,1.16
+SKU00506,Electrical,Electrical item 506,7.2,3.2,1.9,0.25,7.02,4.73,0.86
+SKU00507,Electrical,Electrical item 507,11.6,4.1,1.5,0.27,21.06,12.92,1.08
+SKU00508,Electrical,Electrical item 508,5.0,4.1,2.0,0.14,22.51,14.62,1.39
+SKU00509,Electrical,Electrical item 509,4.9,6.3,1.9,0.28,56.35,36.14,1.31
+SKU00510,Electrical,Electrical item 510,4.2,5.6,4.0,0.52,18.51,12.34,1.24
+SKU00511,Electrical,Electrical item 511,4.8,5.4,3.4,0.3,5.67,3.97,1.19
+SKU00512,Electrical,Electrical item 512,4.4,5.3,3.0,0.26,46.04,30.66,1.22
+SKU00513,Electrical,Electrical item 513,3.7,2.7,1.9,0.1,9.87,6.64,0.75
+SKU00514,Electrical,Electrical item 514,11.4,7.9,2.9,1.53,8.98,5.25,1.45
+SKU00515,Electrical,Electrical item 515,4.9,3.6,3.7,0.24,45.22,29.67,1.49
+SKU00516,Electrical,Electrical item 516,4.9,7.3,3.2,0.61,39.7,24.13,1.2
+SKU00517,Electrical,Electrical item 517,5.8,3.1,1.0,0.1,7.33,4.88,1.23
+SKU00518,Electrical,Electrical item 518,9.8,6.2,3.9,1.37,6.95,4.61,1.33
+SKU00519,Electrical,Electrical item 519,3.3,3.2,1.1,0.1,15.21,10.1,0.76
+SKU00520,Electrical,Electrical item 520,9.1,3.7,1.1,0.18,15.85,10.07,1.01
+SKU00521,Electrical,Electrical item 521,5.9,6.6,3.4,0.61,7.59,5.3,1.3
+SKU00522,Electrical,Electrical item 522,5.1,2.1,4.0,0.18,30.23,20.78,0.8
+SKU00523,Electrical,Electrical item 523,4.7,3.6,2.2,0.2,13.33,7.96,0.7
+SKU00524,Electrical,Electrical item 524,10.6,5.5,3.4,1.37,28.95,19.28,1.16
+SKU00525,Electrical,Electrical item 525,9.7,4.1,1.6,0.26,40.08,23.62,0.86
+SKU00526,Electrical,Electrical item 526,5.9,6.9,2.7,0.32,12.52,8.22,1.13
+SKU00527,Electrical,Electrical item 527,4.2,7.4,1.7,0.27,8.04,4.74,1.29
+SKU00528,Electrical,Electrical item 528,11.0,7.3,1.7,0.81,21.85,13.28,0.97
+SKU00529,Electrical,Electrical item 529,3.6,4.8,2.5,0.26,8.51,5.3,0.9
+SKU00530,Electrical,Electrical item 530,6.9,2.6,3.4,0.25,54.16,37.42,0.96
+SKU00531,Electrical,Electrical item 531,11.0,7.4,2.3,0.66,33.49,23.38,1.02
+SKU00532,Electrical,Electrical item 532,7.1,6.0,2.3,0.47,16.18,10.88,0.77
+SKU00533,Electrical,Electrical item 533,7.6,6.2,3.9,0.92,18.52,12.57,0.96
+SKU00534,Electrical,Electrical item 534,10.5,2.3,1.3,0.14,38.33,25.0,0.82
+SKU00535,Electrical,Electrical item 535,7.1,4.1,1.9,0.24,38.98,27.16,0.97
+SKU00536,Electrical,Electrical item 536,5.0,6.9,2.4,0.27,12.29,8.59,0.76
+SKU00537,Electrical,Electrical item 537,5.7,6.3,1.4,0.19,10.57,6.32,1.22
+SKU00538,Electrical,Electrical item 538,7.9,4.5,2.0,0.43,6.6,4.66,0.98
+SKU00539,Electrical,Electrical item 539,11.3,2.3,2.0,0.19,34.41,23.95,0.89
+SKU00540,Electrical,Electrical item 540,11.5,2.9,3.3,0.29,39.59,25.78,1.31
+SKU00541,Electrical,Electrical item 541,9.9,3.7,1.3,0.16,50.01,30.33,1.15
+SKU00542,Electrical,Electrical item 542,3.1,5.8,3.9,0.19,35.39,20.46,1.28
+SKU00543,Electrical,Electrical item 543,9.1,4.9,3.3,0.65,11.89,8.31,1.23
+SKU00544,Electrical,Electrical item 544,10.5,5.6,1.8,0.4,59.33,39.06,1.57
+SKU00545,Electrical,Electrical item 545,9.2,6.3,1.7,0.34,6.49,3.76,0.8
+SKU00546,Electrical,Electrical item 546,9.1,2.8,1.5,0.21,8.71,5.59,0.94
+SKU00547,Electrical,Electrical item 547,9.5,5.3,1.5,0.3,10.16,7.13,0.96
+SKU00548,Electrical,Electrical item 548,10.4,5.1,1.9,0.44,12.58,7.44,0.84
+SKU00549,Electrical,Electrical item 549,4.1,4.0,1.7,0.15,52.74,31.2,0.73
+SKU00550,Electrical,Electrical item 550,10.1,7.2,2.4,0.64,14.25,10.07,1.04
+SKU00551,Electrical,Electrical item 551,6.6,4.7,2.8,0.32,13.22,8.32,1.4
+SKU00552,Electrical,Electrical item 552,8.4,5.0,1.2,0.23,13.87,8.91,1.01
+SKU00553,Electrical,Electrical item 553,9.0,6.8,3.2,0.57,9.66,6.43,1.28
+SKU00554,Electrical,Electrical item 554,4.3,3.0,3.8,0.26,10.67,6.83,0.98
+SKU00555,Electrical,Electrical item 555,6.2,4.3,2.2,0.4,6.16,4.26,0.99
+SKU00556,Electrical,Electrical item 556,10.0,5.0,3.6,0.88,26.85,17.17,0.81
+SKU00557,Electrical,Electrical item 557,4.7,4.3,3.3,0.22,59.12,39.51,0.78
+SKU00558,Electrical,Electrical item 558,7.5,7.2,3.5,0.77,5.63,3.69,1.12
+SKU00559,Electrical,Electrical item 559,5.9,6.0,3.7,0.47,5.46,3.77,1.26
+SKU00560,Electrical,Electrical item 560,5.5,7.4,2.2,0.35,11.28,6.52,1.32
+SKU00561,Electrical,Electrical item 561,5.2,6.5,3.7,0.45,6.53,4.36,1.29
+SKU00562,Electrical,Electrical item 562,6.9,5.3,1.6,0.3,24.48,15.36,1.21
+SKU00563,Electrical,Electrical item 563,9.5,6.5,1.7,0.56,23.67,13.82,1.44
+SKU00564,Electrical,Electrical item 564,7.4,5.8,1.9,0.31,36.49,25.68,0.91
+SKU00565,Electrical,Electrical item 565,4.3,3.4,3.0,0.13,25.75,15.44,0.7
+SKU00566,Electrical,Electrical item 566,3.9,5.6,3.8,0.38,10.58,7.23,0.74
+SKU00567,Electrical,Electrical item 567,4.0,6.4,2.7,0.4,42.13,28.09,1.44
+SKU00568,Electrical,Electrical item 568,7.1,6.7,1.2,0.26,40.87,25.24,1.44
+SKU00569,Electrical,Electrical item 569,9.9,4.5,3.8,0.6,22.0,14.39,1.33
+SKU00570,Electrical,Electrical item 570,9.9,2.3,3.5,0.19,37.32,22.98,0.97
+SKU00571,Electrical,Electrical item 571,8.1,7.7,3.7,1.06,38.52,22.68,1.49
+SKU00572,Electrical,Electrical item 572,6.9,2.1,2.0,0.25,20.43,13.84,0.81
+SKU00573,Electrical,Electrical item 573,8.1,6.3,1.5,0.31,13.1,8.66,1.34
+SKU00574,Electrical,Electrical item 574,3.5,4.1,1.4,0.1,33.51,21.4,1.18
+SKU00575,Electrical,Electrical item 575,9.5,6.4,1.2,0.29,7.23,4.89,1.18
+SKU00576,Electrical,Electrical item 576,10.7,7.2,3.8,0.91,35.52,23.99,0.95
+SKU00577,Electrical,Electrical item 577,11.5,5.0,2.1,0.41,5.09,3.45,1.13
+SKU00578,Electrical,Electrical item 578,5.2,5.3,3.6,0.35,6.46,3.72,1.37
+SKU00579,Electrical,Electrical item 579,8.4,7.8,3.2,0.88,34.75,24.03,1.04
+SKU00580,Electrical,Electrical item 580,8.6,3.0,2.7,0.17,33.36,19.84,0.99
+SKU00581,Electrical,Electrical item 581,12.0,7.7,1.2,0.34,41.77,29.68,1.6
+SKU00582,Electrical,Electrical item 582,5.2,7.3,3.5,0.48,13.35,9.36,0.97
+SKU00583,Electrical,Electrical item 583,7.9,4.8,3.1,0.42,11.3,7.09,1.02
+SKU00584,Electrical,Electrical item 584,3.8,5.5,3.5,0.28,5.16,3.01,1.3
+SKU00585,Electrical,Electrical item 585,8.5,3.0,3.1,0.25,5.22,3.32,1.37
+SKU00586,Electrical,Electrical item 586,3.6,4.6,1.6,0.1,31.01,18.23,1.29
+SKU00587,Electrical,Electrical item 587,10.8,2.5,2.1,0.19,7.1,4.16,0.94
+SKU00588,Electrical,Electrical item 588,5.8,4.5,1.2,0.15,7.41,4.85,1.35
+SKU00589,Electrical,Electrical item 589,4.4,6.0,3.8,0.44,55.52,39.37,0.81
+SKU00590,Electrical,Electrical item 590,3.8,5.5,1.7,0.17,8.23,5.32,0.93
+SKU00591,Electrical,Electrical item 591,5.9,4.6,3.9,0.51,14.46,9.61,0.73
+SKU00592,Electrical,Electrical item 592,10.6,6.0,2.6,0.56,13.13,8.98,1.51
+SKU00593,Electrical,Electrical item 593,10.1,2.4,1.2,0.11,13.1,8.63,1.13
+SKU00594,Electrical,Electrical item 594,3.1,6.5,2.0,0.16,35.81,25.29,0.77
+SKU00595,Electrical,Electrical item 595,11.6,6.4,4.0,1.64,19.33,12.62,1.43
+SKU00596,Electrical,Electrical item 596,10.7,2.6,1.6,0.29,49.06,29.3,1.29
+SKU00597,Electrical,Electrical item 597,8.8,4.6,2.8,0.46,9.67,6.2,1.14
+SKU00598,Electrical,Electrical item 598,4.5,3.3,3.9,0.2,13.23,9.4,1.25
+SKU00599,Electrical,Electrical item 599,10.3,6.4,1.9,0.36,5.62,3.58,1.17
+SKU00600,Electrical,Electrical item 600,9.6,6.5,3.9,0.88,35.44,24.2,1.04
+SKU00601,Electrical,Electrical item 601,4.0,2.1,4.0,0.18,55.63,31.73,1.12
+SKU00602,Electrical,Electrical item 602,10.6,4.5,1.2,0.23,20.02,12.84,1.21
+SKU00603,Electrical,Electrical item 603,4.6,7.8,1.1,0.26,49.85,34.64,1.08
+SKU00604,Electrical,Electrical item 604,8.6,6.4,3.5,0.59,6.97,4.17,1.44
+SKU00605,Electrical,Electrical item 605,9.7,5.8,3.8,0.86,20.55,14.38,0.92
+SKU00606,Electrical,Electrical item 606,9.2,4.1,3.9,0.52,6.99,4.31,1.22
+SKU00607,Electrical,Electrical item 607,11.1,3.2,3.8,0.69,16.23,10.96,1.01
+SKU00608,Electrical,Electrical item 608,6.3,3.8,1.7,0.19,5.19,3.3,0.81
+SKU00609,Electrical,Electrical item 609,5.1,7.6,1.0,0.12,20.14,13.45,1.32
+SKU00610,Electrical,Electrical item 610,10.5,7.2,1.6,0.5,5.61,3.66,1.15
+SKU00611,Electrical,Electrical item 611,5.6,2.6,3.7,0.22,19.42,12.59,0.83
+SKU00612,Electrical,Electrical item 612,7.2,4.1,2.9,0.2,35.09,24.01,0.84
+SKU00613,Electrical,Electrical item 613,6.2,6.3,3.7,0.57,25.46,17.58,1.16
+SKU00614,Electrical,Electrical item 614,5.3,3.6,1.2,0.11,17.83,10.39,1.29
+SKU00615,Electrical,Electrical item 615,6.7,3.3,3.7,0.28,46.34,31.35,1.15
+SKU00616,Electrical,Electrical item 616,6.1,3.6,1.5,0.21,13.92,9.71,1.44
+SKU00617,Electrical,Electrical item 617,7.8,5.8,3.2,0.63,49.21,30.54,0.78
+SKU00618,Electrical,Electrical item 618,11.3,3.3,3.0,0.31,22.29,14.9,1.13
+SKU00619,Electrical,Electrical item 619,3.2,6.3,1.6,0.12,20.21,12.86,0.97
+SKU00620,Electrical,Electrical item 620,11.4,7.7,3.9,1.03,5.32,3.59,0.9
+SKU00621,Electrical,Electrical item 621,9.5,4.5,3.0,0.64,11.39,6.82,1.04
+SKU00622,Electrical,Electrical item 622,7.0,7.4,1.6,0.37,18.3,12.72,1.04
+SKU00623,Electrical,Electrical item 623,6.3,5.4,3.0,0.44,12.58,7.31,1.0
+SKU00624,Electrical,Electrical item 624,8.5,6.7,1.3,0.22,22.42,15.39,1.33
+SKU00625,Electrical,Electrical item 625,4.7,2.3,2.4,0.14,10.2,6.37,0.98
+SKU00626,Electrical,Electrical item 626,5.1,7.3,3.6,0.5,54.78,31.16,0.85
+SKU00627,Electrical,Electrical item 627,8.0,5.0,3.2,0.52,18.09,11.6,0.98
+SKU00628,Electrical,Electrical item 628,9.7,5.7,3.0,0.66,52.28,35.72,1.51
+SKU00629,Electrical,Electrical item 629,9.4,7.4,3.5,1.46,40.85,25.46,1.3
+SKU00630,Electrical,Electrical item 630,6.7,4.7,2.7,0.48,29.59,19.33,0.93
+SKU00631,Electrical,Electrical item 631,9.0,7.1,1.6,0.49,28.06,17.11,0.82
+SKU00632,Electrical,Electrical item 632,4.1,4.5,2.4,0.19,43.35,27.81,0.75
+SKU00633,Electrical,Electrical item 633,3.6,4.1,2.3,0.13,28.51,17.02,0.86
+SKU00634,Electrical,Electrical item 634,6.5,3.7,3.6,0.5,11.98,7.66,0.85
+SKU00635,Electrical,Electrical item 635,6.9,7.3,1.1,0.22,5.53,3.17,1.02
+SKU00636,Electrical,Electrical item 636,4.4,7.2,2.2,0.19,5.86,3.65,1.46
+SKU00637,Electrical,Electrical item 637,3.0,5.6,3.5,0.18,27.82,19.24,1.4
+SKU00638,Electrical,Electrical item 638,12.0,2.6,2.9,0.41,25.83,17.05,1.62
+SKU00639,Electrical,Electrical item 639,4.7,7.0,2.8,0.35,15.6,8.91,1.09
+SKU00640,Electrical,Electrical item 640,10.7,6.8,1.6,0.41,11.45,6.56,1.01
+SKU00641,Electrical,Electrical item 641,7.2,5.7,3.9,0.97,18.7,12.64,1.23
+SKU00642,Electrical,Electrical item 642,8.9,6.8,2.6,0.64,49.81,29.44,0.88
+SKU00643,Electrical,Electrical item 643,10.4,7.8,3.2,0.61,32.28,18.91,1.4
+SKU00644,Electrical,Electrical item 644,9.5,3.0,3.6,0.3,30.96,20.86,0.96
+SKU00645,Electrical,Electrical item 645,5.1,4.6,3.8,0.24,5.38,3.8,1.35
+SKU00646,Electrical,Electrical item 646,10.8,7.3,3.9,2.09,48.24,31.84,1.32
+SKU00647,Electrical,Electrical item 647,9.6,6.3,3.9,0.85,14.81,10.12,1.34
+SKU00648,Electrical,Electrical item 648,7.1,4.7,1.7,0.14,29.17,18.21,1.31
+SKU00649,Electrical,Electrical item 649,9.2,4.4,1.6,0.29,52.5,32.4,1.22
+SKU00650,Electrical,Electrical item 650,5.4,4.8,4.0,0.57,15.21,9.69,1.13
+SKU00651,Electrical,Electrical item 651,4.1,6.3,3.4,0.37,10.2,6.25,1.24
+SKU00652,Electrical,Electrical item 652,8.4,8.0,1.5,0.3,25.11,15.87,0.87
+SKU00653,Electrical,Electrical item 653,7.4,5.6,1.8,0.31,38.31,25.06,0.97
+SKU00654,Electrical,Electrical item 654,11.6,6.0,2.3,0.57,12.08,7.42,1.23
+SKU00655,Electrical,Electrical item 655,3.1,7.6,2.5,0.21,8.24,5.07,1.15
+SKU00656,Electrical,Electrical item 656,11.4,6.3,1.5,0.6,9.72,5.78,1.29
+SKU00657,Electrical,Electrical item 657,7.3,4.8,2.0,0.23,6.54,4.61,1.2
+SKU00658,Electrical,Electrical item 658,7.1,6.2,3.3,0.53,16.65,11.07,0.86
+SKU00659,Electrical,Electrical item 659,4.2,7.3,3.8,0.6,50.04,32.71,0.82
+SKU00660,Electrical,Electrical item 660,5.9,3.4,2.0,0.15,11.49,8.1,1.39
+SKU00661,Electrical,Electrical item 661,6.5,2.4,2.5,0.13,12.06,7.71,1.08
+SKU00662,Electrical,Electrical item 662,10.7,2.1,1.1,0.1,16.47,10.03,1.48
+SKU00663,Electrical,Electrical item 663,5.8,5.1,3.0,0.38,38.99,23.48,0.76
+SKU00664,Electrical,Electrical item 664,6.4,7.0,1.2,0.21,42.3,25.22,1.31
+SKU00665,Electrical,Electrical item 665,3.4,3.7,1.0,0.1,39.85,27.56,1.17
+SKU00666,Electrical,Electrical item 666,7.1,7.4,2.8,0.66,9.56,6.69,1.52
+SKU00667,Electrical,Electrical item 667,9.0,6.7,1.3,0.24,54.56,34.84,1.13
+SKU00668,Electrical,Electrical item 668,4.7,6.1,1.3,0.18,27.23,16.13,1.27
+SKU00669,Electrical,Electrical item 669,10.4,2.1,1.8,0.22,14.66,10.14,0.93
+SKU00670,Electrical,Electrical item 670,3.8,3.1,1.2,0.1,52.25,35.39,0.74
+SKU00671,Electrical,Electrical item 671,3.9,5.5,2.1,0.21,55.4,32.36,1.04
+SKU00672,Electrical,Electrical item 672,3.3,2.4,2.6,0.1,12.13,7.85,1.23
+SKU00673,Electrical,Electrical item 673,7.9,7.1,2.8,0.66,5.14,3.31,1.01
+SKU00674,Electrical,Electrical item 674,8.5,3.3,3.7,0.58,16.95,10.03,1.0
+SKU00675,Electrical,Electrical item 675,3.8,6.6,3.0,0.23,9.72,5.79,1.23
+SKU00676,Electrical,Electrical item 676,7.6,2.8,1.8,0.17,51.41,34.41,0.94
+SKU00677,Electrical,Electrical item 677,12.0,7.6,3.6,0.69,27.42,15.78,1.56
+SKU00678,Electrical,Electrical item 678,6.4,3.8,2.7,0.29,7.03,4.81,1.08
+SKU00679,Electrical,Electrical item 679,4.8,3.9,3.8,0.43,20.65,14.52,1.06
+SKU00680,Electrical,Electrical item 680,8.8,4.3,2.8,0.69,20.03,13.49,0.91
+SKU00681,Plumbing,Plumbing item 681,7.6,5.7,2.6,0.3,40.49,28.59,1.47
+SKU00682,Plumbing,Plumbing item 682,12.9,6.7,3.8,1.4,8.93,6.03,0.99
+SKU00683,Plumbing,Plumbing item 683,4.6,6.7,2.7,0.19,16.01,9.88,1.38
+SKU00684,Plumbing,Plumbing item 684,9.1,4.1,5.5,0.97,19.64,13.91,1.55
+SKU00685,Plumbing,Plumbing item 685,15.0,6.6,3.6,1.89,62.15,42.74,1.53
+SKU00686,Plumbing,Plumbing item 686,9.3,7.4,2.6,0.63,17.21,11.7,1.28
+SKU00687,Plumbing,Plumbing item 687,8.7,3.2,5.5,0.47,11.79,7.88,0.94
+SKU00688,Plumbing,Plumbing item 688,16.1,5.3,4.5,1.26,25.5,15.22,1.23
+SKU00689,Plumbing,Plumbing item 689,4.2,6.5,4.4,0.34,14.75,9.8,1.25
+SKU00690,Plumbing,Plumbing item 690,6.3,3.2,3.6,0.21,59.71,40.77,0.9
+SKU00691,Plumbing,Plumbing item 691,6.4,6.6,5.6,0.98,7.45,4.67,1.18
+SKU00692,Plumbing,Plumbing item 692,10.7,6.0,3.1,0.51,60.59,39.97,1.19
+SKU00693,Plumbing,Plumbing item 693,11.8,6.5,5.4,1.67,53.14,34.38,1.26
+SKU00694,Plumbing,Plumbing item 694,10.4,4.1,3.5,0.46,82.5,53.19,1.47
+SKU00695,Plumbing,Plumbing item 695,9.0,6.6,3.8,0.67,6.12,3.98,0.94
+SKU00696,Plumbing,Plumbing item 696,12.9,4.8,2.2,0.36,36.3,25.12,1.05
+SKU00697,Plumbing,Plumbing item 697,9.6,7.9,5.9,2.21,11.38,7.85,1.31
+SKU00698,Plumbing,Plumbing item 698,16.6,3.1,4.1,0.91,69.44,41.47,1.53
+SKU00699,Plumbing,Plumbing item 699,16.2,4.8,3.8,0.95,18.17,10.56,1.24
+SKU00700,Plumbing,Plumbing item 700,5.2,6.3,4.7,0.53,82.36,49.97,0.77
+SKU00701,Plumbing,Plumbing item 701,9.6,7.9,4.0,0.82,7.0,4.87,1.14
+SKU00702,Plumbing,Plumbing item 702,5.9,3.4,3.6,0.25,31.96,18.7,1.42
+SKU00703,Plumbing,Plumbing item 703,12.8,6.4,2.9,0.84,41.21,28.6,1.48
+SKU00704,Plumbing,Plumbing item 704,5.2,4.3,5.5,0.47,13.06,8.98,1.07
+SKU00705,Plumbing,Plumbing item 705,6.7,4.0,4.0,0.48,36.57,22.27,0.9
+SKU00706,Plumbing,Plumbing item 706,15.3,3.1,4.3,0.76,9.11,6.22,1.13
+SKU00707,Plumbing,Plumbing item 707,11.1,4.6,4.7,0.91,75.45,50.07,1.34
+SKU00708,Plumbing,Plumbing item 708,9.7,7.8,5.4,2.09,48.25,28.67,1.1
+SKU00709,Plumbing,Plumbing item 709,17.9,6.5,3.1,1.14,7.77,5.08,1.22
+SKU00710,Plumbing,Plumbing item 710,9.7,3.5,3.8,0.46,37.17,21.86,1.19
+SKU00711,Plumbing,Plumbing item 711,7.9,6.9,3.3,0.5,51.09,36.24,0.97
+SKU00712,Plumbing,Plumbing item 712,11.7,3.9,5.4,1.04,22.96,14.41,1.12
+SKU00713,Plumbing,Plumbing item 713,12.5,7.2,3.9,1.38,12.06,7.98,1.46
+SKU00714,Plumbing,Plumbing item 714,16.0,4.5,2.5,0.35,22.19,15.95,1.0
+SKU00715,Plumbing,Plumbing item 715,11.3,7.3,2.3,0.83,26.69,16.73,1.07
+SKU00716,Plumbing,Plumbing item 716,5.3,6.4,5.6,0.56,12.31,8.12,1.16
+SKU00717,Plumbing,Plumbing item 717,11.7,5.6,2.5,0.58,7.91,4.96,1.09
+SKU00718,Plumbing,Plumbing item 718,10.5,6.6,5.6,1.73,28.78,17.52,1.6
+SKU00719,Plumbing,Plumbing item 719,6.7,7.1,4.6,0.62,57.69,39.55,1.14
+SKU00720,Plumbing,Plumbing item 720,12.4,7.7,2.7,1.18,40.37,28.39,1.56
+SKU00721,Plumbing,Plumbing item 721,13.2,5.1,3.1,0.65,16.02,10.14,1.36
+SKU00722,Plumbing,Plumbing item 722,13.8,3.9,2.4,0.35,40.97,27.93,1.63
+SKU00723,Plumbing,Plumbing item 723,5.1,6.3,4.3,0.87,51.78,33.09,0.72
+SKU00724,Plumbing,Plumbing item 724,16.5,4.2,2.1,0.56,9.49,5.64,1.65
+SKU00725,Plumbing,Plumbing item 725,13.1,3.7,2.2,0.31,7.24,4.52,1.33
+SKU00726,Plumbing,Plumbing item 726,6.2,5.9,2.9,0.36,89.77,56.03,1.05
+SKU00727,Plumbing,Plumbing item 727,15.4,3.5,6.0,1.23,6.11,4.27,1.16
+SKU00728,Plumbing,Plumbing item 728,13.6,5.4,4.2,0.93,89.02,62.06,1.08
+SKU00729,Plumbing,Plumbing item 729,15.3,6.7,3.4,1.43,46.09,28.08,0.97
+SKU00730,Plumbing,Plumbing item 730,11.4,5.2,5.0,1.28,50.52,32.7,1.25
+SKU00731,Plumbing,Plumbing item 731,9.5,7.4,3.7,1.25,14.0,8.44,0.87
+SKU00732,Plumbing,Plumbing item 732,7.1,3.3,4.6,0.38,17.2,10.51,1.45
+SKU00733,Plumbing,Plumbing item 733,16.7,3.0,3.1,0.55,35.04,20.96,1.3
+SKU00734,Plumbing,Plumbing item 734,13.0,3.5,5.7,1.4,50.21,31.34,1.1
+SKU00735,Plumbing,Plumbing item 735,10.0,6.9,2.9,0.88,9.92,7.13,0.85
+SKU00736,Plumbing,Plumbing item 736,9.3,4.2,3.6,0.61,18.43,12.77,1.25
+SKU00737,Plumbing,Plumbing item 737,5.6,4.2,2.2,0.2,53.63,36.16,1.32
+SKU00738,Plumbing,Plumbing item 738,8.7,6.5,3.1,0.94,7.01,4.32,1.46
+SKU00739,Plumbing,Plumbing item 739,16.2,6.0,4.4,1.52,65.58,47.07,1.65
+SKU00740,Plumbing,Plumbing item 740,5.9,3.8,5.6,0.85,7.42,4.47,1.52
+SKU00741,Plumbing,Plumbing item 741,12.3,5.4,4.5,1.16,86.23,54.07,1.04
+SKU00742,Plumbing,Plumbing item 742,17.6,4.2,3.5,0.75,71.47,47.24,1.38
+SKU00743,Plumbing,Plumbing item 743,11.2,5.2,5.1,0.86,6.63,4.14,1.14
+SKU00744,Plumbing,Plumbing item 744,9.5,3.9,3.6,0.3,9.02,6.04,0.85
+SKU00745,Plumbing,Plumbing item 745,6.9,5.0,2.1,0.4,10.11,5.9,1.23
+SKU00746,Plumbing,Plumbing item 746,6.5,3.9,5.0,0.72,17.56,11.88,0.79
+SKU00747,Plumbing,Plumbing item 747,6.6,5.5,2.2,0.17,82.61,55.02,0.85
+SKU00748,Plumbing,Plumbing item 748,13.9,6.9,4.6,1.24,17.37,11.98,1.51
+SKU00749,Plumbing,Plumbing item 749,10.0,5.0,5.1,0.68,9.84,7.0,1.22
+SKU00750,Plumbing,Plumbing item 750,13.9,7.7,2.4,0.81,77.8,48.78,1.44
+SKU00751,Plumbing,Plumbing item 751,11.5,3.3,4.7,0.65,20.77,14.24,1.41
+SKU00752,Plumbing,Plumbing item 752,11.2,5.0,2.6,0.35,40.2,26.85,1.33
+SKU00753,Plumbing,Plumbing item 753,15.3,5.8,4.3,1.53,17.65,11.43,1.42
+SKU00754,Plumbing,Plumbing item 754,17.2,4.9,2.0,0.44,13.38,9.45,1.7
+SKU00755,Plumbing,Plumbing item 755,11.4,6.2,4.1,0.99,58.01,37.24,1.25
+SKU00756,Plumbing,Plumbing item 756,17.2,5.7,5.8,1.84,7.62,5.25,1.65
+SKU00757,Plumbing,Plumbing item 757,7.0,3.6,2.2,0.19,30.39,19.46,1.04
+SKU00758,Plumbing,Plumbing item 758,15.9,5.5,3.8,0.91,11.69,7.44,1.57
+SKU00759,Plumbing,Plumbing item 759,9.7,7.5,5.5,1.18,38.31,22.43,0.96
+SKU00760,Plumbing,Plumbing item 760,16.3,6.6,3.3,0.93,10.02,5.89,1.02
+SKU00761,Plumbing,Plumbing item 761,9.7,6.0,5.2,1.1,33.91,20.12,0.94
+SKU00762,Plumbing,Plumbing item 762,18.0,7.3,5.1,1.94,6.49,4.29,1.7
+SKU00763,Plumbing,Plumbing item 763,6.0,3.6,3.8,0.31,65.1,42.75,0.94
+SKU00764,Plumbing,Plumbing item 764,13.0,5.9,5.8,1.12,24.27,15.92,1.08
+SKU00765,Plumbing,Plumbing item 765,12.5,8.0,3.6,0.69,54.83,32.1,1.17
+SKU00766,Plumbing,Plumbing item 766,11.9,3.4,5.4,0.9,41.7,28.79,1.49
+SKU00767,Plumbing,Plumbing item 767,15.5,7.0,3.8,1.43,29.95,19.79,1.33
+SKU00768,Plumbing,Plumbing item 768,8.1,4.0,4.1,0.53,16.56,11.29,1.07
+SKU00769,Plumbing,Plumbing item 769,11.3,3.1,5.1,0.46,6.7,4.7,1.35
+SKU00770,Plumbing,Plumbing item 770,5.3,5.3,5.8,0.45,61.39,41.4,0.92
+SKU00771,Plumbing,Plumbing item 771,13.5,7.4,5.8,2.67,34.93,25.11,1.27
+SKU00772,Plumbing,Plumbing item 772,7.1,5.6,2.6,0.46,41.13,25.36,1.33
+SKU00773,Plumbing,Plumbing item 773,13.7,3.8,6.0,1.01,21.18,13.68,1.5
+SKU00774,Plumbing,Plumbing item 774,13.9,3.4,5.1,1.11,39.53,24.54,1.24
+SKU00775,Plumbing,Plumbing item 775,8.0,5.2,2.9,0.34,7.74,5.16,0.77
+SKU00776,Plumbing,Plumbing item 776,7.5,7.6,2.2,0.5,34.5,21.58,0.8
+SKU00777,Plumbing,Plumbing item 777,12.0,6.4,5.4,1.47,20.83,12.54,1.37
+SKU00778,Plumbing,Plumbing item 778,16.8,3.9,5.8,1.51,34.97,21.95,1.31
+SKU00779,Plumbing,Plumbing item 779,9.5,4.0,5.8,0.78,43.92,30.78,1.02
+SKU00780,Plumbing,Plumbing item 780,14.5,7.1,5.2,1.67,43.95,28.32,1.06
+SKU00781,Plumbing,Plumbing item 781,7.0,5.0,2.8,0.33,76.32,48.86,0.76
+SKU00782,Plumbing,Plumbing item 782,13.2,6.3,4.7,0.96,57.1,35.38,0.99
+SKU00783,Plumbing,Plumbing item 783,10.1,6.6,2.4,0.63,35.12,20.99,0.91
+SKU00784,Plumbing,Plumbing item 784,10.0,3.5,3.9,0.5,7.13,4.91,0.83
+SKU00785,Plumbing,Plumbing item 785,6.2,5.9,4.1,0.68,55.03,32.14,1.48
+SKU00786,Plumbing,Plumbing item 786,14.1,6.1,5.7,1.47,36.09,21.84,1.32
+SKU00787,Plumbing,Plumbing item 787,14.1,6.7,2.1,0.61,65.65,39.51,1.48
+SKU00788,Plumbing,Plumbing item 788,14.9,3.8,3.6,0.99,58.96,40.71,0.9
+SKU00789,Plumbing,Plumbing item 789,12.9,3.7,5.5,1.08,55.95,39.89,0.92
+SKU00790,Plumbing,Plumbing item 790,14.2,7.5,5.5,2.75,45.86,30.43,1.03
+SKU00791,Plumbing,Plumbing item 791,16.7,7.7,3.6,1.27,7.12,4.3,1.51
+SKU00792,Plumbing,Plumbing item 792,12.9,6.9,4.1,1.1,6.83,4.35,1.57
+SKU00793,Plumbing,Plumbing item 793,13.6,5.8,5.5,1.96,69.26,46.21,1.3
+SKU00794,Plumbing,Plumbing item 794,17.7,6.1,3.1,1.83,22.2,13.9,1.6
+SKU00795,Plumbing,Plumbing item 795,11.7,5.1,4.7,0.77,13.74,8.82,1.63
+SKU00796,Plumbing,Plumbing item 796,9.1,5.9,2.6,0.3,23.71,15.96,1.24
+SKU00797,Plumbing,Plumbing item 797,4.1,6.3,3.2,0.41,74.92,48.45,0.92
+SKU00798,Plumbing,Plumbing item 798,6.3,4.3,3.7,0.41,19.95,13.1,0.87
+SKU00799,Plumbing,Plumbing item 799,17.1,3.0,3.5,0.61,7.85,5.41,1.48
+SKU00800,Plumbing,Plumbing item 800,17.1,3.0,5.6,0.58,12.82,8.75,1.04
+SKU00801,Plumbing,Plumbing item 801,17.5,4.6,4.2,1.36,14.06,8.18,1.18
+SKU00802,Plumbing,Plumbing item 802,11.0,3.2,3.9,0.56,56.38,38.45,1.21
+SKU00803,Plumbing,Plumbing item 803,16.6,8.0,2.6,0.73,32.73,21.36,0.96
+SKU00804,Plumbing,Plumbing item 804,5.6,5.4,4.8,0.42,7.73,5.45,1.04
+SKU00805,Plumbing,Plumbing item 805,16.3,4.4,4.3,1.66,16.43,10.85,1.67
+SKU00806,Plumbing,Plumbing item 806,13.1,7.2,3.4,0.92,36.84,25.05,1.65
+SKU00807,Plumbing,Plumbing item 807,14.7,7.1,2.0,0.62,20.89,14.63,1.15
+SKU00808,Plumbing,Plumbing item 808,17.5,7.3,2.9,0.97,9.25,5.89,1.64
+SKU00809,Plumbing,Plumbing item 809,10.5,3.5,2.6,0.46,8.35,5.97,0.85
+SKU00810,Plumbing,Plumbing item 810,11.1,7.9,2.2,0.82,38.47,24.94,0.91
+SKU00811,Plumbing,Plumbing item 811,16.5,4.9,4.8,1.35,68.45,39.99,1.48
+SKU00812,Plumbing,Plumbing item 812,12.3,7.4,2.1,0.63,67.6,41.69,1.22
+SKU00813,Plumbing,Plumbing item 813,7.3,6.9,2.0,0.41,12.02,7.03,1.27
+SKU00814,Plumbing,Plumbing item 814,8.8,3.8,4.0,0.76,77.69,46.58,1.07
+SKU00815,Plumbing,Plumbing item 815,12.5,7.1,4.3,0.76,25.21,16.3,1.58
+SKU00816,Plumbing,Plumbing item 816,8.6,5.2,2.5,0.44,32.24,19.99,1.28
+SKU00817,Plumbing,Plumbing item 817,17.6,7.0,5.7,2.96,17.19,11.89,0.97
+SKU00818,Plumbing,Plumbing item 818,11.3,7.6,5.5,1.74,74.05,46.75,1.24
+SKU00819,Plumbing,Plumbing item 819,9.2,4.0,2.7,0.28,21.98,13.51,1.18
+SKU00820,Plumbing,Plumbing item 820,13.7,7.8,5.1,2.13,75.93,46.04,1.16
+SKU00821,Plumbing,Plumbing item 821,11.8,7.2,3.3,0.81,23.64,14.32,1.09
+SKU00822,Plumbing,Plumbing item 822,14.0,7.6,3.9,1.26,28.28,18.68,1.24
+SKU00823,Plumbing,Plumbing item 823,6.9,3.7,3.2,0.44,15.7,10.66,1.1
+SKU00824,Plumbing,Plumbing item 824,16.1,3.2,2.5,0.51,34.97,21.37,1.31
+SKU00825,Plumbing,Plumbing item 825,6.1,8.0,2.2,0.35,19.71,13.93,1.01
+SKU00826,Plumbing,Plumbing item 826,13.5,3.0,3.5,0.44,9.97,6.61,1.11
+SKU00827,Plumbing,Plumbing item 827,7.3,4.7,4.0,0.69,8.97,6.06,1.5
+SKU00828,Plumbing,Plumbing item 828,7.6,7.7,5.9,1.21,71.0,45.05,1.21
+SKU00829,Plumbing,Plumbing item 829,11.1,7.6,2.7,0.98,37.95,23.57,0.97
+SKU00830,Plumbing,Plumbing item 830,14.8,3.3,4.6,0.63,6.19,4.34,1.27
+SKU00831,Plumbing,Plumbing item 831,7.8,4.9,5.2,0.77,28.08,19.56,1.47
+SKU00832,Plumbing,Plumbing item 832,15.7,6.8,4.0,2.11,58.26,35.6,1.01
+SKU00833,Plumbing,Plumbing item 833,8.5,7.0,5.8,1.1,43.6,27.54,0.8
+SKU00834,Plumbing,Plumbing item 834,17.7,4.3,3.8,0.96,15.56,9.13,1.39
+SKU00835,Plumbing,Plumbing item 835,12.1,4.1,5.1,0.96,40.13,24.22,0.92
+SKU00836,Plumbing,Plumbing item 836,16.0,3.5,2.1,0.45,21.68,14.59,1.24
+SKU00837,Plumbing,Plumbing item 837,17.8,5.3,5.1,2.35,10.2,6.76,1.26
+SKU00838,Plumbing,Plumbing item 838,13.5,6.0,3.4,1.11,11.29,6.93,1.22
+SKU00839,Plumbing,Plumbing item 839,9.1,6.8,4.9,0.79,15.39,10.02,0.86
+SKU00840,Plumbing,Plumbing item 840,15.6,6.1,5.1,1.73,38.73,26.05,1.23
+SKU00841,Plumbing,Plumbing item 841,7.3,7.0,2.8,0.42,58.59,38.87,1.02
+SKU00842,Plumbing,Plumbing item 842,11.9,4.7,3.0,0.49,57.49,36.98,1.37
+SKU00843,Plumbing,Plumbing item 843,9.3,5.9,4.7,0.61,84.0,50.5,1.1
+SKU00844,Plumbing,Plumbing item 844,13.7,4.6,5.7,1.11,85.23,58.5,0.9
+SKU00845,Plumbing,Plumbing item 845,14.7,6.4,4.3,1.49,56.37,37.11,1.44
+SKU00846,Plumbing,Plumbing item 846,9.4,7.9,5.2,1.45,58.13,35.43,1.15
+SKU00847,Plumbing,Plumbing item 847,15.2,4.2,3.4,0.53,12.85,8.96,1.21
+SKU00848,Plumbing,Plumbing item 848,5.3,5.7,3.5,0.51,48.87,29.79,1.46
+SKU00849,Plumbing,Plumbing item 849,6.5,5.0,5.7,0.55,10.87,7.81,1.24
+SKU00850,Plumbing,Plumbing item 850,15.1,4.2,3.1,0.67,12.15,7.47,1.5
+SKU00851,Plumbing,Plumbing item 851,6.0,4.2,2.2,0.26,31.13,19.07,1.35
+SKU00852,Plumbing,Plumbing item 852,15.6,3.7,2.8,0.51,13.01,9.15,1.02
+SKU00853,Plumbing,Plumbing item 853,13.3,6.6,3.1,1.42,53.87,37.24,1.43
+SKU00854,Plumbing,Plumbing item 854,6.7,7.4,3.5,0.5,13.31,9.39,1.45
+SKU00855,Plumbing,Plumbing item 855,11.2,6.3,4.7,1.05,36.75,22.97,1.53
+SKU00856,Plumbing,Plumbing item 856,15.1,4.9,4.5,0.58,47.1,30.1,1.03
+SKU00857,Plumbing,Plumbing item 857,7.4,6.2,5.8,1.22,76.31,48.55,0.84
+SKU00858,Plumbing,Plumbing item 858,9.2,4.7,4.9,1.0,87.69,58.35,1.3
+SKU00859,Plumbing,Plumbing item 859,14.8,3.6,4.0,0.89,21.54,13.85,1.57
+SKU00860,Plumbing,Plumbing item 860,17.6,5.6,3.8,1.44,42.99,27.09,1.12
+SKU00861,Paint Sundries,Paint Sundries item 861,16.0,7.8,4.7,1.45,24.74,13.68,1.63
+SKU00862,Paint Sundries,Paint Sundries item 862,16.2,9.0,4.8,1.49,16.36,9.37,0.99
+SKU00863,Paint Sundries,Paint Sundries item 863,14.0,6.0,4.5,0.7,23.86,15.3,1.33
+SKU00864,Paint Sundries,Paint Sundries item 864,15.1,4.9,4.6,0.48,14.2,8.22,1.24
+SKU00865,Paint Sundries,Paint Sundries item 865,16.7,6.7,3.6,0.99,29.25,16.82,1.27
+SKU00866,Paint Sundries,Paint Sundries item 866,6.1,4.1,3.0,0.14,18.1,11.86,1.21
+SKU00867,Paint Sundries,Paint Sundries item 867,15.1,9.4,2.3,1.1,4.75,2.48,1.01
+SKU00868,Paint Sundries,Paint Sundries item 868,17.1,6.1,2.6,0.65,36.97,20.17,1.22
+SKU00869,Paint Sundries,Paint Sundries item 869,12.6,9.9,5.5,1.22,19.01,12.13,1.53
+SKU00870,Paint Sundries,Paint Sundries item 870,16.4,3.4,4.3,0.65,4.18,2.59,1.4
+SKU00871,Paint Sundries,Paint Sundries item 871,11.1,3.4,5.4,0.46,37.73,22.93,1.14
+SKU00872,Paint Sundries,Paint Sundries item 872,10.4,3.6,5.7,0.47,13.5,7.32,1.36
+SKU00873,Paint Sundries,Paint Sundries item 873,10.2,9.7,6.5,1.33,12.77,7.82,0.87
+SKU00874,Paint Sundries,Paint Sundries item 874,16.9,4.0,6.0,0.84,7.18,3.84,1.05
+SKU00875,Paint Sundries,Paint Sundries item 875,17.5,9.3,6.1,2.23,5.77,3.66,1.7
+SKU00876,Paint Sundries,Paint Sundries item 876,6.7,8.7,5.8,1.15,11.17,7.58,0.74
+SKU00877,Paint Sundries,Paint Sundries item 877,8.0,3.7,5.2,0.31,14.87,7.92,1.47
+SKU00878,Paint Sundries,Paint Sundries item 878,17.5,7.0,5.6,2.27,12.68,8.34,1.4
+SKU00879,Paint Sundries,Paint Sundries item 879,15.6,3.4,8.0,0.84,23.27,14.58,1.63
+SKU00880,Paint Sundries,Paint Sundries item 880,7.5,3.3,2.5,0.1,6.36,4.18,0.8
+SKU00881,Paint Sundries,Paint Sundries item 881,16.5,7.8,2.8,0.85,4.1,2.4,1.1
+SKU00882,Paint Sundries,Paint Sundries item 882,11.6,9.5,2.3,0.77,26.7,16.15,1.0
+SKU00883,Paint Sundries,Paint Sundries item 883,9.0,7.4,6.4,0.92,7.96,4.84,1.54
+SKU00884,Paint Sundries,Paint Sundries item 884,16.4,9.0,4.3,1.41,6.81,3.98,1.15
+SKU00885,Paint Sundries,Paint Sundries item 885,15.8,6.1,3.3,0.49,24.85,16.14,1.1
+SKU00886,Paint Sundries,Paint Sundries item 886,13.3,4.3,2.9,0.32,7.7,5.0,1.39
+SKU00887,Paint Sundries,Paint Sundries item 887,7.4,5.3,7.1,0.5,10.24,6.34,1.27
+SKU00888,Paint Sundries,Paint Sundries item 888,6.7,7.7,2.5,0.25,21.24,12.28,1.53
+SKU00889,Paint Sundries,Paint Sundries item 889,7.2,3.3,3.4,0.19,9.18,4.8,1.15
+SKU00890,Paint Sundries,Paint Sundries item 890,10.9,4.6,4.9,0.47,27.27,17.04,1.26
+SKU00891,Paint Sundries,Paint Sundries item 891,6.5,7.2,2.1,0.19,14.97,9.09,0.99
+SKU00892,Paint Sundries,Paint Sundries item 892,10.2,8.9,5.9,0.77,36.17,23.4,1.29
+SKU00893,Paint Sundries,Paint Sundries item 893,11.9,5.7,5.3,0.77,26.37,17.71,1.35
+SKU00894,Paint Sundries,Paint Sundries item 894,6.4,7.5,3.1,0.41,21.84,11.73,1.26
+SKU00895,Paint Sundries,Paint Sundries item 895,8.5,9.1,4.7,0.79,32.24,21.1,1.25
+SKU00896,Paint Sundries,Paint Sundries item 896,12.9,8.4,7.6,1.87,5.68,3.14,1.33
+SKU00897,Paint Sundries,Paint Sundries item 897,14.4,9.6,5.9,1.81,15.56,9.09,1.37
+SKU00898,Paint Sundries,Paint Sundries item 898,12.1,3.0,7.3,0.59,9.81,5.48,0.85
+SKU00899,Paint Sundries,Paint Sundries item 899,16.3,4.0,2.7,0.39,34.81,22.04,1.19
+SKU00900,Paint Sundries,Paint Sundries item 900,9.4,4.5,8.0,0.49,33.08,20.03,1.01
+SKU00901,Paint Sundries,Paint Sundries item 901,9.0,8.2,5.8,1.21,12.3,8.08,1.22
+SKU00902,Paint Sundries,Paint Sundries item 902,10.0,3.0,7.3,0.34,4.47,2.79,1.54
+SKU00903,Paint Sundries,Paint Sundries item 903,6.1,4.8,6.5,0.37,17.69,11.75,0.98
+SKU00904,Paint Sundries,Paint Sundries item 904,11.0,9.1,4.2,1.07,4.32,2.82,1.39
+SKU00905,Paint Sundries,Paint Sundries item 905,11.4,3.5,4.7,0.32,9.63,5.73,1.15
+SKU00906,Paint Sundries,Paint Sundries item 906,7.1,6.2,4.2,0.49,17.4,9.05,1.46
+SKU00907,Paint Sundries,Paint Sundries item 907,17.9,3.2,4.3,0.45,5.64,3.45,1.11
+SKU00908,Paint Sundries,Paint Sundries item 908,9.9,9.7,2.1,0.9,4.92,3.19,1.51
+SKU00909,Paint Sundries,Paint Sundries item 909,16.0,5.4,5.1,1.03,5.14,3.07,0.98
+SKU00910,Paint Sundries,Paint Sundries item 910,17.9,6.9,3.8,0.91,4.95,2.88,1.73
+SKU00911,Paint Sundries,Paint Sundries item 911,7.5,4.5,6.9,0.54,13.56,9.12,0.92
+SKU00912,Paint Sundries,Paint Sundries item 912,7.6,8.1,6.7,1.29,6.34,3.56,1.42
+SKU00913,Paint Sundries,Paint Sundries item 913,13.8,4.1,7.1,0.87,5.33,3.38,0.9
+SKU00914,Paint Sundries,Paint Sundries item 914,15.4,10.0,3.8,1.3,5.17,3.18,1.12
+SKU00915,Paint Sundries,Paint Sundries item 915,14.6,9.0,4.5,1.41,35.2,22.89,0.92
+SKU00916,Paint Sundries,Paint Sundries item 916,16.0,9.2,2.2,0.7,32.33,18.23,1.42
+SKU00917,Paint Sundries,Paint Sundries item 917,8.2,5.9,7.1,0.85,10.84,5.77,1.23
+SKU00918,Paint Sundries,Paint Sundries item 918,12.6,4.7,7.4,0.79,34.77,20.12,1.51
+SKU00919,Paint Sundries,Paint Sundries item 919,9.4,3.6,5.4,0.47,6.76,4.17,1.27
+SKU00920,Paint Sundries,Paint Sundries item 920,14.0,7.1,3.6,0.78,8.91,4.88,1.34
+SKU00921,Paint Sundries,Paint Sundries item 921,11.4,5.9,2.6,0.39,13.79,8.35,1.1
+SKU00922,Paint Sundries,Paint Sundries item 922,17.7,4.1,2.3,0.4,28.57,18.79,1.46
+SKU00923,Paint Sundries,Paint Sundries item 923,10.3,3.7,2.4,0.3,13.88,8.0,1.05
+SKU00924,Paint Sundries,Paint Sundries item 924,11.3,8.8,4.6,1.2,11.57,6.16,1.35
+SKU00925,Paint Sundries,Paint Sundries item 925,6.1,6.5,5.5,0.56,18.11,10.76,1.27
+SKU00926,Paint Sundries,Paint Sundries item 926,14.2,8.8,6.6,1.73,18.85,10.74,1.18
+SKU00927,Paint Sundries,Paint Sundries item 927,16.2,6.4,3.5,0.96,4.9,2.86,1.52
+SKU00928,Paint Sundries,Paint Sundries item 928,12.6,5.7,3.5,0.51,8.31,5.14,1.49
+SKU00929,Paint Sundries,Paint Sundries item 929,7.5,5.5,5.6,0.38,4.07,2.57,1.09
+SKU00930,Paint Sundries,Paint Sundries item 930,12.3,5.6,3.3,0.73,5.55,3.62,1.31
+SKU00931,Paint Sundries,Paint Sundries item 931,10.5,6.5,7.2,1.19,27.75,14.99,1.0
+SKU00932,Paint Sundries,Paint Sundries item 932,17.6,4.7,7.9,1.36,8.43,5.39,1.44
+SKU00933,Paint Sundries,Paint Sundries item 933,8.3,6.9,4.6,0.73,10.73,6.92,0.79
+SKU00934,Paint Sundries,Paint Sundries item 934,10.4,5.6,3.2,0.27,7.85,4.55,1.42
+SKU00935,Paint Sundries,Paint Sundries item 935,6.2,3.3,7.2,0.36,16.61,9.81,0.75
+SKU00936,Paint Sundries,Paint Sundries item 936,16.0,3.6,7.8,0.79,4.72,2.9,1.44
+SKU00937,Paint Sundries,Paint Sundries item 937,14.6,3.3,7.9,0.95,38.59,24.33,1.06
+SKU00938,Paint Sundries,Paint Sundries item 938,9.4,6.4,5.7,0.38,4.39,2.95,1.02
+SKU00939,Paint Sundries,Paint Sundries item 939,17.3,8.2,7.3,1.52,8.16,4.89,1.1
+SKU00940,Paint Sundries,Paint Sundries item 940,7.1,6.2,2.6,0.28,34.72,20.92,1.11
+SKU00941,Paint Sundries,Paint Sundries item 941,16.9,4.6,2.8,0.36,12.16,8.15,1.11
+SKU00942,Paint Sundries,Paint Sundries item 942,9.7,4.9,7.4,0.9,6.04,3.32,0.95
+SKU00943,Paint Sundries,Paint Sundries item 943,13.3,9.3,7.8,2.43,4.61,2.71,1.1
+SKU00944,Paint Sundries,Paint Sundries item 944,9.3,5.5,5.5,0.68,21.51,12.07,0.81
+SKU00945,Paint Sundries,Paint Sundries item 945,10.9,7.3,6.9,1.29,21.52,14.0,1.51
+SKU00946,Paint Sundries,Paint Sundries item 946,6.2,7.7,7.5,0.71,10.66,7.19,1.49
+SKU00947,Paint Sundries,Paint Sundries item 947,7.2,9.4,3.2,0.48,5.5,3.61,1.22
+SKU00948,Paint Sundries,Paint Sundries item 948,7.8,4.9,6.9,0.49,34.66,19.15,1.48
+SKU00949,Paint Sundries,Paint Sundries item 949,8.3,6.0,6.1,1.15,4.7,2.89,0.96
+SKU00950,Paint Sundries,Paint Sundries item 950,12.4,9.7,6.0,1.43,35.23,22.3,1.4
+SKU00951,Paint Sundries,Paint Sundries item 951,12.2,5.3,7.3,1.04,33.41,20.72,1.16
+SKU00952,Paint Sundries,Paint Sundries item 952,14.0,3.5,4.5,0.42,18.64,12.64,1.0
+SKU00953,Paint Sundries,Paint Sundries item 953,12.4,4.6,6.3,0.96,4.48,2.69,1.02
+SKU00954,Paint Sundries,Paint Sundries item 954,11.6,5.0,5.8,0.99,6.79,3.85,1.05
+SKU00955,Paint Sundries,Paint Sundries item 955,16.4,6.9,8.0,2.2,30.57,15.94,1.59
+SKU00956,Paint Sundries,Paint Sundries item 956,8.6,3.5,7.2,0.39,21.86,11.53,1.52
+SKU00957,Paint Sundries,Paint Sundries item 957,7.7,3.6,5.1,0.33,6.02,3.78,1.47
+SKU00958,Paint Sundries,Paint Sundries item 958,6.1,3.7,2.8,0.12,14.93,8.55,1.41
+SKU00959,Paint Sundries,Paint Sundries item 959,12.5,8.5,2.7,0.53,21.19,11.51,1.39
+SKU00960,Paint Sundries,Paint Sundries item 960,17.4,8.0,6.4,1.87,31.19,18.6,1.32
+SKU00961,Paint Sundries,Paint Sundries item 961,13.3,4.0,5.8,0.39,15.02,9.79,0.93
+SKU00962,Paint Sundries,Paint Sundries item 962,13.8,6.7,5.3,1.74,4.49,2.94,1.59
+SKU00963,Paint Sundries,Paint Sundries item 963,17.6,3.5,4.3,0.6,7.64,4.81,0.97
+SKU00964,Paint Sundries,Paint Sundries item 964,15.9,8.0,6.4,1.52,18.85,11.56,1.17
+SKU00965,Paint Sundries,Paint Sundries item 965,15.2,4.2,3.6,0.51,22.88,14.53,1.4
+SKU00966,Paint Sundries,Paint Sundries item 966,13.2,8.2,4.5,1.21,14.8,9.46,1.49
+SKU00967,Paint Sundries,Paint Sundries item 967,15.0,3.7,5.2,0.69,5.51,2.94,1.31
+SKU00968,Paint Sundries,Paint Sundries item 968,11.3,7.6,8.0,1.31,23.35,14.87,1.19
+SKU00969,Paint Sundries,Paint Sundries item 969,12.5,5.1,7.8,0.91,23.22,15.67,1.11
+SKU00970,Paint Sundries,Paint Sundries item 970,15.5,9.9,6.0,1.99,15.26,7.99,1.04
+SKU00971,Paint Sundries,Paint Sundries item 971,17.5,4.0,5.9,1.04,13.03,7.24,1.24
+SKU00972,Paint Sundries,Paint Sundries item 972,10.4,4.7,2.9,0.33,22.36,13.87,0.86
+SKU00973,Paint Sundries,Paint Sundries item 973,16.2,7.6,2.3,0.66,11.19,6.84,1.53
+SKU00974,Paint Sundries,Paint Sundries item 974,17.3,9.3,2.5,0.65,16.81,10.89,1.47
+SKU00975,Paint Sundries,Paint Sundries item 975,15.0,7.1,7.0,2.34,5.06,2.8,1.34
+SKU00976,Paint Sundries,Paint Sundries item 976,10.5,3.5,4.1,0.31,4.14,2.46,1.24
+SKU00977,Paint Sundries,Paint Sundries item 977,6.0,8.5,6.6,0.85,19.97,11.14,0.76
+SKU00978,Paint Sundries,Paint Sundries item 978,10.9,3.9,5.2,0.38,34.46,18.48,1.06
+SKU00979,Paint Sundries,Paint Sundries item 979,17.6,9.0,6.1,1.96,5.28,3.46,1.69
+SKU00980,Paint Sundries,Paint Sundries item 980,15.5,4.4,5.0,1.03,24.37,16.16,1.3
+SKU00981,Paint Sundries,Paint Sundries item 981,10.2,6.1,6.2,0.8,17.43,10.26,1.27
+SKU00982,Paint Sundries,Paint Sundries item 982,12.9,9.3,7.7,2.36,15.84,9.68,1.59
+SKU00983,Paint Sundries,Paint Sundries item 983,16.5,5.9,2.2,0.55,11.04,5.77,1.32
+SKU00984,Paint Sundries,Paint Sundries item 984,12.0,7.5,3.1,0.52,12.35,8.22,1.33
+SKU00985,Paint Sundries,Paint Sundries item 985,14.8,5.8,3.2,0.69,36.36,20.69,1.14
+SKU00986,Paint Sundries,Paint Sundries item 986,15.1,9.2,7.5,2.16,7.44,5.0,1.69
+SKU00987,Paint Sundries,Paint Sundries item 987,8.0,4.3,7.4,0.53,11.06,6.38,1.47
+SKU00988,Paint Sundries,Paint Sundries item 988,14.0,9.2,4.1,1.34,33.49,19.61,1.24
+SKU00989,Paint Sundries,Paint Sundries item 989,16.3,8.1,2.7,0.84,36.79,19.46,1.53
+SKU00990,Paint Sundries,Paint Sundries item 990,16.7,5.3,4.8,0.79,9.13,5.36,1.04
+SKU00991,Paint Sundries,Paint Sundries item 991,10.2,7.4,2.1,0.39,6.0,3.93,0.97
+SKU00992,Paint Sundries,Paint Sundries item 992,8.8,7.9,4.2,0.87,20.41,13.68,1.56
+SKU00993,Paint Sundries,Paint Sundries item 993,13.4,8.8,7.8,1.56,6.59,3.5,1.15
+SKU00994,Paint Sundries,Paint Sundries item 994,10.2,3.6,3.0,0.26,4.77,2.7,1.46
+SKU00995,Paint Sundries,Paint Sundries item 995,9.2,9.0,7.5,1.33,9.24,5.6,1.03
+SKU00996,Paint Sundries,Paint Sundries item 996,13.7,8.8,7.7,1.51,15.0,8.21,1.46
+SKU00997,Paint Sundries,Paint Sundries item 997,12.1,6.6,4.3,0.43,18.3,10.88,1.54
+SKU00998,Paint Sundries,Paint Sundries item 998,8.7,5.3,4.1,0.32,23.46,14.17,1.03
+SKU00999,Paint Sundries,Paint Sundries item 999,12.4,3.3,2.6,0.19,29.05,19.39,1.56
+SKU01000,Paint Sundries,Paint Sundries item 1000,16.5,6.7,6.8,1.65,4.02,2.17,1.36
+SKU01001,Hand Tools,Hand Tools item 1001,17.3,5.0,3.7,1.47,36.73,25.46,1.31
+SKU01002,Hand Tools,Hand Tools item 1002,13.3,7.5,1.7,1.03,34.31,20.08,1.45
+SKU01003,Hand Tools,Hand Tools item 1003,16.5,7.5,2.0,1.5,22.88,14.4,1.14
+SKU01004,Hand Tools,Hand Tools item 1004,11.8,2.1,1.9,0.2,13.61,9.45,1.06
+SKU01005,Hand Tools,Hand Tools item 1005,9.0,2.5,2.3,0.43,20.68,14.43,1.27
+SKU01006,Hand Tools,Hand Tools item 1006,11.7,3.8,2.1,0.23,33.52,19.95,1.53
+SKU01007,Hand Tools,Hand Tools item 1007,15.4,2.9,1.8,0.39,51.27,29.56,1.51
+SKU01008,Hand Tools,Hand Tools item 1008,16.5,3.4,2.0,0.59,42.93,26.34,1.68
+SKU01009,Hand Tools,Hand Tools item 1009,14.6,5.2,2.0,0.56,13.05,7.51,1.34
+SKU01010,Hand Tools,Hand Tools item 1010,7.8,2.5,1.6,0.15,10.22,6.68,1.19
+SKU01011,Hand Tools,Hand Tools item 1011,12.0,6.1,2.2,0.63,16.38,10.01,0.95
+SKU01012,Hand Tools,Hand Tools item 1012,6.5,4.9,2.6,0.24,17.19,9.93,0.76
+SKU01013,Hand Tools,Hand Tools item 1013,14.5,7.4,3.8,2.44,20.49,12.53,0.98
+SKU01014,Hand Tools,Hand Tools item 1014,14.2,4.7,3.9,1.02,14.16,8.49,1.24
+SKU01015,Hand Tools,Hand Tools item 1015,20.2,7.0,2.8,2.26,10.49,6.53,1.48
+SKU01016,Hand Tools,Hand Tools item 1016,17.3,3.5,1.1,0.33,28.18,15.82,1.03
+SKU01017,Hand Tools,Hand Tools item 1017,23.0,3.1,2.2,1.43,51.28,33.41,1.31
+SKU01018,Hand Tools,Hand Tools item 1018,6.3,2.6,1.3,0.1,51.4,31.3,0.82
+SKU01019,Hand Tools,Hand Tools item 1019,6.5,2.0,3.9,0.35,71.05,45.15,1.26
+SKU01020,Hand Tools,Hand Tools item 1020,12.5,5.6,2.5,0.93,73.45,46.16,1.62
+SKU01021,Hand Tools,Hand Tools item 1021,11.5,7.0,1.3,0.52,11.76,6.63,0.88
+SKU01022,Hand Tools,Hand Tools item 1022,12.9,7.0,2.5,1.07,27.28,15.94,1.24
+SKU01023,Hand Tools,Hand Tools item 1023,12.0,4.5,1.4,0.39,21.42,12.07,1.54
+SKU01024,Hand Tools,Hand Tools item 1024,10.3,2.9,3.6,0.44,20.25,13.76,0.93
+SKU01025,Hand Tools,Hand Tools item 1025,19.1,4.5,3.7,1.49,11.67,8.13,1.48
+SKU01026,Hand Tools,Hand Tools item 1026,11.7,3.3,3.7,0.56,31.58,17.56,1.17
+SKU01027,Hand Tools,Hand Tools item 1027,19.7,2.7,3.1,1.37,28.54,16.84,1.64
+SKU01028,Hand Tools,Hand Tools item 1028,14.5,5.2,2.5,0.97,23.68,14.87,1.01
+SKU01029,Hand Tools,Hand Tools item 1029,12.5,4.3,3.0,0.64,58.12,35.6,1.3
+SKU01030,Hand Tools,Hand Tools item 1030,11.6,7.8,3.3,3.06,76.38,45.93,0.87
+SKU01031,Hand Tools,Hand Tools item 1031,12.0,3.8,2.8,0.52,15.13,10.58,1.56
+SKU01032,Hand Tools,Hand Tools item 1032,6.2,3.5,3.7,0.43,12.95,9.1,0.8
+SKU01033,Hand Tools,Hand Tools item 1033,16.2,3.2,3.5,0.84,9.45,5.57,1.6
+SKU01034,Hand Tools,Hand Tools item 1034,18.6,4.8,3.2,1.28,23.34,16.15,1.69
+SKU01035,Hand Tools,Hand Tools item 1035,20.8,6.4,1.4,1.79,21.6,14.5,1.14
+SKU01036,Hand Tools,Hand Tools item 1036,14.8,4.0,2.8,0.93,76.44,52.8,1.37
+SKU01037,Hand Tools,Hand Tools item 1037,20.8,4.6,1.8,0.71,9.55,6.15,1.07
+SKU01038,Hand Tools,Hand Tools item 1038,19.2,3.0,3.3,0.5,29.46,16.97,1.63
+SKU01039,Hand Tools,Hand Tools item 1039,11.7,6.2,3.1,1.44,16.72,10.62,0.94
+SKU01040,Hand Tools,Hand Tools item 1040,13.4,6.5,2.6,0.96,22.31,15.59,1.24
+SKU01041,Hand Tools,Hand Tools item 1041,21.1,4.5,2.0,0.66,17.6,12.17,1.47
+SKU01042,Hand Tools,Hand Tools item 1042,17.1,3.7,1.1,0.38,11.76,6.73,1.06
+SKU01043,Hand Tools,Hand Tools item 1043,7.0,2.1,2.3,0.15,20.87,12.33,0.85
+SKU01044,Hand Tools,Hand Tools item 1044,21.0,3.4,2.6,1.06,13.84,9.34,1.61
+SKU01045,Hand Tools,Hand Tools item 1045,20.0,6.2,2.5,1.19,70.45,40.7,1.58
+SKU01046,Hand Tools,Hand Tools item 1046,8.6,3.0,1.4,0.17,71.5,47.93,1.2
+SKU01047,Hand Tools,Hand Tools item 1047,14.4,5.0,1.1,0.48,11.63,7.75,1.66
+SKU01048,Hand Tools,Hand Tools item 1048,16.8,5.7,3.0,1.68,16.79,10.97,1.63
+SKU01049,Hand Tools,Hand Tools item 1049,10.6,4.9,3.4,0.87,25.37,15.32,1.08
+SKU01050,Hand Tools,Hand Tools item 1050,21.6,5.2,1.5,0.69,23.5,13.62,1.14
+SKU01051,Hand Tools,Hand Tools item 1051,16.0,5.7,3.3,2.76,10.9,7.47,1.66
+SKU01052,Hand Tools,Hand Tools item 1052,13.9,6.9,3.0,1.29,33.7,18.77,0.89
+SKU01053,Hand Tools,Hand Tools item 1053,8.3,6.6,3.3,0.55,42.94,28.14,0.93
+SKU01054,Hand Tools,Hand Tools item 1054,18.1,2.5,2.7,0.52,25.6,15.69,1.01
+SKU01055,Hand Tools,Hand Tools item 1055,22.5,2.1,2.7,0.6,16.59,10.54,1.23
+SKU01056,Hand Tools,Hand Tools item 1056,6.1,4.8,1.2,0.18,32.76,22.37,0.88
+SKU01057,Hand Tools,Hand Tools item 1057,18.6,5.9,4.0,1.9,44.09,25.29,1.75
+SKU01058,Hand Tools,Hand Tools item 1058,19.2,3.9,1.5,0.71,9.82,6.12,1.59
+SKU01059,Hand Tools,Hand Tools item 1059,17.7,7.6,1.4,1.24,41.31,23.55,1.55
+SKU01060,Hand Tools,Hand Tools item 1060,12.2,7.4,3.9,1.4,13.51,7.76,1.26
+SKU01061,Hand Tools,Hand Tools item 1061,13.7,4.6,3.8,1.05,43.8,25.51,1.27
+SKU01062,Hand Tools,Hand Tools item 1062,14.5,4.7,1.2,0.43,40.18,27.39,1.38
+SKU01063,Hand Tools,Hand Tools item 1063,8.7,2.2,1.8,0.16,12.74,7.22,0.91
+SKU01064,Hand Tools,Hand Tools item 1064,16.1,5.0,1.2,0.32,54.1,34.61,0.93
+SKU01065,Hand Tools,Hand Tools item 1065,9.1,7.9,2.8,1.39,40.62,26.7,1.52
+SKU01066,Hand Tools,Hand Tools item 1066,23.0,6.4,3.8,2.08,24.26,14.49,1.52
+SKU01067,Hand Tools,Hand Tools item 1067,7.1,4.7,1.1,0.24,59.92,35.71,1.15
+SKU01068,Hand Tools,Hand Tools item 1068,11.2,4.6,1.8,0.54,30.17,17.2,1.42
+SKU01069,Hand Tools,Hand Tools item 1069,10.1,2.3,1.7,0.19,9.08,5.35,1.55
+SKU01070,Hand Tools,Hand Tools item 1070,8.4,5.9,1.4,0.28,25.81,14.76,1.42
+SKU01071,Hand Tools,Hand Tools item 1071,19.1,5.1,2.9,1.69,12.71,8.5,1.56
+SKU01072,Hand Tools,Hand Tools item 1072,15.5,6.5,3.6,2.64,25.75,15.4,1.47
+SKU01073,Hand Tools,Hand Tools item 1073,20.2,3.6,1.3,0.59,9.2,5.66,1.1
+SKU01074,Hand Tools,Hand Tools item 1074,12.0,2.3,3.9,0.6,13.67,9.61,1.15
+SKU01075,Hand Tools,Hand Tools item 1075,10.6,4.2,3.4,0.68,23.89,15.27,1.02
+SKU01076,Hand Tools,Hand Tools item 1076,8.5,3.6,3.9,0.91,8.31,5.25,0.82
+SKU01077,Hand Tools,Hand Tools item 1077,10.0,6.0,1.5,0.5,19.03,12.24,1.22
+SKU01078,Hand Tools,Hand Tools item 1078,10.8,3.8,2.9,0.54,23.09,12.85,1.37
+SKU01079,Hand Tools,Hand Tools item 1079,9.7,2.1,2.2,0.24,11.2,6.93,1.11
+SKU01080,Hand Tools,Hand Tools item 1080,11.2,2.4,1.1,0.17,9.43,6.47,1.21
+SKU01081,Hand Tools,Hand Tools item 1081,20.2,4.2,1.4,0.61,50.21,31.21,1.02
+SKU01082,Hand Tools,Hand Tools item 1082,12.8,3.2,3.9,0.86,12.57,8.36,1.48
+SKU01083,Hand Tools,Hand Tools item 1083,23.6,6.3,3.5,2.7,8.08,5.63,1.58
+SKU01084,Hand Tools,Hand Tools item 1084,22.3,7.3,2.1,2.17,29.05,16.42,1.56
+SKU01085,Hand Tools,Hand Tools item 1085,6.4,6.8,2.2,0.54,11.72,7.44,1.04
+SKU01086,Hand Tools,Hand Tools item 1086,23.6,2.1,3.5,0.62,10.71,7.2,1.4
+SKU01087,Hand Tools,Hand Tools item 1087,23.6,2.2,2.1,0.49,55.02,31.61,1.47
+SKU01088,Hand Tools,Hand Tools item 1088,23.8,2.1,2.9,1.14,70.36,47.62,1.46
+SKU01089,Hand Tools,Hand Tools item 1089,10.0,7.4,3.7,1.22,56.7,36.86,1.41
+SKU01090,Hand Tools,Hand Tools item 1090,20.9,7.4,1.1,0.51,26.71,14.86,1.31
+SKU01091,Hand Tools,Hand Tools item 1091,10.6,3.7,3.4,0.96,39.92,22.71,1.17
+SKU01092,Hand Tools,Hand Tools item 1092,15.4,5.6,3.8,1.91,32.47,20.45,1.07
+SKU01093,Hand Tools,Hand Tools item 1093,7.5,5.4,2.3,0.48,45.79,27.23,1.11
+SKU01094,Hand Tools,Hand Tools item 1094,6.8,5.3,2.9,0.58,57.14,38.91,1.31
+SKU01095,Hand Tools,Hand Tools item 1095,15.2,4.8,1.9,0.69,22.18,13.25,1.23
+SKU01096,Hand Tools,Hand Tools item 1096,17.8,4.5,2.3,0.47,22.92,15.7,1.41
+SKU01097,Hand Tools,Hand Tools item 1097,9.8,4.5,3.1,0.58,33.2,21.85,1.0
+SKU01098,Hand Tools,Hand Tools item 1098,16.3,5.3,2.4,0.67,56.68,32.83,1.42
+SKU01099,Hand Tools,Hand Tools item 1099,19.8,4.9,3.2,1.48,59.78,35.04,1.01
+SKU01100,Hand Tools,Hand Tools item 1100,19.8,7.5,3.7,2.21,9.86,6.14,1.16
+SKU01101,Hand Tools,Hand Tools item 1101,14.7,2.9,1.4,0.28,58.99,32.81,1.05
+SKU01102,Hand Tools,Hand Tools item 1102,19.8,3.5,3.4,1.24,47.84,26.6,1.12
+SKU01103,Hand Tools,Hand Tools item 1103,11.1,3.0,3.1,0.57,41.68,23.92,1.06
+SKU01104,Hand Tools,Hand Tools item 1104,22.8,4.4,2.0,1.48,22.78,14.53,1.7
+SKU01105,Hand Tools,Hand Tools item 1105,11.5,5.3,2.5,0.71,15.21,9.31,1.58
+SKU01106,Hand Tools,Hand Tools item 1106,12.3,2.9,3.3,1.19,20.91,12.29,0.94
+SKU01107,Hand Tools,Hand Tools item 1107,10.5,8.0,1.4,0.46,71.46,46.28,0.83
+SKU01108,Hand Tools,Hand Tools item 1108,14.9,6.0,2.1,0.76,11.63,7.18,1.37
+SKU01109,Hand Tools,Hand Tools item 1109,21.7,7.9,3.1,4.08,8.6,5.32,1.46
+SKU01110,Hand Tools,Hand Tools item 1110,12.4,7.2,3.7,1.38,10.67,7.23,0.88
+SKU01111,Hand Tools,Hand Tools item 1111,23.6,2.7,2.1,0.71,41.17,24.07,1.45
+SKU01112,Hand Tools,Hand Tools item 1112,10.6,4.9,2.3,0.56,29.69,20.15,1.04
+SKU01113,Hand Tools,Hand Tools item 1113,20.5,7.1,3.1,3.19,18.28,11.78,1.77
+SKU01114,Hand Tools,Hand Tools item 1114,11.2,2.2,3.2,0.32,38.49,25.15,1.12
+SKU01115,Hand Tools,Hand Tools item 1115,23.1,3.9,1.7,0.86,28.25,18.8,1.4
+SKU01116,Hand Tools,Hand Tools item 1116,22.8,6.6,1.2,0.87,75.4,52.7,1.45
+SKU01117,Hand Tools,Hand Tools item 1117,18.6,2.4,3.3,0.48,18.4,11.98,1.28
+SKU01118,Hand Tools,Hand Tools item 1118,11.1,4.2,2.3,0.52,28.54,16.08,1.27
+SKU01119,Hand Tools,Hand Tools item 1119,22.9,5.9,3.8,2.47,51.57,31.61,1.59
+SKU01120,Hand Tools,Hand Tools item 1120,6.1,6.0,2.4,0.4,43.54,28.74,1.05
+SKU01121,Hand Tools,Hand Tools item 1121,18.9,4.3,1.6,0.67,60.45,36.1,1.2
+SKU01122,Hand Tools,Hand Tools item 1122,22.0,3.1,2.3,0.79,33.44,23.46,1.72
+SKU01123,Hand Tools,Hand Tools item 1123,15.8,3.0,3.3,1.26,44.81,28.73,1.17
+SKU01124,Hand Tools,Hand Tools item 1124,8.5,5.0,2.0,0.41,17.67,10.93,1.43
+SKU01125,Hand Tools,Hand Tools item 1125,19.9,2.2,3.7,0.98,8.96,6.28,1.74
+SKU01126,Hand Tools,Hand Tools item 1126,22.5,4.2,1.6,1.03,15.72,11.01,1.41
+SKU01127,Hand Tools,Hand Tools item 1127,7.1,7.5,3.2,1.22,21.27,11.96,1.04
+SKU01128,Hand Tools,Hand Tools item 1128,13.3,4.6,1.5,0.31,42.76,24.12,1.3
+SKU01129,Hand Tools,Hand Tools item 1129,8.6,3.9,3.9,0.54,54.99,32.78,1.38
+SKU01130,Hand Tools,Hand Tools item 1130,23.7,7.9,3.5,2.18,11.0,7.43,1.86
+SKU01131,Hand Tools,Hand Tools item 1131,21.3,6.8,3.4,2.89,14.91,9.62,1.26
+SKU01132,Hand Tools,Hand Tools item 1132,22.6,3.9,2.5,1.14,11.24,7.0,1.09
+SKU01133,Hand Tools,Hand Tools item 1133,13.4,6.2,3.1,0.83,8.3,5.8,1.06
+SKU01134,Hand Tools,Hand Tools item 1134,17.9,5.0,1.3,0.61,78.12,43.91,1.7
+SKU01135,Hand Tools,Hand Tools item 1135,17.3,6.4,3.2,2.23,29.96,19.52,1.27
+SKU01136,Hand Tools,Hand Tools item 1136,17.4,4.8,3.9,1.09,9.47,6.08,1.34
+SKU01137,Hand Tools,Hand Tools item 1137,8.5,7.6,3.4,0.88,15.57,10.77,1.22
+SKU01138,Hand Tools,Hand Tools item 1138,16.2,2.9,3.9,0.82,58.36,35.37,1.04
+SKU01139,Hand Tools,Hand Tools item 1139,9.7,5.0,2.7,0.68,18.43,12.11,1.34
+SKU01140,Hand Tools,Hand Tools item 1140,18.5,2.7,2.3,0.82,44.98,29.79,1.09
+SKU01141,Hand Tools,Hand Tools item 1141,13.6,2.0,3.1,0.47,32.13,19.1,1.14
+SKU01142,Hand Tools,Hand Tools item 1142,21.1,3.5,3.1,0.99,14.05,8.17,1.74
+SKU01143,Hand Tools,Hand Tools item 1143,12.5,5.3,1.8,0.54,26.62,17.49,1.4
+SKU01144,Hand Tools,Hand Tools item 1144,23.2,2.2,2.8,0.68,29.4,16.41,1.4
+SKU01145,Hand Tools,Hand Tools item 1145,16.1,2.7,1.4,0.33,18.71,12.61,1.51
+SKU01146,Hand Tools,Hand Tools item 1146,11.5,6.1,3.9,0.75,22.04,15.26,1.35
+SKU01147,Hand Tools,Hand Tools item 1147,11.7,2.1,1.8,0.32,44.95,26.45,1.55
+SKU01148,Hand Tools,Hand Tools item 1148,7.9,5.9,3.3,1.35,35.52,22.96,1.19
+SKU01149,Hand Tools,Hand Tools item 1149,11.1,6.5,3.3,1.69,12.89,7.45,1.3
+SKU01150,Hand Tools,Hand Tools item 1150,15.8,5.1,1.6,0.4,41.46,25.67,1.55
+SKU01151,Hand Tools,Hand Tools item 1151,18.9,6.1,3.0,1.7,60.49,35.85,1.77
+SKU01152,Hand Tools,Hand Tools item 1152,13.8,6.8,3.8,1.7,11.01,7.36,0.98
+SKU01153,Hand Tools,Hand Tools item 1153,15.1,3.5,1.4,0.26,67.62,40.76,1.13
+SKU01154,Hand Tools,Hand Tools item 1154,12.9,5.3,3.3,1.01,10.73,6.59,1.06
+SKU01155,Hand Tools,Hand Tools item 1155,16.5,5.7,1.4,0.62,32.41,20.69,1.13
+SKU01156,Hand Tools,Hand Tools item 1156,11.0,6.5,2.8,1.26,11.05,6.92,1.16
+SKU01157,Hand Tools,Hand Tools item 1157,6.1,7.1,3.4,0.83,12.57,8.31,1.41
+SKU01158,Hand Tools,Hand Tools item 1158,18.2,2.3,3.6,0.9,10.16,6.41,1.16
+SKU01159,Hand Tools,Hand Tools item 1159,22.9,3.0,2.3,0.59,12.64,7.61,1.65
+SKU01160,Hand Tools,Hand Tools item 1160,7.6,6.6,2.2,0.6,65.48,42.43,0.81
+SKU01161,Lawn & Garden,Lawn & Garden item 1161,29.4,14.7,6.4,2.34,23.03,16.87,1.2
+SKU01162,Lawn & Garden,Lawn & Garden item 1162,19.6,10.4,9.1,2.05,15.09,9.75,1.01
+SKU01163,Lawn & Garden,Lawn & Garden item 1163,35.0,10.4,10.3,5.71,24.85,17.72,1.88
+SKU01164,Lawn & Garden,Lawn & Garden item 1164,12.1,6.2,5.0,0.42,48.85,30.52,0.98
+SKU01165,Lawn & Garden,Lawn & Garden item 1165,35.0,12.7,11.7,7.31,53.43,39.26,2.07
+SKU01166,Lawn & Garden,Lawn & Garden item 1166,17.2,15.0,12.6,4.6,115.6,74.41,1.07
+SKU01167,Lawn & Garden,Lawn & Garden item 1167,33.2,11.4,9.8,3.76,11.06,7.17,1.81
+SKU01168,Lawn & Garden,Lawn & Garden item 1168,29.1,12.3,8.1,4.05,10.36,6.89,1.7
+SKU01169,Lawn & Garden,Lawn & Garden item 1169,27.2,11.9,13.3,8.43,37.81,23.67,1.7
+SKU01170,Lawn & Garden,Lawn & Garden item 1170,23.6,7.0,13.5,2.15,73.73,52.84,1.76
+SKU01171,Lawn & Garden,Lawn & Garden item 1171,10.0,7.7,6.8,0.62,12.22,8.79,1.21
+SKU01172,Lawn & Garden,Lawn & Garden item 1172,24.3,12.9,13.4,4.12,38.4,27.66,1.76
+SKU01173,Lawn & Garden,Lawn & Garden item 1173,27.5,10.4,9.4,5.11,13.51,9.58,1.26
+SKU01174,Lawn & Garden,Lawn & Garden item 1174,14.7,6.8,8.7,1.44,36.55,26.4,1.42
+SKU01175,Lawn & Garden,Lawn & Garden item 1175,26.6,10.5,6.2,2.97,95.7,63.09,1.79
+SKU01176,Lawn & Garden,Lawn & Garden item 1176,22.0,8.0,6.1,1.1,106.22,74.45,1.57
+SKU01177,Lawn & Garden,Lawn & Garden item 1177,16.6,15.4,10.0,2.87,55.65,38.81,1.01
+SKU01178,Lawn & Garden,Lawn & Garden item 1178,26.2,14.2,10.6,4.03,38.05,24.02,1.7
+SKU01179,Lawn & Garden,Lawn & Garden item 1179,33.6,8.6,5.5,2.2,29.55,18.52,1.95
+SKU01180,Lawn & Garden,Lawn & Garden item 1180,19.4,14.7,8.6,2.65,47.41,30.78,1.61
+SKU01181,Lawn & Garden,Lawn & Garden item 1181,15.7,10.4,9.3,1.68,12.55,8.63,1.07
+SKU01182,Lawn & Garden,Lawn & Garden item 1182,19.1,11.7,5.4,1.38,23.59,16.22,1.12
+SKU01183,Lawn & Garden,Lawn & Garden item 1183,30.0,8.7,11.8,3.37,42.73,26.97,1.88
+SKU01184,Lawn & Garden,Lawn & Garden item 1184,24.0,8.4,5.4,1.4,12.26,7.93,1.31
+SKU01185,Lawn & Garden,Lawn & Garden item 1185,12.2,7.6,4.2,0.68,71.03,51.09,1.22
+SKU01186,Lawn & Garden,Lawn & Garden item 1186,24.8,15.7,10.1,4.18,42.15,27.02,1.77
+SKU01187,Lawn & Garden,Lawn & Garden item 1187,20.8,15.8,13.7,4.98,33.41,24.13,1.12
+SKU01188,Lawn & Garden,Lawn & Garden item 1188,15.9,8.5,8.7,1.52,38.47,26.31,1.5
+SKU01189,Lawn & Garden,Lawn & Garden item 1189,15.8,7.1,5.2,0.82,29.58,20.32,1.11
+SKU01190,Lawn & Garden,Lawn & Garden item 1190,34.6,14.0,7.9,4.82,34.07,23.18,1.45
+SKU01191,Lawn & Garden,Lawn & Garden item 1191,27.0,11.3,11.7,2.82,44.82,31.34,1.51
+SKU01192,Lawn & Garden,Lawn & Garden item 1192,16.9,14.7,7.2,1.37,48.39,34.99,1.38
+SKU01193,Lawn & Garden,Lawn & Garden item 1193,35.1,9.8,4.7,1.87,53.07,35.15,1.48
+SKU01194,Lawn & Garden,Lawn & Garden item 1194,26.2,7.6,12.3,2.59,25.27,18.5,1.78
+SKU01195,Lawn & Garden,Lawn & Garden item 1195,35.7,9.7,9.9,3.64,105.86,63.98,1.73
+SKU01196,Lawn & Garden,Lawn & Garden item 1196,32.4,10.8,9.2,3.71,11.36,6.9,1.96
+SKU01197,Lawn & Garden,Lawn & Garden item 1197,33.5,14.8,4.2,3.39,49.95,33.36,1.39
+SKU01198,Lawn & Garden,Lawn & Garden item 1198,19.4,16.0,10.7,6.34,22.42,15.77,1.19
+SKU01199,Lawn & Garden,Lawn & Garden item 1199,10.4,7.0,6.4,0.51,14.58,10.33,1.34
+SKU01200,Lawn & Garden,Lawn & Garden item 1200,26.9,6.6,10.3,3.4,114.64,74.71,1.84
+SKU01201,Lawn & Garden,Lawn & Garden item 1201,35.5,10.8,10.9,4.81,28.68,18.7,1.45
+SKU01202,Lawn & Garden,Lawn & Garden item 1202,28.9,12.1,10.6,3.05,31.4,19.72,1.94
+SKU01203,Lawn & Garden,Lawn & Garden item 1203,11.2,11.7,9.1,1.44,78.98,56.55,1.29
+SKU01204,Lawn & Garden,Lawn & Garden item 1204,12.4,10.2,4.8,0.58,39.85,27.06,0.91
+SKU01205,Lawn & Garden,Lawn & Garden item 1205,13.9,8.2,6.6,1.02,59.92,39.47,1.17
+SKU01206,Lawn & Garden,Lawn & Garden item 1206,21.1,12.0,8.2,3.13,47.73,32.1,1.74
+SKU01207,Lawn & Garden,Lawn & Garden item 1207,21.5,11.4,12.4,2.96,93.9,66.15,1.77
+SKU01208,Lawn & Garden,Lawn & Garden item 1208,31.9,9.1,10.3,4.74,20.84,13.28,1.93
+SKU01209,Lawn & Garden,Lawn & Garden item 1209,14.9,11.1,13.5,3.2,78.34,52.44,1.6
+SKU01210,Lawn & Garden,Lawn & Garden item 1210,21.5,9.0,6.7,1.1,21.31,13.0,1.83
+SKU01211,Lawn & Garden,Lawn & Garden item 1211,10.1,15.3,6.0,0.82,82.61,59.58,0.82
+SKU01212,Lawn & Garden,Lawn & Garden item 1212,10.4,9.2,9.9,1.19,113.38,77.24,1.58
+SKU01213,Lawn & Garden,Lawn & Garden item 1213,33.5,8.6,9.6,3.97,14.79,9.63,1.56
+SKU01214,Lawn & Garden,Lawn & Garden item 1214,15.6,9.4,7.0,2.15,105.31,68.48,1.47
+SKU01215,Lawn & Garden,Lawn & Garden item 1215,21.5,12.4,13.7,3.59,15.02,10.61,1.08
+SKU01216,Lawn & Garden,Lawn & Garden item 1216,16.2,7.0,9.6,2.13,24.76,17.66,0.93
+SKU01217,Lawn & Garden,Lawn & Garden item 1217,31.4,10.4,7.2,3.78,52.08,37.14,1.7
+SKU01218,Lawn & Garden,Lawn & Garden item 1218,28.5,8.2,7.6,2.64,38.06,26.42,1.68
+SKU01219,Lawn & Garden,Lawn & Garden item 1219,22.3,14.5,6.5,2.13,16.56,10.29,1.08
+SKU01220,Lawn & Garden,Lawn & Garden item 1220,11.2,8.9,12.9,1.59,73.83,49.86,1.54
+SKU01221,Lawn & Garden,Lawn & Garden item 1221,32.5,7.4,13.8,3.19,29.32,20.88,1.37
+SKU01222,Lawn & Garden,Lawn & Garden item 1222,24.7,7.1,6.8,1.11,52.62,32.06,1.55
+SKU01223,Lawn & Garden,Lawn & Garden item 1223,12.3,7.9,5.3,0.35,56.68,38.15,0.97
+SKU01224,Lawn & Garden,Lawn & Garden item 1224,12.3,14.5,12.8,2.27,26.82,18.74,1.28
+SKU01225,Lawn & Garden,Lawn & Garden item 1225,22.5,9.2,6.7,2.71,13.77,8.9,1.75
+SKU01226,Lawn & Garden,Lawn & Garden item 1226,23.9,14.6,13.6,2.94,11.77,7.51,1.27
+SKU01227,Lawn & Garden,Lawn & Garden item 1227,13.4,6.7,12.4,1.17,76.29,50.54,1.65
+SKU01228,Lawn & Garden,Lawn & Garden item 1228,32.6,7.6,8.2,1.71,20.76,12.57,1.31
+SKU01229,Lawn & Garden,Lawn & Garden item 1229,12.4,6.7,13.4,1.37,21.13,12.84,0.93
+SKU01230,Lawn & Garden,Lawn & Garden item 1230,14.1,12.1,10.3,2.66,49.8,32.67,1.51
+SKU01231,Lawn & Garden,Lawn & Garden item 1231,21.2,13.9,13.3,4.83,17.46,12.65,1.29
+SKU01232,Lawn & Garden,Lawn & Garden item 1232,14.7,13.1,4.1,1.13,15.34,10.62,1.64
+SKU01233,Lawn & Garden,Lawn & Garden item 1233,34.4,7.4,9.8,3.78,10.46,7.38,1.86
+SKU01234,Lawn & Garden,Lawn & Garden item 1234,14.5,13.1,13.4,3.38,10.03,6.65,0.89
+SKU01235,Lawn & Garden,Lawn & Garden item 1235,16.8,13.2,11.9,1.97,38.37,27.26,1.66
+SKU01236,Lawn & Garden,Lawn & Garden item 1236,14.8,15.1,11.9,3.29,76.71,47.55,1.63
+SKU01237,Lawn & Garden,Lawn & Garden item 1237,19.0,15.4,5.5,2.88,39.67,28.06,1.39
+SKU01238,Lawn & Garden,Lawn & Garden item 1238,28.7,6.7,8.6,2.0,90.5,59.22,1.58
+SKU01239,Lawn & Garden,Lawn & Garden item 1239,23.8,10.1,4.1,1.02,58.46,41.97,1.33
+SKU01240,Lawn & Garden,Lawn & Garden item 1240,25.8,11.3,12.1,5.76,21.89,14.03,1.9
+SKU01241,Lawn & Garden,Lawn & Garden item 1241,32.6,9.6,10.3,4.11,14.58,10.69,1.79
+SKU01242,Lawn & Garden,Lawn & Garden item 1242,19.5,14.6,6.9,1.78,23.61,16.46,1.1
+SKU01243,Lawn & Garden,Lawn & Garden item 1243,25.4,15.1,4.3,1.22,11.18,6.91,1.12
+SKU01244,Lawn & Garden,Lawn & Garden item 1244,22.5,9.0,13.9,2.69,19.77,13.87,1.12
+SKU01245,Lawn & Garden,Lawn & Garden item 1245,26.7,11.0,5.8,2.59,32.13,21.3,1.19
+SKU01246,Lawn & Garden,Lawn & Garden item 1246,25.8,14.5,10.2,3.62,11.59,7.72,1.19
+SKU01247,Lawn & Garden,Lawn & Garden item 1247,16.7,14.6,8.3,2.11,61.52,37.32,1.35
+SKU01248,Lawn & Garden,Lawn & Garden item 1248,24.6,15.4,7.2,3.09,28.42,20.34,1.44
+SKU01249,Lawn & Garden,Lawn & Garden item 1249,28.5,11.8,7.9,2.43,98.34,71.6,1.29
+SKU01250,Lawn & Garden,Lawn & Garden item 1250,27.4,9.9,11.2,2.51,68.74,45.74,1.71
+SKU01251,Lawn & Garden,Lawn & Garden item 1251,18.0,10.9,13.3,2.17,16.06,11.25,1.66
+SKU01252,Lawn & Garden,Lawn & Garden item 1252,15.8,8.5,13.4,2.39,100.31,67.63,1.59
+SKU01253,Lawn & Garden,Lawn & Garden item 1253,24.4,8.1,13.9,2.13,13.84,9.45,1.37
+SKU01254,Lawn & Garden,Lawn & Garden item 1254,31.2,10.9,10.5,5.59,12.95,8.4,1.23
+SKU01255,Lawn & Garden,Lawn & Garden item 1255,25.6,12.6,6.9,3.1,89.74,59.01,1.68
+SKU01256,Lawn & Garden,Lawn & Garden item 1256,21.9,14.4,11.9,4.86,41.25,30.25,1.21
+SKU01257,Lawn & Garden,Lawn & Garden item 1257,32.3,10.1,13.4,4.95,39.16,24.0,1.46
+SKU01258,Lawn & Garden,Lawn & Garden item 1258,10.1,12.4,13.2,2.12,58.67,41.82,1.09
+SKU01259,Lawn & Garden,Lawn & Garden item 1259,30.9,11.0,8.4,3.7,88.23,60.79,1.63
+SKU01260,Lawn & Garden,Lawn & Garden item 1260,29.8,11.0,4.4,1.7,13.81,9.24,1.22
+SKU01261,Lawn & Garden,Lawn & Garden item 1261,25.7,12.8,8.4,3.66,14.28,10.02,1.79
+SKU01262,Lawn & Garden,Lawn & Garden item 1262,12.8,8.0,10.1,1.23,37.5,23.21,1.23
+SKU01263,Lawn & Garden,Lawn & Garden item 1263,20.2,15.8,13.8,7.03,13.91,9.44,1.74
+SKU01264,Lawn & Garden,Lawn & Garden item 1264,24.2,8.3,4.4,0.99,69.32,50.19,1.46
+SKU01265,Lawn & Garden,Lawn & Garden item 1265,31.9,13.2,9.9,4.82,16.07,11.67,1.29
+SKU01266,Lawn & Garden,Lawn & Garden item 1266,31.2,12.3,13.1,6.23,75.76,54.17,1.23
+SKU01267,Lawn & Garden,Lawn & Garden item 1267,12.3,15.0,10.3,2.64,117.52,82.28,1.09
+SKU01268,Lawn & Garden,Lawn & Garden item 1268,14.9,13.4,10.4,2.38,27.02,16.45,0.91
+SKU01269,Lawn & Garden,Lawn & Garden item 1269,31.8,13.7,5.8,2.65,26.94,19.1,1.35
+SKU01270,Lawn & Garden,Lawn & Garden item 1270,35.0,9.7,10.7,3.37,85.27,52.01,1.79
+SKU01271,Lawn & Garden,Lawn & Garden item 1271,18.5,8.7,5.5,1.26,12.88,9.27,1.23
+SKU01272,Lawn & Garden,Lawn & Garden item 1272,22.8,11.5,4.9,1.59,60.64,38.03,1.25
+SKU01273,Lawn & Garden,Lawn & Garden item 1273,34.2,14.9,13.2,7.95,17.98,12.85,1.79
+SKU01274,Lawn & Garden,Lawn & Garden item 1274,32.1,7.9,4.8,1.0,15.38,10.53,1.42
+SKU01275,Lawn & Garden,Lawn & Garden item 1275,25.9,14.6,11.0,4.88,10.1,7.4,1.73
+SKU01276,Lawn & Garden,Lawn & Garden item 1276,31.0,15.9,12.9,10.01,39.71,27.95,1.93
+SKU01277,Lawn & Garden,Lawn & Garden item 1277,24.3,6.7,4.6,0.92,21.66,14.31,1.58
+SKU01278,Lawn & Garden,Lawn & Garden item 1278,10.1,13.1,11.6,1.68,107.56,70.99,1.04
+SKU01279,Lawn & Garden,Lawn & Garden item 1279,22.5,6.4,7.2,1.53,48.02,33.02,1.77
+SKU01280,Lawn & Garden,Lawn & Garden item 1280,17.4,7.3,11.6,1.75,34.24,23.03,1.14
+SKU01281,Lawn & Garden,Lawn & Garden item 1281,25.0,9.3,9.2,1.95,52.67,35.26,1.2
+SKU01282,Lawn & Garden,Lawn & Garden item 1282,14.5,10.1,8.4,1.02,17.01,11.35,1.46
+SKU01283,Lawn & Garden,Lawn & Garden item 1283,19.3,6.3,4.8,0.7,72.05,45.07,1.18
+SKU01284,Lawn & Garden,Lawn & Garden item 1284,17.5,15.6,13.7,5.89,84.13,60.55,1.31
+SKU01285,Lawn & Garden,Lawn & Garden item 1285,17.4,9.4,4.9,0.98,11.88,8.69,1.45
+SKU01286,Lawn & Garden,Lawn & Garden item 1286,16.6,15.2,10.8,2.62,54.81,36.86,1.17
+SKU01287,Lawn & Garden,Lawn & Garden item 1287,12.5,10.1,10.7,1.31,22.58,14.72,1.01
+SKU01288,Lawn & Garden,Lawn & Garden item 1288,10.2,9.8,7.8,1.08,18.87,13.14,1.24
+SKU01289,Lawn & Garden,Lawn & Garden item 1289,26.6,14.3,6.4,3.38,70.84,51.85,1.39
+SKU01290,Lawn & Garden,Lawn & Garden item 1290,15.9,15.2,7.8,2.06,42.01,25.94,0.97
+SKU01291,Lawn & Garden,Lawn & Garden item 1291,21.2,7.0,5.3,1.69,20.6,13.96,1.75
+SKU01292,Lawn & Garden,Lawn & Garden item 1292,31.9,10.7,10.7,3.85,81.14,55.33,1.93
+SKU01293,Lawn & Garden,Lawn & Garden item 1293,19.0,11.8,9.7,3.21,12.13,7.62,1.03
+SKU01294,Lawn & Garden,Lawn & Garden item 1294,30.4,12.3,4.0,1.45,119.67,80.95,1.36
+SKU01295,Lawn & Garden,Lawn & Garden item 1295,10.7,13.3,13.4,3.66,18.22,11.11,1.11
+SKU01296,Lawn & Garden,Lawn & Garden item 1296,28.9,10.1,10.6,3.27,81.27,50.34,1.31
+SKU01297,Lawn & Garden,Lawn & Garden item 1297,30.1,10.7,9.9,3.42,21.16,15.39,1.69
+SKU01298,Lawn & Garden,Lawn & Garden item 1298,35.7,13.3,4.2,2.61,10.43,6.5,1.85
+SKU01299,Lawn & Garden,Lawn & Garden item 1299,17.6,11.8,4.3,0.9,16.22,11.45,0.99
+SKU01300,Lawn & Garden,Lawn & Garden item 1300,16.5,15.9,9.4,2.47,23.96,15.11,1.28
+SKU01301,Lawn & Garden,Lawn & Garden item 1301,19.7,10.9,4.3,1.22,91.78,65.87,1.16
+SKU01302,Lawn & Garden,Lawn & Garden item 1302,21.0,8.3,5.9,0.79,73.72,49.2,1.64
+SKU01303,Lawn & Garden,Lawn & Garden item 1303,33.6,6.6,10.0,2.62,111.03,74.57,1.33
+SKU01304,Lawn & Garden,Lawn & Garden item 1304,11.9,15.1,9.8,1.74,27.6,18.92,1.58
+SKU01305,Lawn & Garden,Lawn & Garden item 1305,35.1,10.1,12.2,6.34,16.33,10.5,1.9
+SKU01306,Lawn & Garden,Lawn & Garden item 1306,19.1,15.6,12.1,3.57,18.0,12.02,1.74
+SKU01307,Lawn & Garden,Lawn & Garden item 1307,17.7,10.9,7.6,1.54,34.96,21.85,1.4
+SKU01308,Lawn & Garden,Lawn & Garden item 1308,31.2,12.7,12.7,8.19,13.2,9.31,1.42
+SKU01309,Lawn & Garden,Lawn & Garden item 1309,33.6,12.6,8.8,3.21,27.39,17.63,1.73
+SKU01310,Lawn & Garden,Lawn & Garden item 1310,22.5,6.8,13.7,2.77,68.92,48.68,1.75
+SKU01311,Housewares,Housewares item 1311,19.2,6.3,11.8,1.49,8.23,5.49,1.02
+SKU01312,Housewares,Housewares item 1312,6.1,6.0,5.9,0.17,6.02,3.75,0.78
+SKU01313,Housewares,Housewares item 1313,12.5,8.1,3.1,0.39,22.69,13.01,0.93
+SKU01314,Housewares,Housewares item 1314,8.1,12.1,8.0,0.53,59.35,37.11,1.04
+SKU01315,Housewares,Housewares item 1315,17.0,10.6,4.4,0.6,25.25,15.03,1.15
+SKU01316,Housewares,Housewares item 1316,19.3,7.9,3.6,0.43,63.03,37.94,1.71
+SKU01317,Housewares,Housewares item 1317,10.2,11.7,3.8,0.34,55.16,36.41,0.81
+SKU01318,Housewares,Housewares item 1318,14.8,13.3,4.6,1.32,60.53,39.9,1.05
+SKU01319,Housewares,Housewares item 1319,6.2,7.5,10.8,0.61,60.85,35.16,0.9
+SKU01320,Housewares,Housewares item 1320,6.6,10.5,11.5,0.81,64.15,41.79,1.19
+SKU01321,Housewares,Housewares item 1321,11.6,13.0,10.8,1.64,14.72,8.44,1.43
+SKU01322,Housewares,Housewares item 1322,10.5,9.9,10.7,0.91,14.3,8.05,0.87
+SKU01323,Housewares,Housewares item 1323,9.6,8.2,6.4,0.58,11.5,6.37,1.51
+SKU01324,Housewares,Housewares item 1324,18.8,11.6,3.4,0.47,6.93,4.44,1.59
+SKU01325,Housewares,Housewares item 1325,16.2,6.8,3.5,0.27,44.67,28.14,1.51
+SKU01326,Housewares,Housewares item 1326,13.1,8.9,5.8,0.49,6.32,3.42,1.35
+SKU01327,Housewares,Housewares item 1327,16.6,9.8,6.5,0.79,62.24,39.45,0.97
+SKU01328,Housewares,Housewares item 1328,13.2,9.6,8.1,1.06,27.71,18.1,1.49
+SKU01329,Housewares,Housewares item 1329,9.8,13.5,10.9,1.4,44.28,26.0,0.89
+SKU01330,Housewares,Housewares item 1330,13.3,9.5,10.7,1.23,9.6,6.52,1.36
+SKU01331,Housewares,Housewares item 1331,12.2,12.0,6.4,0.65,56.09,36.5,1.38
+SKU01332,Housewares,Housewares item 1332,12.5,12.3,6.8,1.01,69.44,42.61,1.3
+SKU01333,Housewares,Housewares item 1333,15.3,10.9,7.1,1.51,18.7,12.77,0.99
+SKU01334,Housewares,Housewares item 1334,14.8,9.2,11.5,1.2,36.05,23.92,1.2
+SKU01335,Housewares,Housewares item 1335,16.9,6.0,7.2,0.86,9.98,6.6,1.49
+SKU01336,Housewares,Housewares item 1336,10.3,9.9,6.6,0.68,32.77,18.03,1.29
+SKU01337,Housewares,Housewares item 1337,8.4,12.7,4.0,0.28,11.66,6.72,1.14
+SKU01338,Housewares,Housewares item 1338,7.2,7.7,7.0,0.57,13.75,9.19,1.41
+SKU01339,Housewares,Housewares item 1339,19.0,9.5,3.7,0.89,36.98,22.15,1.32
+SKU01340,Housewares,Housewares item 1340,11.1,10.3,11.3,1.58,8.37,4.48,1.55
+SKU01341,Housewares,Housewares item 1341,13.2,13.3,6.4,1.03,28.06,17.58,1.41
+SKU01342,Housewares,Housewares item 1342,16.5,7.6,3.4,0.32,61.7,41.58,1.56
+SKU01343,Housewares,Housewares item 1343,11.5,9.4,3.4,0.45,12.14,7.42,0.9
+SKU01344,Housewares,Housewares item 1344,16.0,7.4,11.4,1.03,9.52,5.13,1.43
+SKU01345,Housewares,Housewares item 1345,6.7,8.5,11.0,0.51,18.2,11.2,1.48
+SKU01346,Housewares,Housewares item 1346,11.5,8.9,4.6,0.7,6.81,4.42,0.98
+SKU01347,Housewares,Housewares item 1347,15.6,13.9,11.2,1.46,6.51,3.55,1.41
+SKU01348,Housewares,Housewares item 1348,17.5,9.9,3.3,0.73,15.58,10.64,1.09
+SKU01349,Housewares,Housewares item 1349,12.6,13.1,9.4,2.04,18.77,10.83,1.24
+SKU01350,Housewares,Housewares item 1350,15.7,9.1,10.9,1.11,62.51,37.99,1.17
+SKU01351,Housewares,Housewares item 1351,16.9,13.7,11.8,2.67,35.48,19.82,1.62
+SKU01352,Housewares,Housewares item 1352,12.1,9.1,5.8,0.64,67.83,40.72,1.5
+SKU01353,Housewares,Housewares item 1353,18.0,13.1,6.6,1.1,8.84,5.48,1.59
+SKU01354,Housewares,Housewares item 1354,8.2,13.2,8.5,0.91,20.19,13.74,1.46
+SKU01355,Housewares,Housewares item 1355,6.3,6.1,5.6,0.17,26.01,14.52,1.4
+SKU01356,Housewares,Housewares item 1356,6.5,9.2,9.4,0.55,6.28,3.98,1.0
+SKU01357,Housewares,Housewares item 1357,13.7,10.9,3.5,0.67,56.09,33.42,1.06
+SKU01358,Housewares,Housewares item 1358,12.4,13.9,4.7,1.22,42.44,29.11,1.26
+SKU01359,Housewares,Housewares item 1359,8.5,13.3,9.1,0.83,17.99,10.82,1.54
+SKU01360,Housewares,Housewares item 1360,19.5,12.4,3.5,0.55,65.36,35.7,1.23
+SKU01361,Housewares,Housewares item 1361,14.9,13.6,3.2,0.81,32.84,21.77,1.17
+SKU01362,Housewares,Housewares item 1362,6.4,11.6,8.5,0.88,24.72,14.78,0.81
+SKU01363,Housewares,Housewares item 1363,8.2,8.9,8.4,0.67,8.53,4.7,1.2
+SKU01364,Housewares,Housewares item 1364,12.4,12.5,6.2,0.91,9.44,5.23,0.9
+SKU01365,Housewares,Housewares item 1365,10.1,8.2,4.8,0.31,63.06,36.78,1.18
+SKU01366,Housewares,Housewares item 1366,15.5,7.2,6.0,0.48,11.55,6.3,1.45
+SKU01367,Housewares,Housewares item 1367,6.1,8.5,4.5,0.21,33.32,20.88,1.5
+SKU01368,Housewares,Housewares item 1368,7.9,6.5,11.4,0.66,30.46,20.95,1.4
+SKU01369,Housewares,Housewares item 1369,15.4,13.0,8.0,1.41,25.09,14.31,1.58
+SKU01370,Housewares,Housewares item 1370,6.2,13.4,5.0,0.41,10.7,6.22,1.23
+SKU01371,Housewares,Housewares item 1371,16.7,13.4,8.4,1.76,8.51,5.1,1.01
+SKU01372,Housewares,Housewares item 1372,6.8,8.3,9.9,0.6,25.57,14.8,1.1
+SKU01373,Housewares,Housewares item 1373,18.8,13.0,8.3,2.1,32.22,17.67,1.64
+SKU01374,Housewares,Housewares item 1374,16.5,8.1,7.7,1.15,12.92,7.42,1.01
+SKU01375,Housewares,Housewares item 1375,6.2,7.4,9.6,0.64,17.31,10.07,1.37
+SKU01376,Housewares,Housewares item 1376,13.2,11.4,4.8,0.96,58.56,38.23,0.94
+SKU01377,Housewares,Housewares item 1377,19.3,12.1,8.9,2.55,7.04,4.21,1.23
+SKU01378,Housewares,Housewares item 1378,13.3,6.6,4.6,0.51,47.36,25.83,0.97
+SKU01379,Housewares,Housewares item 1379,12.9,6.2,5.0,0.23,19.84,11.01,1.18
+SKU01380,Housewares,Housewares item 1380,9.3,9.6,10.2,1.11,8.28,4.95,1.0
+SKU01381,Housewares,Housewares item 1381,8.3,11.7,4.6,0.37,29.27,16.62,0.83
+SKU01382,Housewares,Housewares item 1382,13.1,10.1,10.9,1.46,7.91,4.83,1.49
+SKU01383,Housewares,Housewares item 1383,17.0,6.1,10.6,0.99,29.33,19.82,1.64
+SKU01384,Housewares,Housewares item 1384,7.6,10.0,8.7,0.54,66.69,41.52,1.21
+SKU01385,Housewares,Housewares item 1385,8.3,13.1,8.2,0.84,46.31,25.82,1.48
+SKU01386,Housewares,Housewares item 1386,19.8,12.9,8.0,1.26,9.47,5.68,1.41
+SKU01387,Housewares,Housewares item 1387,6.8,13.2,5.8,0.63,10.97,6.75,1.06
+SKU01388,Housewares,Housewares item 1388,10.8,9.7,3.4,0.41,14.79,9.42,1.31
+SKU01389,Housewares,Housewares item 1389,10.4,9.8,3.1,0.3,20.22,10.83,1.43
+SKU01390,Housewares,Housewares item 1390,11.5,11.3,5.1,0.54,13.55,8.25,1.59
+SKU01391,Housewares,Housewares item 1391,15.9,12.5,5.3,1.02,31.21,20.94,1.26
+SKU01392,Housewares,Housewares item 1392,16.4,9.8,4.7,0.62,16.39,8.98,1.15
+SKU01393,Housewares,Housewares item 1393,9.6,10.4,8.2,0.47,40.29,24.51,1.08
+SKU01394,Housewares,Housewares item 1394,20.0,13.7,10.9,3.51,15.01,9.04,1.39
+SKU01395,Housewares,Housewares item 1395,7.1,11.3,11.2,1.04,21.03,13.61,0.93
+SKU01396,Housewares,Housewares item 1396,15.8,9.1,3.8,0.57,6.4,3.96,1.42
+SKU01397,Housewares,Housewares item 1397,18.3,11.3,3.8,1.15,30.71,20.07,1.47
+SKU01398,Housewares,Housewares item 1398,7.9,10.6,9.5,1.11,7.27,4.61,0.91
+SKU01399,Housewares,Housewares item 1399,12.5,10.3,7.5,0.83,16.0,10.24,1.11
+SKU01400,Housewares,Housewares item 1400,16.8,7.2,11.0,1.9,58.95,32.87,1.02
+SKU01401,Housewares,Housewares item 1401,11.2,6.3,6.5,0.38,12.1,7.12,1.26
+SKU01402,Housewares,Housewares item 1402,9.7,8.6,3.8,0.36,17.76,11.05,0.84
+SKU01403,Housewares,Housewares item 1403,7.2,12.4,7.3,0.89,7.31,4.27,1.48
+SKU01404,Housewares,Housewares item 1404,15.3,7.5,4.6,0.5,20.21,13.33,1.11
+SKU01405,Housewares,Housewares item 1405,10.3,11.9,8.5,0.98,7.91,5.1,0.85
+SKU01406,Housewares,Housewares item 1406,9.6,10.9,8.3,0.43,42.67,28.63,1.44
+SKU01407,Housewares,Housewares item 1407,12.1,8.1,7.0,0.6,6.1,3.68,1.26
+SKU01408,Housewares,Housewares item 1408,19.1,7.3,10.5,1.88,6.46,4.36,1.01
+SKU01409,Housewares,Housewares item 1409,17.8,7.0,10.2,0.85,6.54,4.26,1.4
+SKU01410,Housewares,Housewares item 1410,12.3,11.0,9.0,1.41,13.58,7.28,1.25
+SKU01411,Housewares,Housewares item 1411,8.7,13.6,9.9,1.3,51.73,32.67,1.4
+SKU01412,Housewares,Housewares item 1412,16.4,13.7,8.6,1.98,11.77,6.4,1.3
+SKU01413,Housewares,Housewares item 1413,8.3,9.0,11.4,0.76,32.98,17.72,1.21
+SKU01414,Housewares,Housewares item 1414,15.2,13.7,10.8,2.66,68.69,44.04,0.96
+SKU01415,Housewares,Housewares item 1415,11.7,10.0,6.8,1.06,46.93,29.31,1.41
+SKU01416,Housewares,Housewares item 1416,11.6,11.2,7.4,1.11,20.55,13.65,1.07
+SKU01417,Housewares,Housewares item 1417,13.1,13.4,9.4,3.15,6.1,3.99,1.01
+SKU01418,Housewares,Housewares item 1418,6.8,9.7,6.3,0.37,30.29,20.39,1.03
+SKU01419,Housewares,Housewares item 1419,9.0,13.5,5.2,0.65,7.34,4.32,1.42
+SKU01420,Housewares,Housewares item 1420,10.9,6.8,11.5,0.71,13.7,8.69,1.4
+SKU01421,Housewares,Housewares item 1421,8.8,13.9,11.5,1.49,9.59,6.18,1.4
+SKU01422,Housewares,Housewares item 1422,10.1,11.7,7.2,0.89,7.02,4.45,1.03
+SKU01423,Housewares,Housewares item 1423,10.1,12.7,10.8,1.3,29.17,17.41,1.3
+SKU01424,Housewares,Housewares item 1424,19.7,8.1,11.8,1.97,15.83,9.57,1.77
+SKU01425,Housewares,Housewares item 1425,19.7,7.0,7.7,1.35,6.8,3.79,1.62
+SKU01426,Housewares,Housewares item 1426,13.7,8.0,4.0,0.28,49.23,27.68,1.06
+SKU01427,Housewares,Housewares item 1427,17.4,7.6,9.2,1.46,34.28,22.9,1.17
+SKU01428,Housewares,Housewares item 1428,16.6,7.6,4.6,0.48,29.36,17.21,1.15
+SKU01429,Housewares,Housewares item 1429,8.3,11.8,8.3,0.77,10.12,5.65,0.9
+SKU01430,Housewares,Housewares item 1430,10.4,13.6,10.2,0.87,46.22,30.97,1.2
+SKU01431,Housewares,Housewares item 1431,9.1,13.8,5.0,0.48,69.89,43.25,0.83
+SKU01432,Housewares,Housewares item 1432,14.3,9.5,10.6,1.24,8.08,5.09,1.25
+SKU01433,Housewares,Housewares item 1433,16.5,12.7,6.9,2.25,10.83,5.85,1.52
+SKU01434,Housewares,Housewares item 1434,13.3,9.9,7.2,1.03,63.76,40.39,1.0
+SKU01435,Housewares,Housewares item 1435,16.2,9.8,9.9,1.34,21.07,11.27,1.24
+SKU01436,Housewares,Housewares item 1436,10.7,8.8,5.8,0.85,9.34,5.91,1.27
+SKU01437,Housewares,Housewares item 1437,14.0,13.8,9.5,1.85,48.16,27.0,1.19
+SKU01438,Housewares,Housewares item 1438,10.3,10.5,7.3,1.19,9.36,5.7,1.09
+SKU01439,Housewares,Housewares item 1439,6.5,7.6,6.5,0.21,29.68,19.54,0.76
+SKU01440,Housewares,Housewares item 1440,9.5,6.0,4.9,0.17,8.16,4.45,0.98
+SKU01441,Housewares,Housewares item 1441,14.9,10.0,4.1,0.44,38.87,25.69,1.5
+SKU01442,Housewares,Housewares item 1442,17.0,6.0,9.7,1.12,35.55,21.07,1.25
+SKU01443,Housewares,Housewares item 1443,10.8,8.7,10.9,1.01,16.6,9.02,0.97
+SKU01444,Housewares,Housewares item 1444,12.9,12.8,6.7,0.85,19.49,12.29,0.97
+SKU01445,Housewares,Housewares item 1445,13.0,7.2,4.9,0.61,37.83,21.99,1.24
+SKU01446,Housewares,Housewares item 1446,12.6,13.1,5.1,0.89,58.89,31.52,1.37
+SKU01447,Housewares,Housewares item 1447,12.4,10.7,10.8,1.66,10.71,6.94,1.08
+SKU01448,Housewares,Housewares item 1448,18.8,13.2,11.1,2.96,38.96,26.6,1.15
+SKU01449,Housewares,Housewares item 1449,8.2,10.3,3.3,0.2,9.16,5.9,1.1
+SKU01450,Housewares,Housewares item 1450,10.6,10.3,10.2,1.65,7.11,4.44,1.22
+SKU01451,Housewares,Housewares item 1451,9.5,12.1,5.9,0.76,49.36,28.72,1.03
+SKU01452,Housewares,Housewares item 1452,14.2,7.5,7.9,0.87,10.25,6.83,1.05
+SKU01453,Housewares,Housewares item 1453,11.0,13.1,5.4,0.7,6.09,3.66,0.89
+SKU01454,Housewares,Housewares item 1454,19.1,12.7,5.9,1.69,41.28,26.56,1.55
+SKU01455,Housewares,Housewares item 1455,15.2,11.1,9.8,1.79,23.08,15.04,1.58
+SKU01456,Housewares,Housewares item 1456,15.5,9.0,9.3,1.31,6.03,4.05,1.54
+SKU01457,Housewares,Housewares item 1457,9.2,9.7,9.5,0.73,17.74,12.06,1.35
+SKU01458,Housewares,Housewares item 1458,13.5,8.4,7.3,0.74,12.38,8.49,1.56
+SKU01459,Housewares,Housewares item 1459,16.1,7.7,7.2,0.88,6.91,4.36,1.11
+SKU01460,Housewares,Housewares item 1460,16.4,6.3,11.4,1.32,18.78,11.05,1.26
+SKU01461,Housewares,Housewares item 1461,12.4,9.6,5.6,0.67,49.8,26.56,1.38
+SKU01462,Housewares,Housewares item 1462,14.1,13.5,6.6,0.86,27.46,15.98,0.94
+SKU01463,Housewares,Housewares item 1463,6.4,11.7,5.2,0.41,35.0,22.04,1.24
+SKU01464,Housewares,Housewares item 1464,12.9,8.4,3.1,0.33,9.01,5.53,1.23
+SKU01465,Housewares,Housewares item 1465,15.9,11.5,5.0,0.9,8.23,5.1,1.12
+SKU01466,Housewares,Housewares item 1466,15.8,13.4,5.5,0.92,19.14,11.51,1.0
+SKU01467,Housewares,Housewares item 1467,6.6,13.8,10.2,0.96,54.1,31.24,1.3
+SKU01468,Housewares,Housewares item 1468,11.8,9.5,7.2,0.78,17.21,11.57,1.36
+SKU01469,Housewares,Housewares item 1469,8.4,12.0,5.5,0.6,10.95,6.99,1.05
+SKU01470,Housewares,Housewares item 1470,11.3,10.5,5.8,0.7,21.76,14.58,0.85
+SKU01471,Housewares,Housewares item 1471,9.2,12.6,6.5,0.85,16.92,10.22,1.55
+SKU01472,Housewares,Housewares item 1472,7.2,9.9,4.8,0.35,16.05,9.77,0.87
+SKU01473,Housewares,Housewares item 1473,10.3,11.1,8.9,1.06,26.48,18.12,1.07
+SKU01474,Housewares,Housewares item 1474,11.2,10.7,5.8,0.69,35.5,19.23,1.61
+SKU01475,Housewares,Housewares item 1475,7.1,12.0,4.5,0.43,38.89,22.95,0.94
+SKU01476,Housewares,Housewares item 1476,15.3,10.0,3.4,0.35,15.93,9.78,1.68
+SKU01477,Housewares,Housewares item 1477,6.1,12.2,9.6,1.16,12.59,8.22,1.08
+SKU01478,Housewares,Housewares item 1478,17.4,13.6,7.6,1.72,7.02,4.43,1.04
+SKU01479,Housewares,Housewares item 1479,17.7,6.1,6.6,0.96,48.56,31.88,1.25
+SKU01480,Housewares,Housewares item 1480,16.9,9.2,11.8,2.3,12.06,7.61,0.97
+SKU01481,Outdoor Living,Outdoor Living item 1481,50.0,24.1,15.8,14.41,225.14,162.49,1.97
+SKU01482,Outdoor Living,Outdoor Living item 1482,38.9,24.8,19.6,18.63,71.29,47.22,1.93
+SKU01483,Outdoor Living,Outdoor Living item 1483,39.2,24.8,20.4,14.97,279.67,179.52,1.98
+SKU01484,Outdoor Living,Outdoor Living item 1484,43.6,22.6,9.7,6.06,222.68,167.4,2.0
+SKU01485,Outdoor Living,Outdoor Living item 1485,28.9,29.9,17.9,14.92,171.54,125.53,1.43
+SKU01486,Outdoor Living,Outdoor Living item 1486,36.9,26.6,10.6,8.9,57.64,42.57,1.69
+SKU01487,Outdoor Living,Outdoor Living item 1487,42.2,12.2,9.7,3.64,53.62,36.56,1.68
+SKU01488,Outdoor Living,Outdoor Living item 1488,31.8,13.0,8.2,3.76,90.85,58.52,1.55
+SKU01489,Outdoor Living,Outdoor Living item 1489,26.7,29.2,19.6,12.02,56.29,39.49,1.52
+SKU01490,Outdoor Living,Outdoor Living item 1490,46.6,29.5,13.1,13.02,106.36,70.62,2.22
+SKU01491,Outdoor Living,Outdoor Living item 1491,30.4,23.0,10.7,6.23,50.11,33.84,1.32
+SKU01492,Outdoor Living,Outdoor Living item 1492,51.3,16.6,16.1,8.49,131.33,93.54,2.18
+SKU01493,Outdoor Living,Outdoor Living item 1493,47.0,23.8,11.8,6.76,65.45,43.64,2.2
+SKU01494,Outdoor Living,Outdoor Living item 1494,43.5,25.1,13.9,12.43,113.42,77.4,1.62
+SKU01495,Outdoor Living,Outdoor Living item 1495,40.8,22.2,10.2,7.3,72.38,49.58,1.78
+SKU01496,Outdoor Living,Outdoor Living item 1496,42.2,14.9,20.1,11.63,104.0,77.16,1.46
+SKU01497,Outdoor Living,Outdoor Living item 1497,38.4,19.4,23.5,14.89,161.56,116.66,1.49
+SKU01498,Outdoor Living,Outdoor Living item 1498,28.5,21.3,9.8,3.03,148.37,99.69,1.4
+SKU01499,Outdoor Living,Outdoor Living item 1499,42.8,28.0,16.1,9.21,85.44,55.09,1.77
+SKU01500,Outdoor Living,Outdoor Living item 1500,39.5,28.8,22.0,22.94,54.93,36.02,1.96
+SKU01501,Outdoor Living,Outdoor Living item 1501,45.9,27.6,22.7,15.18,141.61,92.41,1.55
+SKU01502,Outdoor Living,Outdoor Living item 1502,44.1,27.9,19.5,13.29,69.38,50.35,1.64
+SKU01503,Outdoor Living,Outdoor Living item 1503,20.1,18.0,19.8,4.27,85.27,55.59,1.47
+SKU01504,Outdoor Living,Outdoor Living item 1504,31.4,17.4,21.8,6.42,268.68,178.5,1.31
+SKU01505,Outdoor Living,Outdoor Living item 1505,46.7,24.9,18.8,23.39,184.61,121.49,2.25
+SKU01506,Outdoor Living,Outdoor Living item 1506,38.3,23.7,23.1,19.58,116.75,78.36,1.46
+SKU01507,Outdoor Living,Outdoor Living item 1507,41.9,13.3,22.7,7.68,47.09,33.96,1.83
+SKU01508,Outdoor Living,Outdoor Living item 1508,23.1,20.6,20.2,8.58,109.08,77.93,1.51
+SKU01509,Outdoor Living,Outdoor Living item 1509,23.6,15.6,9.3,4.23,122.88,79.66,1.39
+SKU01510,Outdoor Living,Outdoor Living item 1510,51.0,28.9,9.6,9.65,298.25,217.6,2.04
+SKU01511,Outdoor Living,Outdoor Living item 1511,33.4,29.5,15.8,11.56,64.49,47.51,1.86
+SKU01512,Outdoor Living,Outdoor Living item 1512,39.2,13.1,16.8,4.97,243.63,164.61,2.15
+SKU01513,Outdoor Living,Outdoor Living item 1513,38.1,17.9,11.9,7.0,159.03,118.98,1.36
+SKU01514,Outdoor Living,Outdoor Living item 1514,30.4,23.3,18.3,10.46,243.35,168.21,1.65
+SKU01515,Outdoor Living,Outdoor Living item 1515,24.9,12.7,23.3,7.84,250.79,178.41,1.1
+SKU01516,Outdoor Living,Outdoor Living item 1516,41.2,12.5,20.2,4.69,196.01,142.68,2.1
+SKU01517,Outdoor Living,Outdoor Living item 1517,45.1,23.5,12.8,15.8,122.48,81.84,2.16
+SKU01518,Outdoor Living,Outdoor Living item 1518,31.7,25.6,20.4,9.07,120.88,82.77,1.95
+SKU01519,Outdoor Living,Outdoor Living item 1519,36.4,13.1,13.5,2.63,160.53,114.38,1.6
+SKU01520,Outdoor Living,Outdoor Living item 1520,28.2,16.4,15.2,4.23,200.76,129.62,1.29
+SKU01521,Outdoor Living,Outdoor Living item 1521,22.4,18.5,10.8,3.16,47.07,32.16,1.21
+SKU01522,Outdoor Living,Outdoor Living item 1522,23.7,27.2,16.6,6.31,82.93,62.81,1.86
+SKU01523,Outdoor Living,Outdoor Living item 1523,41.3,14.0,13.5,5.14,195.43,146.13,2.06
+SKU01524,Outdoor Living,Outdoor Living item 1524,39.7,15.7,13.6,4.73,165.63,106.58,1.52
+SKU01525,Outdoor Living,Outdoor Living item 1525,27.1,19.5,16.8,8.09,112.74,78.64,1.5
+SKU01526,Outdoor Living,Outdoor Living item 1526,29.2,28.8,16.2,9.01,142.49,94.95,1.81
+SKU01527,Outdoor Living,Outdoor Living item 1527,35.6,20.4,22.5,8.91,188.81,130.2,1.92
+SKU01528,Outdoor Living,Outdoor Living item 1528,31.7,29.9,8.3,5.05,70.84,45.99,1.92
+SKU01529,Outdoor Living,Outdoor Living item 1529,33.6,28.5,23.0,14.77,62.0,42.51,1.9
+SKU01530,Outdoor Living,Outdoor Living item 1530,39.0,14.9,19.3,7.57,89.32,63.55,1.78
+SKU01531,Outdoor Living,Outdoor Living item 1531,38.2,13.5,11.1,7.55,50.28,38.01,1.73
+SKU01532,Outdoor Living,Outdoor Living item 1532,51.3,25.1,20.3,18.88,42.24,30.43,1.68
+SKU01533,Outdoor Living,Outdoor Living item 1533,40.5,29.0,18.5,11.9,259.47,183.75,2.11
+SKU01534,Outdoor Living,Outdoor Living item 1534,39.7,26.3,16.0,18.75,40.38,26.29,1.71
+SKU01535,Outdoor Living,Outdoor Living item 1535,37.6,29.5,18.5,25.41,219.68,141.01,1.99
+SKU01536,Outdoor Living,Outdoor Living item 1536,20.4,22.4,10.9,4.02,153.15,115.06,1.48
+SKU01537,Outdoor Living,Outdoor Living item 1537,33.8,28.8,17.7,11.77,225.7,164.67,1.32
+SKU01538,Outdoor Living,Outdoor Living item 1538,51.8,15.6,22.2,12.06,109.3,80.24,1.78
+SKU01539,Outdoor Living,Outdoor Living item 1539,27.1,27.5,20.0,9.53,142.29,99.2,1.44
+SKU01540,Outdoor Living,Outdoor Living item 1540,48.2,29.3,10.5,8.89,63.34,41.78,2.27
+SKU01541,Outdoor Living,Outdoor Living item 1541,25.6,15.3,20.7,6.17,299.58,217.08,1.76
+SKU01542,Outdoor Living,Outdoor Living item 1542,44.7,27.4,20.2,22.02,55.21,35.5,1.63
+SKU01543,Outdoor Living,Outdoor Living item 1543,44.2,27.9,14.1,15.03,69.67,46.73,1.57
+SKU01544,Outdoor Living,Outdoor Living item 1544,42.7,21.5,16.4,11.23,263.21,170.2,1.51
+SKU01545,Outdoor Living,Outdoor Living item 1545,51.4,20.4,8.1,6.34,181.27,127.81,1.98
+SKU01546,Outdoor Living,Outdoor Living item 1546,26.6,24.2,22.1,11.92,40.75,27.12,1.6
+SKU01547,Outdoor Living,Outdoor Living item 1547,32.8,26.5,16.4,9.29,48.79,37.0,2.01
+SKU01548,Outdoor Living,Outdoor Living item 1548,32.0,15.8,18.1,5.66,53.98,37.88,1.93
+SKU01549,Outdoor Living,Outdoor Living item 1549,29.8,28.4,11.6,5.75,43.77,28.6,1.51
+SKU01550,Outdoor Living,Outdoor Living item 1550,20.2,25.5,16.4,7.78,98.53,65.1,1.22
+SKU01551,Storage,Storage item 1551,29.6,12.8,15.5,2.2,20.42,13.35,1.44
+SKU01552,Storage,Storage item 1552,24.2,16.4,11.8,1.3,42.56,30.51,1.38
+SKU01553,Storage,Storage item 1553,30.3,18.1,8.2,1.84,12.64,8.89,1.51
+SKU01554,Storage,Storage item 1554,27.0,16.8,14.6,3.86,32.93,21.75,1.14
+SKU01555,Storage,Storage item 1555,19.3,14.2,13.3,1.58,17.5,11.52,1.3
+SKU01556,Storage,Storage item 1556,18.0,10.3,13.5,1.66,70.07,47.18,1.58
+SKU01557,Storage,Storage item 1557,21.6,15.7,10.4,1.59,39.45,26.14,1.35
+SKU01558,Storage,Storage item 1558,28.2,17.8,7.2,1.78,13.35,8.48,1.9
+SKU01559,Storage,Storage item 1559,24.9,16.7,12.7,2.61,46.58,31.68,1.22
+SKU01560,Storage,Storage item 1560,27.5,12.2,9.3,1.08,23.82,15.02,1.59
+SKU01561,Storage,Storage item 1561,27.3,15.7,15.4,3.36,71.95,50.99,1.84
+SKU01562,Storage,Storage item 1562,19.2,12.7,6.6,0.86,41.28,29.27,1.6
+SKU01563,Storage,Storage item 1563,18.1,17.5,15.3,2.35,45.4,31.21,1.73
+SKU01564,Storage,Storage item 1564,20.1,18.2,8.5,1.62,32.39,21.39,1.62
+SKU01565,Storage,Storage item 1565,23.7,10.0,10.7,0.86,40.51,27.56,1.65
+SKU01566,Storage,Storage item 1566,19.2,18.9,15.8,3.0,84.32,58.59,1.37
+SKU01567,Storage,Storage item 1567,15.5,19.6,7.9,0.83,16.01,9.72,1.62
+SKU01568,Storage,Storage item 1568,23.0,17.9,7.0,1.89,16.64,11.66,1.32
+SKU01569,Storage,Storage item 1569,21.4,19.6,14.2,3.08,66.43,46.76,1.43
+SKU01570,Storage,Storage item 1570,18.8,16.9,13.6,1.87,59.18,36.96,1.39
+SKU01571,Storage,Storage item 1571,15.8,11.6,12.8,1.04,21.77,13.36,1.04
+SKU01572,Storage,Storage item 1572,29.2,10.6,10.8,1.55,72.09,47.62,1.48
+SKU01573,Storage,Storage item 1573,29.0,15.8,14.8,5.39,42.78,29.99,1.48
+SKU01574,Storage,Storage item 1574,27.5,16.5,13.6,3.34,32.17,19.13,1.25
+SKU01575,Storage,Storage item 1575,14.7,17.7,7.2,1.56,24.36,14.55,1.65
+SKU01576,Storage,Storage item 1576,14.1,18.6,11.9,1.21,27.07,16.58,0.94
+SKU01577,Storage,Storage item 1577,20.9,18.3,13.0,3.12,56.19,38.31,1.24
+SKU01578,Storage,Storage item 1578,24.7,17.4,12.5,2.47,59.32,35.61,1.71
+SKU01579,Storage,Storage item 1579,17.6,13.4,6.7,0.86,25.13,15.99,1.5
+SKU01580,Storage,Storage item 1580,23.2,13.3,15.1,2.25,16.4,10.43,1.78
+SKU01581,Storage,Storage item 1581,15.1,17.7,14.0,1.77,27.03,16.44,1.37
+SKU01582,Storage,Storage item 1582,15.9,15.5,14.5,2.24,82.94,55.44,1.04
+SKU01583,Storage,Storage item 1583,14.9,19.4,14.5,1.67,21.72,14.51,1.42
+SKU01584,Storage,Storage item 1584,22.3,19.0,14.8,3.18,13.79,9.11,1.43
+SKU01585,Storage,Storage item 1585,27.7,18.2,8.4,2.36,71.14,43.19,1.21
+SKU01586,Storage,Storage item 1586,29.4,15.1,14.4,3.61,18.71,12.3,1.31
+SKU01587,Storage,Storage item 1587,14.7,17.5,9.6,1.01,13.57,9.18,1.28
+SKU01588,Storage,Storage item 1588,23.0,18.6,6.9,1.33,38.49,26.8,1.85
+SKU01589,Storage,Storage item 1589,31.1,18.7,14.2,4.21,57.67,41.65,1.95
+SKU01590,Storage,Storage item 1590,18.8,17.0,9.4,0.88,51.74,36.97,1.15
+SKU01591,Storage,Storage item 1591,29.8,18.7,9.1,1.58,65.34,45.51,1.78
+SKU01592,Storage,Storage item 1592,15.7,18.0,15.3,2.43,16.43,11.77,1.58
+SKU01593,Storage,Storage item 1593,25.1,17.0,14.8,3.12,27.17,18.15,1.61
+SKU01594,Storage,Storage item 1594,31.0,13.4,10.5,2.42,40.8,24.79,1.75
+SKU01595,Storage,Storage item 1595,18.1,16.2,12.1,2.2,44.42,31.72,1.18
+SKU01596,Storage,Storage item 1596,17.3,16.8,13.9,2.11,31.06,19.88,1.06
+SKU01597,Storage,Storage item 1597,15.4,15.5,13.5,1.26,79.73,56.76,0.93
+SKU01598,Storage,Storage item 1598,27.6,13.1,12.4,3.68,27.89,17.35,1.48
+SKU01599,Storage,Storage item 1599,15.5,16.4,15.3,1.38,47.99,30.05,0.93
+SKU01600,Storage,Storage item 1600,16.9,15.4,13.5,1.98,12.67,9.21,0.99
+SKU01601,Storage,Storage item 1601,14.1,14.0,15.5,2.69,38.6,24.14,1.02
+SKU01602,Storage,Storage item 1602,28.7,12.3,9.1,3.11,25.05,15.25,1.42
+SKU01603,Storage,Storage item 1603,25.3,13.5,12.4,2.71,51.05,31.01,1.4
+SKU01604,Storage,Storage item 1604,22.2,19.1,6.9,1.29,78.95,52.7,1.62
+SKU01605,Storage,Storage item 1605,26.4,19.7,14.8,4.49,24.75,17.26,1.92
+SKU01606,Storage,Storage item 1606,21.2,11.4,7.8,1.07,16.62,10.64,1.47
+SKU01607,Storage,Storage item 1607,29.3,10.2,9.8,1.83,68.72,45.87,1.3
+SKU01608,Storage,Storage item 1608,22.1,17.1,15.1,3.71,15.53,10.98,1.68
+SKU01609,Storage,Storage item 1609,25.4,13.3,14.8,2.16,69.45,49.77,1.7
+SKU01610,Storage,Storage item 1610,16.7,12.2,10.6,1.16,18.15,11.99,0.98
+SKU01611,Storage,Storage item 1611,19.4,15.7,14.4,1.93,16.61,10.46,1.66
+SKU01612,Storage,Storage item 1612,28.7,19.1,14.5,6.32,27.14,18.27,1.35
+SKU01613,Storage,Storage item 1613,15.8,10.4,7.7,0.51,61.74,41.36,1.49
+SKU01614,Storage,Storage item 1614,25.0,10.3,14.0,2.13,21.84,15.04,1.46
+SKU01615,Storage,Storage item 1615,28.9,18.0,15.6,3.32,43.02,30.82,1.29
+SKU01616,Storage,Storage item 1616,15.4,12.9,9.4,0.76,75.04,52.63,1.39
+SKU01617,Storage,Storage item 1617,16.5,19.1,7.4,1.9,65.06,42.69,1.29
+SKU01618,Storage,Storage item 1618,16.0,18.7,16.0,2.74,15.69,10.87,1.51
+SKU01619,Storage,Storage item 1619,15.6,12.5,11.6,1.09,17.6,11.83,1.46
+SKU01620,Storage,Storage item 1620,27.2,14.9,8.4,1.67,66.69,47.8,1.89
+SKU01621,Storage,Storage item 1621,19.7,19.3,9.5,2.21,81.72,48.66,1.24
+SKU01622,Storage,Storage item 1622,26.4,13.6,12.1,3.05,13.57,9.34,1.8
+SKU01623,Storage,Storage item 1623,22.0,12.9,6.1,0.8,14.68,10.28,1.2
+SKU01624,Storage,Storage item 1624,14.5,10.4,8.9,0.69,41.74,29.5,0.94
+SKU01625,Storage,Storage item 1625,17.0,17.5,14.0,2.92,47.75,33.86,0.96
+SKU01626,Storage,Storage item 1626,19.1,17.3,15.0,2.36,29.85,19.7,1.26
+SKU01627,Storage,Storage item 1627,15.4,13.5,7.7,0.72,23.12,16.35,1.34
+SKU01628,Storage,Storage item 1628,26.5,17.7,15.3,4.48,35.38,23.79,1.13
+SKU01629,Storage,Storage item 1629,27.7,14.8,11.3,2.2,51.25,34.48,1.7
+SKU01630,Storage,Storage item 1630,16.4,13.5,7.1,0.67,58.87,41.34,1.09
+SKU01631,Storage,Storage item 1631,20.2,11.0,8.6,0.84,30.6,19.47,1.74
+SKU01632,Storage,Storage item 1632,27.2,14.2,7.4,1.9,20.66,14.91,1.93
+SKU01633,Storage,Storage item 1633,15.9,14.8,9.4,0.8,48.04,32.27,1.34
+SKU01634,Storage,Storage item 1634,20.0,10.8,14.9,1.73,41.84,29.41,1.76
+SKU01635,Storage,Storage item 1635,20.4,18.9,7.5,1.7,34.35,23.55,1.59
+SKU01636,Storage,Storage item 1636,26.7,14.0,15.0,1.81,33.28,22.16,1.4
+SKU01637,Storage,Storage item 1637,25.7,11.4,6.6,0.93,56.51,36.93,1.3
+SKU01638,Storage,Storage item 1638,25.8,19.8,7.0,1.91,13.88,9.8,1.92
+SKU01639,Storage,Storage item 1639,27.4,14.1,9.2,1.78,30.08,19.61,1.33
+SKU01640,Storage,Storage item 1640,28.5,18.5,10.7,2.79,32.89,22.4,1.39

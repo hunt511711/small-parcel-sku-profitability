@@ -1,0 +1,501 @@
+customer_id,zone,channel
+C0001,6,Store replenishment
+C0002,4,Ship to home
+C0003,4,Ship to home
+C0004,4,Store replenishment
+C0005,4,Ship to home
+C0006,4,Store replenishment
+C0007,4,Store replenishment
+C0008,7,Ship to home
+C0009,3,Store replenishment
+C0010,4,Ship to home
+C0011,3,Ship to home
+C0012,7,Store replenishment
+C0013,3,Ship to home
+C0014,3,Ship to home
+C0015,6,Store replenishment
+C0016,6,Contractor
+C0017,8,Store replenishment
+C0018,6,Contractor
+C0019,4,Store replenishment
+C0020,3,Store replenishment
+C0021,5,Ship to home
+C0022,3,Store replenishment
+C0023,5,Contractor
+C0024,5,Contractor
+C0025,8,Ship to home
+C0026,2,Ship to home
+C0027,6,Store replenishment
+C0028,4,Ship to home
+C0029,4,Store replenishment
+C0030,2,Store replenishment
+C0031,7,Store replenishment
+C0032,8,Store replenishment
+C0033,5,Store replenishment
+C0034,4,Ship to home
+C0035,8,Store replenishment
+C0036,8,Store replenishment
+C0037,4,Store replenishment
+C0038,7,Ship to home
+C0039,6,Ship to home
+C0040,6,Store replenishment
+C0041,8,Ship to home
+C0042,5,Ship to home
+C0043,5,Contractor
+C0044,8,Store replenishment
+C0045,8,Store replenishment
+C0046,6,Store replenishment
+C0047,6,Store replenishment
+C0048,5,Store replenishment
+C0049,6,Contractor
+C0050,4,Ship to home
+C0051,4,Ship to home
+C0052,5,Store replenishment
+C0053,2,Ship to home
+C0054,4,Contractor
+C0055,5,Store replenishment
+C0056,5,Store replenishment
+C0057,2,Store replenishment
+C0058,6,Contractor
+C0059,5,Store replenishment
+C0060,6,Ship to home
+C0061,6,Store replenishment
+C0062,7,Store replenishment
+C0063,4,Contractor
+C0064,5,Store replenishment
+C0065,4,Contractor
+C0066,6,Ship to home
+C0067,3,Ship to home
+C0068,6,Store replenishment
+C0069,3,Store replenishment
+C0070,5,Store replenishment
+C0071,5,Contractor
+C0072,3,Store replenishment
+C0073,2,Ship to home
+C0074,7,Contractor
+C0075,5,Contractor
+C0076,3,Store replenishment
+C0077,4,Store replenishment
+C0078,5,Store replenishment
+C0079,5,Store replenishment
+C0080,5,Store replenishment
+C0081,2,Ship to home
+C0082,4,Store replenishment
+C0083,7,Store replenishment
+C0084,4,Ship to home
+C0085,5,Store replenishment
+C0086,3,Contractor
+C0087,4,Ship to home
+C0088,5,Ship to home
+C0089,3,Ship to home
+C0090,6,Store replenishment
+C0091,6,Store replenishment
+C0092,3,Contractor
+C0093,3,Store replenishment
+C0094,3,Contractor
+C0095,3,Store replenishment
+C0096,5,Contractor
+C0097,5,Ship to home
+C0098,3,Store replenishment
+C0099,4,Contractor
+C0100,7,Ship to home
+C0101,6,Store replenishment
+C0102,4,Store replenishment
+C0103,6,Contractor
+C0104,3,Store replenishment
+C0105,4,Ship to home
+C0106,4,Store replenishment
+C0107,5,Contractor
+C0108,4,Ship to home
+C0109,2,Store replenishment
+C0110,4,Store replenishment
+C0111,7,Store replenishment
+C0112,5,Store replenishment
+C0113,6,Store replenishment
+C0114,4,Store replenishment
+C0115,4,Store replenishment
+C0116,5,Ship to home
+C0117,6,Contractor
+C0118,3,Ship to home
+C0119,4,Contractor
+C0120,6,Contractor
+C0121,2,Ship to home
+C0122,4,Store replenishment
+C0123,8,Ship to home
+C0124,5,Ship to home
+C0125,5,Store replenishment
+C0126,3,Store replenishment
+C0127,5,Store replenishment
+C0128,5,Ship to home
+C0129,2,Store replenishment
+C0130,7,Store replenishment
+C0131,7,Store replenishment
+C0132,4,Ship to home
+C0133,4,Ship to home
+C0134,6,Ship to home
+C0135,6,Store replenishment
+C0136,2,Store replenishment
+C0137,4,Contractor
+C0138,2,Store replenishment
+C0139,8,Ship to home
+C0140,4,Store replenishment
+C0141,7,Store replenishment
+C0142,2,Store replenishment
+C0143,5,Store replenishment
+C0144,2,Store replenishment
+C0145,2,Store replenishment
+C0146,6,Contractor
+C0147,4,Store replenishment
+C0148,5,Store replenishment
+C0149,7,Ship to home
+C0150,4,Ship to home
+C0151,5,Ship to home
+C0152,4,Store replenishment
+C0153,5,Ship to home
+C0154,2,Store replenishment
+C0155,6,Ship to home
+C0156,5,Store replenishment
+C0157,5,Ship to home
+C0158,5,Store replenishment
+C0159,4,Store replenishment
+C0160,3,Ship to home
+C0161,3,Store replenishment
+C0162,4,Ship to home
+C0163,3,Store replenishment
+C0164,2,Store replenishment
+C0165,4,Ship to home
+C0166,6,Contractor
+C0167,5,Store replenishment
+C0168,6,Store replenishment
+C0169,3,Contractor
+C0170,5,Store replenishment
+C0171,5,Ship to home
+C0172,5,Store replenishment
+C0173,3,Store replenishment
+C0174,8,Store replenishment
+C0175,6,Ship to home
+C0176,3,Ship to home
+C0177,3,Ship to home
+C0178,4,Store replenishment
+C0179,5,Store replenishment
+C0180,3,Store replenishment
+C0181,5,Ship to home
+C0182,6,Store replenishment
+C0183,6,Store replenishment
+C0184,2,Store replenishment
+C0185,3,Store replenishment
+C0186,8,Ship to home
+C0187,4,Store replenishment
+C0188,4,Store replenishment
+C0189,4,Contractor
+C0190,4,Contractor
+C0191,7,Ship to home
+C0192,7,Contractor
+C0193,4,Ship to home
+C0194,2,Store replenishment
+C0195,4,Store replenishment
+C0196,7,Store replenishment
+C0197,5,Ship to home
+C0198,6,Store replenishment
+C0199,5,Ship to home
+C0200,6,Ship to home
+C0201,5,Store replenishment
+C0202,4,Store replenishment
+C0203,4,Store replenishment
+C0204,3,Store replenishment
+C0205,4,Ship to home
+C0206,8,Ship to home
+C0207,4,Store replenishment
+C0208,6,Store replenishment
+C0209,5,Ship to home
+C0210,5,Ship to home
+C0211,8,Store replenishment
+C0212,4,Ship to home
+C0213,8,Ship to home
+C0214,8,Ship to home
+C0215,8,Store replenishment
+C0216,4,Store replenishment
+C0217,5,Store replenishment
+C0218,2,Ship to home
+C0219,6,Store replenishment
+C0220,6,Contractor
+C0221,4,Ship to home
+C0222,4,Ship to home
+C0223,7,Ship to home
+C0224,3,Store replenishment
+C0225,7,Ship to home
+C0226,2,Store replenishment
+C0227,6,Contractor
+C0228,4,Contractor
+C0229,4,Ship to home
+C0230,2,Store replenishment
+C0231,3,Ship to home
+C0232,4,Ship to home
+C0233,6,Ship to home
+C0234,3,Ship to home
+C0235,7,Ship to home
+C0236,4,Store replenishment
+C0237,8,Store replenishment
+C0238,4,Store replenishment
+C0239,2,Ship to home
+C0240,3,Ship to home
+C0241,3,Ship to home
+C0242,5,Ship to home
+C0243,5,Store replenishment
+C0244,5,Store replenishment
+C0245,4,Contractor
+C0246,5,Ship to home
+C0247,8,Store replenishment
+C0248,6,Store replenishment
+C0249,8,Ship to home
+C0250,2,Ship to home
+C0251,2,Ship to home
+C0252,4,Ship to home
+C0253,7,Store replenishment
+C0254,2,Contractor
+C0255,6,Ship to home
+C0256,4,Ship to home
+C0257,5,Ship to home
+C0258,8,Store replenishment
+C0259,6,Ship to home
+C0260,3,Ship to home
+C0261,7,Contractor
+C0262,5,Ship to home
+C0263,4,Ship to home
+C0264,3,Store replenishment
+C0265,3,Store replenishment
+C0266,3,Store replenishment
+C0267,4,Store replenishment
+C0268,4,Ship to home
+C0269,5,Ship to home
+C0270,7,Ship to home
+C0271,4,Contractor
+C0272,2,Store replenishment
+C0273,7,Ship to home
+C0274,3,Store replenishment
+C0275,6,Store replenishment
+C0276,3,Ship to home
+C0277,7,Store replenishment
+C0278,5,Ship to home
+C0279,5,Ship to home
+C0280,4,Ship to home
+C0281,2,Store replenishment
+C0282,5,Store replenishment
+C0283,4,Store replenishment
+C0284,4,Store replenishment
+C0285,5,Store replenishment
+C0286,6,Store replenishment
+C0287,4,Store replenishment
+C0288,8,Store replenishment
+C0289,3,Store replenishment
+C0290,4,Store replenishment
+C0291,4,Ship to home
+C0292,4,Store replenishment
+C0293,5,Ship to home
+C0294,6,Ship to home
+C0295,5,Store replenishment
+C0296,2,Store replenishment
+C0297,6,Store replenishment
+C0298,6,Store replenishment
+C0299,4,Store replenishment
+C0300,4,Contractor
+C0301,4,Store replenishment
+C0302,3,Ship to home
+C0303,2,Ship to home
+C0304,3,Store replenishment
+C0305,6,Store replenishment
+C0306,6,Ship to home
+C0307,6,Ship to home
+C0308,7,Contractor
+C0309,4,Ship to home
+C0310,3,Store replenishment
+C0311,6,Contractor
+C0312,5,Store replenishment
+C0313,6,Store replenishment
+C0314,6,Store replenishment
+C0315,8,Ship to home
+C0316,2,Store replenishment
+C0317,7,Store replenishment
+C0318,6,Store replenishment
+C0319,7,Store replenishment
+C0320,4,Contractor
+C0321,8,Store replenishment
+C0322,4,Store replenishment
+C0323,2,Contractor
+C0324,6,Store replenishment
+C0325,8,Ship to home
+C0326,6,Store replenishment
+C0327,5,Ship to home
+C0328,7,Ship to home
+C0329,4,Ship to home
+C0330,7,Ship to home
+C0331,3,Store replenishment
+C0332,4,Contractor
+C0333,2,Ship to home
+C0334,8,Contractor
+C0335,5,Store replenishment
+C0336,6,Contractor
+C0337,4,Store replenishment
+C0338,5,Store replenishment
+C0339,6,Store replenishment
+C0340,3,Store replenishment
+C0341,3,Ship to home
+C0342,4,Store replenishment
+C0343,4,Store replenishment
+C0344,7,Store replenishment
+C0345,5,Store replenishment
+C0346,3,Store replenishment
+C0347,6,Ship to home
+C0348,6,Store replenishment
+C0349,5,Store replenishment
+C0350,5,Ship to home
+C0351,4,Store replenishment
+C0352,8,Contractor
+C0353,4,Store replenishment
+C0354,4,Store replenishment
+C0355,3,Store replenishment
+C0356,6,Ship to home
+C0357,4,Ship to home
+C0358,4,Store replenishment
+C0359,3,Ship to home
+C0360,4,Ship to home
+C0361,5,Store replenishment
+C0362,6,Store replenishment
+C0363,5,Contractor
+C0364,7,Ship to home
+C0365,6,Ship to home
+C0366,7,Store replenishment
+C0367,3,Contractor
+C0368,3,Contractor
+C0369,6,Store replenishment
+C0370,3,Store replenishment
+C0371,5,Ship to home
+C0372,3,Store replenishment
+C0373,4,Ship to home
+C0374,7,Ship to home
+C0375,5,Store replenishment
+C0376,5,Store replenishment
+C0377,7,Store replenishment
+C0378,5,Contractor
+C0379,5,Store replenishment
+C0380,3,Store replenishment
+C0381,6,Ship to home
+C0382,5,Ship to home
+C0383,5,Contractor
+C0384,3,Ship to home
+C0385,7,Store replenishment
+C0386,4,Store replenishment
+C0387,4,Ship to home
+C0388,2,Store replenishment
+C0389,6,Store replenishment
+C0390,5,Store replenishment
+C0391,3,Ship to home
+C0392,5,Store replenishment
+C0393,4,Store replenishment
+C0394,5,Ship to home
+C0395,8,Store replenishment
+C0396,6,Contractor
+C0397,5,Ship to home
+C0398,5,Store replenishment
+C0399,7,Store replenishment
+C0400,4,Store replenishment
+C0401,2,Store replenishment
+C0402,5,Contractor
+C0403,4,Store replenishment
+C0404,5,Ship to home
+C0405,5,Store replenishment
+C0406,6,Ship to home
+C0407,4,Store replenishment
+C0408,4,Contractor
+C0409,7,Store replenishment
+C0410,3,Ship to home
+C0411,4,Ship to home
+C0412,2,Ship to home
+C0413,4,Ship to home
+C0414,4,Ship to home
+C0415,4,Ship to home
+C0416,4,Ship to home
+C0417,7,Store replenishment
+C0418,7,Ship to home
+C0419,6,Store replenishment
+C0420,4,Ship to home
+C0421,8,Store replenishment
+C0422,3,Store replenishment
+C0423,7,Store replenishment
+C0424,5,Store replenishment
+C0425,3,Ship to home
+C0426,3,Store replenishment
+C0427,4,Store replenishment
+C0428,8,Ship to home
+C0429,4,Contractor
+C0430,5,Store replenishment
+C0431,6,Store replenishment
+C0432,7,Ship to home
+C0433,6,Ship to home
+C0434,3,Store replenishment
+C0435,2,Store replenishment
+C0436,5,Ship to home
+C0437,4,Store replenishment
+C0438,5,Store replenishment
+C0439,3,Store replenishment
+C0440,4,Store replenishment
+C0441,5,Ship to home
+C0442,6,Ship to home
+C0443,3,Store replenishment
+C0444,2,Ship to home
+C0445,5,Ship to home
+C0446,4,Ship to home
+C0447,8,Store replenishment
+C0448,3,Store replenishment
+C0449,4,Store replenishment
+C0450,3,Store replenishment
+C0451,3,Store replenishment
+C0452,5,Ship to home
+C0453,6,Store replenishment
+C0454,2,Ship to home
+C0455,8,Ship to home
+C0456,4,Ship to home
+C0457,6,Contractor
+C0458,5,Store replenishment
+C0459,8,Ship to home
+C0460,4,Ship to home
+C0461,8,Store replenishment
+C0462,4,Contractor
+C0463,5,Store replenishment
+C0464,3,Contractor
+C0465,8,Store replenishment
+C0466,6,Store replenishment
+C0467,7,Ship to home
+C0468,4,Contractor
+C0469,7,Ship to home
+C0470,8,Store replenishment
+C0471,4,Ship to home
+C0472,2,Store replenishment
+C0473,4,Ship to home
+C0474,5,Ship to home
+C0475,4,Ship to home
+C0476,3,Ship to home
+C0477,2,Store replenishment
+C0478,4,Store replenishment
+C0479,4,Store replenishment
+C0480,4,Ship to home
+C0481,6,Ship to home
+C0482,3,Ship to home
+C0483,4,Store replenishment
+C0484,3,Ship to home
+C0485,5,Ship to home
+C0486,3,Ship to home
+C0487,4,Store replenishment
+C0488,3,Contractor
+C0489,6,Store replenishment
+C0490,8,Ship to home
+C0491,8,Ship to home
+C0492,6,Ship to home
+C0493,6,Ship to home
+C0494,4,Ship to home
+C0495,3,Store replenishment
+C0496,8,Ship to home
+C0497,7,Store replenishment
+C0498,5,Contractor
+C0499,2,Store replenishment
+C0500,6,Store replenishment
